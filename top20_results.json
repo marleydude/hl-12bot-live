@@ -1,0 +1,6888 @@
+{
+  "BTC_3m": {
+    "RSI": null,
+    "MACD": {
+      "indicator": "MACD",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "f": 20.0,
+        "ss": 25.0,
+        "sig": 15.0
+      },
+      "avg_sharpe": 32.926,
+      "std_sharpe": 39.729,
+      "windows": 58,
+      "win_rate": 0.879
+    },
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 23.0
+      },
+      "avg_sharpe": 59.703,
+      "std_sharpe": 36.567,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "KST": null,
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": {
+      "indicator": "ATR",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 13.0
+      },
+      "avg_sharpe": -7.065,
+      "std_sharpe": 14.464,
+      "windows": 6,
+      "win_rate": 0.5
+    },
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "fast": 9.0,
+        "slow": 40.0
+      },
+      "avg_sharpe": 0.537,
+      "std_sharpe": 16.712,
+      "windows": 371,
+      "win_rate": 0.429
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": {
+      "indicator": "TTMSqueeze",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "bb_p": 20.0,
+        "bb_n": 15.0,
+        "kc_p": 15.0,
+        "kc_n": 10.0
+      },
+      "avg_sharpe": 1.983,
+      "std_sharpe": 17.04,
+      "windows": 7,
+      "win_rate": 0.429
+    },
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": -2.437,
+      "std_sharpe": 12.664,
+      "windows": 9,
+      "win_rate": 0.444
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "ap": 14.0,
+        "ch": 6.0
+      },
+      "avg_sharpe": 28.112,
+      "std_sharpe": 13.202,
+      "windows": 6,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 17.0,
+        "sf": 5.0,
+        "qqe_m": 3.0
+      },
+      "avg_sharpe": -2.703,
+      "std_sharpe": 25.417,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": 9.203,
+      "std_sharpe": 33.997,
+      "windows": 68,
+      "win_rate": 0.559
+    },
+    "MFI": null,
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": null,
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "BTC_6m": {
+    "RSI": null,
+    "MACD": {
+      "indicator": "MACD",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "f": 20.0,
+        "ss": 25.0,
+        "sig": 15.0
+      },
+      "avg_sharpe": 35.063,
+      "std_sharpe": 37.38,
+      "windows": 54,
+      "win_rate": 0.907
+    },
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 17.0
+      },
+      "avg_sharpe": 16.744,
+      "std_sharpe": 35.688,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "KST": null,
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": {
+      "indicator": "ATR",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 11.0
+      },
+      "avg_sharpe": 7.985,
+      "std_sharpe": 35.036,
+      "windows": 6,
+      "win_rate": 0.5
+    },
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "fast": 9.0,
+        "slow": 40.0
+      },
+      "avg_sharpe": 5.629,
+      "std_sharpe": 25.748,
+      "windows": 188,
+      "win_rate": 0.537
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": {
+      "indicator": "TTMSqueeze",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "bb_p": 15.0,
+        "bb_n": 20.0,
+        "kc_p": 20.0,
+        "kc_n": 10.0
+      },
+      "avg_sharpe": 15.912,
+      "std_sharpe": 5.832,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 5.526,
+      "std_sharpe": 11.753,
+      "windows": 7,
+      "win_rate": 0.714
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "ap": 20.0,
+        "ch": 6.0
+      },
+      "avg_sharpe": 22.785,
+      "std_sharpe": 19.45,
+      "windows": 7,
+      "win_rate": 0.857
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 5.0,
+        "sf": 3.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 10.854,
+      "std_sharpe": 13.047,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": 6.405,
+      "std_sharpe": 15.611,
+      "windows": 8,
+      "win_rate": 0.75
+    },
+    "MFI": null,
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": null,
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "BTC_9m": {
+    "RSI": null,
+    "MACD": {
+      "indicator": "MACD",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "f": 20.0,
+        "ss": 40.0,
+        "sig": 5.0
+      },
+      "avg_sharpe": 34.345,
+      "std_sharpe": 36.864,
+      "windows": 34,
+      "win_rate": 0.853
+    },
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 11.0
+      },
+      "avg_sharpe": 1.71,
+      "std_sharpe": 33.475,
+      "windows": 18,
+      "win_rate": 0.444
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 20.0,
+        "r2": 10.0,
+        "r3": 25.0,
+        "r4": 30.0
+      },
+      "avg_sharpe": 11.177,
+      "std_sharpe": 19.969,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": -1.176,
+      "std_sharpe": 14.43,
+      "windows": 256,
+      "win_rate": 0.434
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "fast": 15.0,
+        "slow": 30.0
+      },
+      "avg_sharpe": 12.644,
+      "std_sharpe": 34.468,
+      "windows": 107,
+      "win_rate": 0.617
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": {
+      "indicator": "TTMSqueeze",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "bb_p": 20.0,
+        "bb_n": 15.0,
+        "kc_p": 25.0,
+        "kc_n": 10.0
+      },
+      "avg_sharpe": 6.575,
+      "std_sharpe": 13.428,
+      "windows": 11,
+      "win_rate": 0.727
+    },
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {},
+      "avg_sharpe": -0.12,
+      "std_sharpe": 21.869,
+      "windows": 10,
+      "win_rate": 0.4
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 26.201,
+      "std_sharpe": 13.896,
+      "windows": 7,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 20.0,
+        "sf": 3.0,
+        "qqe_m": 3.0
+      },
+      "avg_sharpe": 41.313,
+      "std_sharpe": 8.612,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": 11.308,
+      "std_sharpe": 27.259,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": 3.212,
+      "std_sharpe": 9.868,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": null,
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "BTC_18m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 27.0
+      },
+      "avg_sharpe": 1.604,
+      "std_sharpe": 12.336,
+      "windows": 165,
+      "win_rate": 0.491
+    },
+    "MACD": {
+      "indicator": "MACD",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "f": 20.0,
+        "ss": 25.0,
+        "sig": 5.0
+      },
+      "avg_sharpe": 39.45,
+      "std_sharpe": 22.466,
+      "windows": 14,
+      "win_rate": 0.929
+    },
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 7.0
+      },
+      "avg_sharpe": -5.592,
+      "std_sharpe": 28.498,
+      "windows": 58,
+      "win_rate": 0.466
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 20.0,
+        "r2": 25.0,
+        "r3": 25.0,
+        "r4": 40.0
+      },
+      "avg_sharpe": 7.664,
+      "std_sharpe": 14.28,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 27.0
+      },
+      "avg_sharpe": 2.285,
+      "std_sharpe": 14.532,
+      "windows": 138,
+      "win_rate": 0.493
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "fast": 11.0,
+        "slow": 40.0
+      },
+      "avg_sharpe": 23.491,
+      "std_sharpe": 13.767,
+      "windows": 16,
+      "win_rate": 0.938
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": {
+      "indicator": "TTMSqueeze",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "bb_p": 15.0,
+        "bb_n": 20.0,
+        "kc_p": 20.0,
+        "kc_n": 10.0
+      },
+      "avg_sharpe": 14.04,
+      "std_sharpe": 27.403,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {},
+      "avg_sharpe": 6.288,
+      "std_sharpe": 12.917,
+      "windows": 15,
+      "win_rate": 0.6
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 8.0,
+        "ch": 15.0
+      },
+      "avg_sharpe": 43.378,
+      "std_sharpe": 38.926,
+      "windows": 8,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 17.0,
+        "sf": 5.0,
+        "qqe_m": 6.0
+      },
+      "avg_sharpe": 18.192,
+      "std_sharpe": 4.089,
+      "windows": 5,
+      "win_rate": 1.0
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 26.212,
+      "std_sharpe": 25.52,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": -1.178,
+      "std_sharpe": 26.218,
+      "windows": 33,
+      "win_rate": 0.424
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 3.74,
+      "std_sharpe": 24.98,
+      "windows": 123,
+      "win_rate": 0.496
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 27.0,
+        "p3": 45.0
+      },
+      "avg_sharpe": -0.533,
+      "std_sharpe": 13.979,
+      "windows": 165,
+      "win_rate": 0.43
+    }
+  },
+  "ETH_3m": {
+    "RSI": null,
+    "MACD": {
+      "indicator": "MACD",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "f": 12.0,
+        "ss": 20.0,
+        "sig": 13.0
+      },
+      "avg_sharpe": 10.141,
+      "std_sharpe": 4.339,
+      "windows": 6,
+      "win_rate": 1.0
+    },
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 7.0
+      },
+      "avg_sharpe": 23.771,
+      "std_sharpe": 11.56,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 10.0,
+        "r2": 25.0,
+        "r3": 20.0,
+        "r4": 40.0
+      },
+      "avg_sharpe": 11.806,
+      "std_sharpe": 10.552,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "DPO": {
+      "indicator": "DPO",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": 5.849,
+      "std_sharpe": 15.502,
+      "windows": 6,
+      "win_rate": 0.667
+    },
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": {
+      "indicator": "ATR",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 5.0
+      },
+      "avg_sharpe": 5.994,
+      "std_sharpe": 16.461,
+      "windows": 11,
+      "win_rate": 0.545
+    },
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 7.0
+      },
+      "avg_sharpe": 24.724,
+      "std_sharpe": 68.264,
+      "windows": 14,
+      "win_rate": 0.643
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "fast": 9.0,
+        "slow": 35.0
+      },
+      "avg_sharpe": 35.27,
+      "std_sharpe": 25.649,
+      "windows": 16,
+      "win_rate": 0.938
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {},
+      "avg_sharpe": 11.108,
+      "std_sharpe": 12.613,
+      "windows": 17,
+      "win_rate": 0.765
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "ap": 14.0,
+        "ch": 6.0
+      },
+      "avg_sharpe": 24.456,
+      "std_sharpe": 16.896,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "rsi_p": 8.0,
+        "sf": 3.0,
+        "qqe_m": 4.0
+      },
+      "avg_sharpe": 12.653,
+      "std_sharpe": 22.784,
+      "windows": 11,
+      "win_rate": 0.636
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": 9.934,
+      "std_sharpe": 35.458,
+      "windows": 65,
+      "win_rate": 0.631
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 1.952,
+      "std_sharpe": 18.233,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": null,
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "ETH_6m": {
+    "RSI": null,
+    "MACD": {
+      "indicator": "MACD",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "f": 12.0,
+        "ss": 35.0,
+        "sig": 9.0
+      },
+      "avg_sharpe": 11.415,
+      "std_sharpe": 8.121,
+      "windows": 10,
+      "win_rate": 0.9
+    },
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "short",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0
+      },
+      "avg_sharpe": 12.391,
+      "std_sharpe": 1.424,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 10.0,
+        "r2": 20.0,
+        "r3": 20.0,
+        "r4": 35.0
+      },
+      "avg_sharpe": 8.571,
+      "std_sharpe": 14.062,
+      "windows": 6,
+      "win_rate": 0.667
+    },
+    "DPO": {
+      "indicator": "DPO",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 8.858,
+      "std_sharpe": 21.678,
+      "windows": 11,
+      "win_rate": 0.636
+    },
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": {
+      "indicator": "ATR",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 5.0
+      },
+      "avg_sharpe": 2.838,
+      "std_sharpe": 18.266,
+      "windows": 6,
+      "win_rate": 0.5
+    },
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 23.0
+      },
+      "avg_sharpe": 17.231,
+      "std_sharpe": 25.028,
+      "windows": 51,
+      "win_rate": 0.784
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "fast": 11.0,
+        "slow": 35.0
+      },
+      "avg_sharpe": 34.423,
+      "std_sharpe": 18.868,
+      "windows": 14,
+      "win_rate": 0.929
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 17.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 25.9,
+      "std_sharpe": 15.704,
+      "windows": 9,
+      "win_rate": 0.889
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 17.0,
+        "sf": 3.0,
+        "qqe_m": 4.0
+      },
+      "avg_sharpe": 6.213,
+      "std_sharpe": 8.719,
+      "windows": 5,
+      "win_rate": 0.8
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": 7.565,
+      "std_sharpe": 33.368,
+      "windows": 12,
+      "win_rate": 0.417
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": -4.933,
+      "std_sharpe": 31.137,
+      "windows": 58,
+      "win_rate": 0.448
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 19.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": -1.965,
+      "std_sharpe": 10.125,
+      "windows": 283,
+      "win_rate": 0.403
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "ETH_9m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 0.366,
+      "std_sharpe": 11.003,
+      "windows": 268,
+      "win_rate": 0.451
+    },
+    "MACD": {
+      "indicator": "MACD",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "f": 12.0,
+        "ss": 20.0,
+        "sig": 5.0
+      },
+      "avg_sharpe": 12.827,
+      "std_sharpe": 1.407,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 11.0
+      },
+      "avg_sharpe": -3.163,
+      "std_sharpe": 34.073,
+      "windows": 27,
+      "win_rate": 0.407
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 5.0,
+        "r2": 20.0,
+        "r3": 25.0,
+        "r4": 25.0
+      },
+      "avg_sharpe": 13.418,
+      "std_sharpe": 23.224,
+      "windows": 8,
+      "win_rate": 0.75
+    },
+    "DPO": {
+      "indicator": "DPO",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": 1.675,
+      "std_sharpe": 18.241,
+      "windows": 10,
+      "win_rate": 0.6
+    },
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": {
+      "indicator": "ATR",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 7.0
+      },
+      "avg_sharpe": 2.715,
+      "std_sharpe": 16.387,
+      "windows": 15,
+      "win_rate": 0.467
+    },
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 23.0
+      },
+      "avg_sharpe": 25.13,
+      "std_sharpe": 73.966,
+      "windows": 55,
+      "win_rate": 0.8
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "fast": 11.0,
+        "slow": 40.0
+      },
+      "avg_sharpe": 42.889,
+      "std_sharpe": 21.492,
+      "windows": 13,
+      "win_rate": 1.0
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": {
+      "indicator": "TTMSqueeze",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "bb_p": 10.0,
+        "bb_n": 20.0,
+        "kc_p": 20.0,
+        "kc_n": 25.0
+      },
+      "avg_sharpe": -1.226,
+      "std_sharpe": 15.521,
+      "windows": 6,
+      "win_rate": 0.5
+    },
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 14.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 25.607,
+      "std_sharpe": 16.498,
+      "windows": 14,
+      "win_rate": 0.929
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 20.0,
+        "sf": 7.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 22.407,
+      "std_sharpe": 8.871,
+      "windows": 6,
+      "win_rate": 1.0
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 10.127,
+      "std_sharpe": 88.985,
+      "windows": 162,
+      "win_rate": 0.5
+    },
+    "MFI": null,
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 2.217,
+      "std_sharpe": 28.316,
+      "windows": 253,
+      "win_rate": 0.466
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 27.0,
+        "p3": 40.0
+      },
+      "avg_sharpe": -0.678,
+      "std_sharpe": 10.687,
+      "windows": 276,
+      "win_rate": 0.417
+    }
+  },
+  "ETH_18m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 1.359,
+      "std_sharpe": 11.055,
+      "windows": 153,
+      "win_rate": 0.497
+    },
+    "MACD": {
+      "indicator": "MACD",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "f": 8.0,
+        "ss": 35.0,
+        "sig": 11.0
+      },
+      "avg_sharpe": 30.691,
+      "std_sharpe": 2.738,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 11.0
+      },
+      "avg_sharpe": 11.88,
+      "std_sharpe": 39.603,
+      "windows": 10,
+      "win_rate": 0.7
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 5.0,
+        "r2": 25.0,
+        "r3": 25.0,
+        "r4": 30.0
+      },
+      "avg_sharpe": 0.793,
+      "std_sharpe": 12.418,
+      "windows": 10,
+      "win_rate": 0.6
+    },
+    "DPO": {
+      "indicator": "DPO",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 20.121,
+      "std_sharpe": 38.132,
+      "windows": 7,
+      "win_rate": 0.714
+    },
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": {
+      "indicator": "ATR",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 11.0
+      },
+      "avg_sharpe": 1.119,
+      "std_sharpe": 11.217,
+      "windows": 24,
+      "win_rate": 0.417
+    },
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 11.0
+      },
+      "avg_sharpe": 29.582,
+      "std_sharpe": 34.417,
+      "windows": 40,
+      "win_rate": 0.875
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "fast": 9.0,
+        "slow": 30.0
+      },
+      "avg_sharpe": 86.007,
+      "std_sharpe": 133.298,
+      "windows": 9,
+      "win_rate": 0.889
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": {
+      "indicator": "TTMSqueeze",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "bb_p": 15.0,
+        "bb_n": 25.0,
+        "kc_p": 25.0,
+        "kc_n": 25.0
+      },
+      "avg_sharpe": 8.919,
+      "std_sharpe": 17.577,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 14.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 28.295,
+      "std_sharpe": 10.096,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 5.0,
+        "sf": 3.0,
+        "qqe_m": 2.0
+      },
+      "avg_sharpe": 4.591,
+      "std_sharpe": 17.493,
+      "windows": 17,
+      "win_rate": 0.706
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": 15.116,
+      "std_sharpe": 15.963,
+      "windows": 5,
+      "win_rate": 0.8
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 3.411,
+      "std_sharpe": 28.059,
+      "windows": 15,
+      "win_rate": 0.6
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 3.954,
+      "std_sharpe": 17.071,
+      "windows": 129,
+      "win_rate": 0.581
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 18.0,
+        "p3": 25.0
+      },
+      "avg_sharpe": 0.664,
+      "std_sharpe": 11.955,
+      "windows": 162,
+      "win_rate": 0.488
+    }
+  },
+  "SOL_3m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 13.0
+      },
+      "avg_sharpe": -6.796,
+      "std_sharpe": 19.295,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "short",
+      "strategy": "meanrev",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 29.744,
+      "std_sharpe": 11.154,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 10.0,
+        "r2": 15.0,
+        "r3": 25.0,
+        "r4": 30.0
+      },
+      "avg_sharpe": 13.441,
+      "std_sharpe": 11.557,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": {
+      "indicator": "Supertrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 8.0,
+        "m": 35.0
+      },
+      "avg_sharpe": 14.354,
+      "std_sharpe": 19.105,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 17.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 28.186,
+      "std_sharpe": 12.121,
+      "windows": 9,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "rsi_p": 8.0,
+        "sf": 5.0,
+        "qqe_m": 6.0
+      },
+      "avg_sharpe": 18.167,
+      "std_sharpe": 17.167,
+      "windows": 7,
+      "win_rate": 0.714
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "short",
+      "strategy": "meanrev",
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": 24.753,
+      "std_sharpe": 435.528,
+      "windows": 330,
+      "win_rate": 0.464
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": -1.369,
+      "std_sharpe": 53.486,
+      "windows": 206,
+      "win_rate": 0.432
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": null,
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "SOL_6m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": -0.908,
+      "std_sharpe": 7.335,
+      "windows": 282,
+      "win_rate": 0.404
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 19.0
+      },
+      "avg_sharpe": 24.55,
+      "std_sharpe": 52.446,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 10.0,
+        "r2": 20.0,
+        "r3": 15.0,
+        "r4": 40.0
+      },
+      "avg_sharpe": 13.823,
+      "std_sharpe": 13.855,
+      "windows": 6,
+      "win_rate": 0.833
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 9.045,
+      "std_sharpe": 22.417,
+      "windows": 9,
+      "win_rate": 0.556
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 12.0
+      },
+      "avg_sharpe": 28.029,
+      "std_sharpe": 12.293,
+      "windows": 5,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 14.0,
+        "sf": 7.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": -0.619,
+      "std_sharpe": 16.969,
+      "windows": 64,
+      "win_rate": 0.484
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": 25.55,
+      "std_sharpe": 213.156,
+      "windows": 94,
+      "win_rate": 0.543
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": 6.418,
+      "std_sharpe": 24.113,
+      "windows": 11,
+      "win_rate": 0.455
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": null,
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "SOL_9m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 1.17,
+      "std_sharpe": 14.342,
+      "windows": 269,
+      "win_rate": 0.446
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 13.0
+      },
+      "avg_sharpe": 29.889,
+      "std_sharpe": 44.685,
+      "windows": 5,
+      "win_rate": 0.8
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 5.0,
+        "r2": 20.0,
+        "r3": 20.0,
+        "r4": 20.0
+      },
+      "avg_sharpe": 15.164,
+      "std_sharpe": 2.424,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": {
+      "indicator": "Supertrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0,
+        "m": 25.0
+      },
+      "avg_sharpe": -0.484,
+      "std_sharpe": 5.217,
+      "windows": 39,
+      "win_rate": 0.462
+    },
+    "Chandelier": {
+      "indicator": "Chandelier",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": 3.49,
+      "std_sharpe": 2.877,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 8.522,
+      "std_sharpe": 4.292,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 15.0
+      },
+      "avg_sharpe": 46.824,
+      "std_sharpe": 28.642,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 14.0,
+        "sf": 3.0,
+        "qqe_m": 4.0
+      },
+      "avg_sharpe": 11.818,
+      "std_sharpe": 16.867,
+      "windows": 6,
+      "win_rate": 0.667
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 11.785,
+      "std_sharpe": 29.14,
+      "windows": 8,
+      "win_rate": 0.625
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 10.16,
+      "std_sharpe": 11.621,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 7.0
+      },
+      "avg_sharpe": 0.002,
+      "std_sharpe": 15.269,
+      "windows": 265,
+      "win_rate": 0.434
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 18.0,
+        "p3": 30.0
+      },
+      "avg_sharpe": 0.856,
+      "std_sharpe": 9.844,
+      "windows": 277,
+      "win_rate": 0.473
+    }
+  },
+  "SOL_18m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 23.0
+      },
+      "avg_sharpe": 0.814,
+      "std_sharpe": 12.468,
+      "windows": 163,
+      "win_rate": 0.503
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 9.0
+      },
+      "avg_sharpe": 10.583,
+      "std_sharpe": 31.597,
+      "windows": 19,
+      "win_rate": 0.684
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 20.0,
+        "r2": 15.0,
+        "r3": 15.0,
+        "r4": 25.0
+      },
+      "avg_sharpe": 4.643,
+      "std_sharpe": 19.453,
+      "windows": 14,
+      "win_rate": 0.571
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": {
+      "indicator": "Supertrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 11.0,
+        "m": 40.0
+      },
+      "avg_sharpe": 1.429,
+      "std_sharpe": 12.511,
+      "windows": 37,
+      "win_rate": 0.432
+    },
+    "Chandelier": {
+      "indicator": "Chandelier",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": 1.537,
+      "std_sharpe": 4.758,
+      "windows": 25,
+      "win_rate": 0.64
+    },
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {},
+      "avg_sharpe": 14.405,
+      "std_sharpe": 16.914,
+      "windows": 7,
+      "win_rate": 0.714
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 11.0,
+        "ch": 6.0
+      },
+      "avg_sharpe": 29.083,
+      "std_sharpe": 33.99,
+      "windows": 7,
+      "win_rate": 0.857
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 20.0,
+        "sf": 3.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 11.645,
+      "std_sharpe": 29.753,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 13.617,
+      "std_sharpe": 19.07,
+      "windows": 7,
+      "win_rate": 0.714
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": -1.407,
+      "std_sharpe": 22.255,
+      "windows": 25,
+      "win_rate": 0.48
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 19.0,
+        "smooth": 5.0
+      },
+      "avg_sharpe": 7.458,
+      "std_sharpe": 44.688,
+      "windows": 158,
+      "win_rate": 0.494
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 18.0,
+        "p3": 45.0
+      },
+      "avg_sharpe": -0.166,
+      "std_sharpe": 11.256,
+      "windows": 160,
+      "win_rate": 0.463
+    }
+  },
+  "TAO_3m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": -0.48,
+      "std_sharpe": 6.162,
+      "windows": 426,
+      "win_rate": 0.411
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 14.058,
+      "std_sharpe": 38.647,
+      "windows": 16,
+      "win_rate": 0.625
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 15.0,
+        "r2": 15.0,
+        "r3": 15.0,
+        "r4": 30.0
+      },
+      "avg_sharpe": 4.548,
+      "std_sharpe": 12.803,
+      "windows": 7,
+      "win_rate": 0.714
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "fast": 5.0,
+        "slow": 40.0
+      },
+      "avg_sharpe": 10.471,
+      "std_sharpe": 5.83,
+      "windows": 12,
+      "win_rate": 0.917
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "ap": 14.0,
+        "ch": 6.0
+      },
+      "avg_sharpe": 41.303,
+      "std_sharpe": 77.44,
+      "windows": 5,
+      "win_rate": 0.8
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "rsi_p": 11.0,
+        "sf": 3.0,
+        "qqe_m": 6.0
+      },
+      "avg_sharpe": 2.166,
+      "std_sharpe": 25.03,
+      "windows": 37,
+      "win_rate": 0.486
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": 23.426,
+      "std_sharpe": 45.261,
+      "windows": 44,
+      "win_rate": 0.75
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": 1.878,
+      "std_sharpe": 23.592,
+      "windows": 38,
+      "win_rate": 0.447
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": -0.647,
+      "std_sharpe": 8.575,
+      "windows": 426,
+      "win_rate": 0.423
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "TAO_6m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 0.731,
+      "std_sharpe": 8.919,
+      "windows": 282,
+      "win_rate": 0.475
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 9.0
+      },
+      "avg_sharpe": 1.813,
+      "std_sharpe": 23.601,
+      "windows": 110,
+      "win_rate": 0.482
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 10.0,
+        "r2": 20.0,
+        "r3": 30.0,
+        "r4": 40.0
+      },
+      "avg_sharpe": 9.553,
+      "std_sharpe": 7.994,
+      "windows": 6,
+      "win_rate": 0.833
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 19.0
+      },
+      "avg_sharpe": 17.207,
+      "std_sharpe": 2.003,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "fast": 5.0,
+        "slow": 25.0
+      },
+      "avg_sharpe": 13.437,
+      "std_sharpe": 10.163,
+      "windows": 8,
+      "win_rate": 0.875
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {},
+      "avg_sharpe": 12.968,
+      "std_sharpe": 9.585,
+      "windows": 11,
+      "win_rate": 0.909
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 31.863,
+      "std_sharpe": 9.25,
+      "windows": 6,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 8.0,
+        "sf": 5.0,
+        "qqe_m": 3.0
+      },
+      "avg_sharpe": 16.529,
+      "std_sharpe": 21.207,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": 30.54,
+      "std_sharpe": 39.438,
+      "windows": 7,
+      "win_rate": 0.857
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": -1.768,
+      "std_sharpe": 18.53,
+      "windows": 259,
+      "win_rate": 0.425
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 15.0,
+        "smooth": 5.0
+      },
+      "avg_sharpe": -0.843,
+      "std_sharpe": 7.604,
+      "windows": 283,
+      "win_rate": 0.417
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 21.0,
+        "p3": 45.0
+      },
+      "avg_sharpe": -0.224,
+      "std_sharpe": 7.354,
+      "windows": 283,
+      "win_rate": 0.456
+    }
+  },
+  "TAO_9m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 27.0
+      },
+      "avg_sharpe": 2.71,
+      "std_sharpe": 10.506,
+      "windows": 268,
+      "win_rate": 0.556
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "short",
+      "strategy": "meanrev",
+      "params": {
+        "p": 9.0
+      },
+      "avg_sharpe": 11.058,
+      "std_sharpe": 36.888,
+      "windows": 15,
+      "win_rate": 0.667
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 10.0,
+        "r2": 15.0,
+        "r3": 20.0,
+        "r4": 30.0
+      },
+      "avg_sharpe": 15.574,
+      "std_sharpe": 12.223,
+      "windows": 12,
+      "win_rate": 0.917
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 25.105,
+      "std_sharpe": 6.19,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "fast": 7.0,
+        "slow": 35.0
+      },
+      "avg_sharpe": 25.53,
+      "std_sharpe": 12.97,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 19.472,
+      "std_sharpe": 35.627,
+      "windows": 12,
+      "win_rate": 0.75
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 17.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 33.33,
+      "std_sharpe": 22.421,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 14.0,
+        "sf": 7.0,
+        "qqe_m": 4.0
+      },
+      "avg_sharpe": 8.006,
+      "std_sharpe": 15.509,
+      "windows": 8,
+      "win_rate": 0.875
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 29.53,
+      "std_sharpe": 42.452,
+      "windows": 25,
+      "win_rate": 0.88
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": 69.233,
+      "std_sharpe": 72.382,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 7.0
+      },
+      "avg_sharpe": 2.67,
+      "std_sharpe": 16.917,
+      "windows": 266,
+      "win_rate": 0.515
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 11.0,
+        "p2": 27.0,
+        "p3": 25.0
+      },
+      "avg_sharpe": 0.751,
+      "std_sharpe": 9.305,
+      "windows": 278,
+      "win_rate": 0.468
+    }
+  },
+  "TAO_18m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 6.576,
+      "std_sharpe": 20.388,
+      "windows": 168,
+      "win_rate": 0.589
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 9.0
+      },
+      "avg_sharpe": 26.969,
+      "std_sharpe": 51.565,
+      "windows": 20,
+      "win_rate": 0.75
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 10.0,
+        "r2": 10.0,
+        "r3": 20.0,
+        "r4": 30.0
+      },
+      "avg_sharpe": 18.945,
+      "std_sharpe": 6.927,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 11.0
+      },
+      "avg_sharpe": 22.702,
+      "std_sharpe": 9.406,
+      "windows": 5,
+      "win_rate": 1.0
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "fast": 3.0,
+        "slow": 15.0
+      },
+      "avg_sharpe": 17.475,
+      "std_sharpe": 8.77,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 0.97,
+      "std_sharpe": 11.008,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 8.0,
+        "ch": 6.0
+      },
+      "avg_sharpe": 24.552,
+      "std_sharpe": 22.614,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 17.0,
+        "sf": 5.0,
+        "qqe_m": 4.0
+      },
+      "avg_sharpe": 17.034,
+      "std_sharpe": 41.856,
+      "windows": 11,
+      "win_rate": 0.818
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": 21.322,
+      "std_sharpe": 23.82,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": -0.897,
+      "std_sharpe": 6.411,
+      "windows": 175,
+      "win_rate": 0.446
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 7.0
+      },
+      "avg_sharpe": 6.436,
+      "std_sharpe": 24.471,
+      "windows": 136,
+      "win_rate": 0.618
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 11.0,
+        "p2": 27.0,
+        "p3": 30.0
+      },
+      "avg_sharpe": 3.03,
+      "std_sharpe": 12.481,
+      "windows": 168,
+      "win_rate": 0.554
+    }
+  },
+  "XRP_3m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 23.0
+      },
+      "avg_sharpe": -12.486,
+      "std_sharpe": 20.317,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 8.205,
+      "std_sharpe": 33.329,
+      "windows": 15,
+      "win_rate": 0.533
+    },
+    "KST": null,
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 17.0,
+        "ch": 15.0
+      },
+      "avg_sharpe": 19.97,
+      "std_sharpe": 3.861,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 8.0,
+        "sf": 7.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 11.596,
+      "std_sharpe": 23.119,
+      "windows": 9,
+      "win_rate": 0.667
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": 12.5,
+      "std_sharpe": 30.853,
+      "windows": 132,
+      "win_rate": 0.561
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": -1.415,
+      "std_sharpe": 22.56,
+      "windows": 11,
+      "win_rate": 0.545
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": null,
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "XRP_6m": {
+    "RSI": null,
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 19.0
+      },
+      "avg_sharpe": 0.331,
+      "std_sharpe": 46.843,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 15.0,
+        "r2": 25.0,
+        "r3": 20.0,
+        "r4": 30.0
+      },
+      "avg_sharpe": 10.19,
+      "std_sharpe": 16.539,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 11.0,
+        "ch": 12.0
+      },
+      "avg_sharpe": 19.225,
+      "std_sharpe": 4.269,
+      "windows": 6,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 20.0,
+        "sf": 7.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 1.489,
+      "std_sharpe": 31.004,
+      "windows": 12,
+      "win_rate": 0.583
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": 20.071,
+      "std_sharpe": 109.495,
+      "windows": 40,
+      "win_rate": 0.6
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 4.471,
+      "std_sharpe": 16.37,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": null,
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "XRP_9m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 2.71,
+      "std_sharpe": 47.145,
+      "windows": 269,
+      "win_rate": 0.442
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 10.756,
+      "std_sharpe": 43.934,
+      "windows": 11,
+      "win_rate": 0.727
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 20.0,
+        "r2": 15.0,
+        "r3": 20.0,
+        "r4": 20.0
+      },
+      "avg_sharpe": 8.774,
+      "std_sharpe": 14.309,
+      "windows": 8,
+      "win_rate": 0.75
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 11.175,
+      "std_sharpe": 20.247,
+      "windows": 10,
+      "win_rate": 0.7
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 17.0,
+        "ch": 12.0
+      },
+      "avg_sharpe": 50.578,
+      "std_sharpe": 35.765,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 11.0,
+        "sf": 7.0,
+        "qqe_m": 4.0
+      },
+      "avg_sharpe": 1.449,
+      "std_sharpe": 19.341,
+      "windows": 32,
+      "win_rate": 0.531
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 12.217,
+      "std_sharpe": 34.97,
+      "windows": 43,
+      "win_rate": 0.651
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 9.538,
+      "std_sharpe": 28.466,
+      "windows": 6,
+      "win_rate": 0.5
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 0.326,
+      "std_sharpe": 14.45,
+      "windows": 259,
+      "win_rate": 0.483
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 18.0,
+        "p3": 50.0
+      },
+      "avg_sharpe": -0.287,
+      "std_sharpe": 11.403,
+      "windows": 276,
+      "win_rate": 0.446
+    }
+  },
+  "XRP_18m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 27.0
+      },
+      "avg_sharpe": 0.582,
+      "std_sharpe": 10.716,
+      "windows": 156,
+      "win_rate": 0.462
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": -0.14,
+      "std_sharpe": 5.249,
+      "windows": 12,
+      "win_rate": 0.5
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 10.0,
+        "r2": 10.0,
+        "r3": 15.0,
+        "r4": 30.0
+      },
+      "avg_sharpe": 7.902,
+      "std_sharpe": 6.028,
+      "windows": 6,
+      "win_rate": 0.833
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 43.536,
+      "std_sharpe": 46.9,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 30.56,
+      "std_sharpe": 16.907,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 17.0,
+        "sf": 9.0,
+        "qqe_m": 6.0
+      },
+      "avg_sharpe": 24.516,
+      "std_sharpe": 18.705,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": 15.133,
+      "std_sharpe": 17.877,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 2.283,
+      "std_sharpe": 44.809,
+      "windows": 10,
+      "win_rate": 0.5
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 17.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 3.185,
+      "std_sharpe": 17.126,
+      "windows": 146,
+      "win_rate": 0.534
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 11.0,
+        "p2": 27.0,
+        "p3": 40.0
+      },
+      "avg_sharpe": -0.016,
+      "std_sharpe": 10.027,
+      "windows": 166,
+      "win_rate": 0.452
+    }
+  },
+  "ZEC_3m": {
+    "RSI": null,
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 9.0
+      },
+      "avg_sharpe": 8.72,
+      "std_sharpe": 13.877,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "KST": null,
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 23.0
+      },
+      "avg_sharpe": 12.395,
+      "std_sharpe": 15.498,
+      "windows": 8,
+      "win_rate": 0.875
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "fast": 5.0,
+        "slow": 35.0
+      },
+      "avg_sharpe": 14.679,
+      "std_sharpe": 4.374,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "ap": 11.0,
+        "ch": 6.0
+      },
+      "avg_sharpe": 28.202,
+      "std_sharpe": 9.356,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 17.0,
+        "sf": 5.0,
+        "qqe_m": 4.0
+      },
+      "avg_sharpe": 3.506,
+      "std_sharpe": 22.486,
+      "windows": 64,
+      "win_rate": 0.562
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": 30.76,
+      "std_sharpe": 231.686,
+      "windows": 118,
+      "win_rate": 0.61
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": 12.711,
+      "std_sharpe": 13.717,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 19.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": -1.657,
+      "std_sharpe": 8.391,
+      "windows": 426,
+      "win_rate": 0.411
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p1": 11.0,
+        "p2": 15.0,
+        "p3": 45.0
+      },
+      "avg_sharpe": -2.808,
+      "std_sharpe": 37.943,
+      "windows": 4,
+      "win_rate": 0.5
+    }
+  },
+  "ZEC_6m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 0.146,
+      "std_sharpe": 8.152,
+      "windows": 281,
+      "win_rate": 0.431
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0
+      },
+      "avg_sharpe": 14.569,
+      "std_sharpe": 66.513,
+      "windows": 8,
+      "win_rate": 0.5
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 20.0,
+        "r2": 25.0,
+        "r3": 15.0,
+        "r4": 35.0
+      },
+      "avg_sharpe": 8.352,
+      "std_sharpe": 15.933,
+      "windows": 8,
+      "win_rate": 0.75
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 21.0
+      },
+      "avg_sharpe": 20.79,
+      "std_sharpe": 11.098,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "fast": 3.0,
+        "slow": 30.0
+      },
+      "avg_sharpe": 17.075,
+      "std_sharpe": 4.408,
+      "windows": 6,
+      "win_rate": 1.0
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 17.611,
+      "std_sharpe": 19.972,
+      "windows": 32,
+      "win_rate": 0.781
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 20.0,
+        "sf": 9.0,
+        "qqe_m": 6.0
+      },
+      "avg_sharpe": 5.781,
+      "std_sharpe": 10.883,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": 12.146,
+      "std_sharpe": 40.224,
+      "windows": 20,
+      "win_rate": 0.65
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 5.381,
+      "std_sharpe": 21.386,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 19.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": -1.598,
+      "std_sharpe": 10.532,
+      "windows": 282,
+      "win_rate": 0.411
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "ZEC_9m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 1.812,
+      "std_sharpe": 13.915,
+      "windows": 268,
+      "win_rate": 0.459
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0
+      },
+      "avg_sharpe": 7.1,
+      "std_sharpe": 41.497,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 15.0,
+        "r2": 10.0,
+        "r3": 30.0,
+        "r4": 40.0
+      },
+      "avg_sharpe": 22.939,
+      "std_sharpe": 0.702,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 24.527,
+      "std_sharpe": 14.432,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "fast": 7.0,
+        "slow": 30.0
+      },
+      "avg_sharpe": 17.011,
+      "std_sharpe": 7.266,
+      "windows": 6,
+      "win_rate": 1.0
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 15.0
+      },
+      "avg_sharpe": 44.412,
+      "std_sharpe": 37.439,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 20.0,
+        "sf": 3.0,
+        "qqe_m": 3.0
+      },
+      "avg_sharpe": 14.071,
+      "std_sharpe": 26.607,
+      "windows": 6,
+      "win_rate": 0.667
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": 19.426,
+      "std_sharpe": 28.02,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": 5.9,
+      "std_sharpe": 7.797,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 17.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 1.393,
+      "std_sharpe": 21.444,
+      "windows": 270,
+      "win_rate": 0.452
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 11.0,
+        "p2": 18.0,
+        "p3": 25.0
+      },
+      "avg_sharpe": -0.411,
+      "std_sharpe": 9.356,
+      "windows": 282,
+      "win_rate": 0.457
+    }
+  },
+  "ZEC_18m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 2.26,
+      "std_sharpe": 13.74,
+      "windows": 159,
+      "win_rate": 0.509
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "short",
+      "strategy": "meanrev",
+      "params": {
+        "p": 9.0
+      },
+      "avg_sharpe": 2.841,
+      "std_sharpe": 3.357,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 20.0,
+        "r2": 25.0,
+        "r3": 15.0,
+        "r4": 40.0
+      },
+      "avg_sharpe": 17.885,
+      "std_sharpe": 3.994,
+      "windows": 8,
+      "win_rate": 1.0
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 7.0
+      },
+      "avg_sharpe": 25.065,
+      "std_sharpe": 10.905,
+      "windows": 7,
+      "win_rate": 1.0
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "fast": 9.0,
+        "slow": 20.0
+      },
+      "avg_sharpe": 21.961,
+      "std_sharpe": 4.351,
+      "windows": 6,
+      "win_rate": 1.0
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 8.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 30.631,
+      "std_sharpe": 33.62,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 20.0,
+        "sf": 7.0,
+        "qqe_m": 6.0
+      },
+      "avg_sharpe": 10.524,
+      "std_sharpe": 11.355,
+      "windows": 13,
+      "win_rate": 0.846
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 21.339,
+      "std_sharpe": 23.157,
+      "windows": 7,
+      "win_rate": 0.857
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": 1.321,
+      "std_sharpe": 19.352,
+      "windows": 20,
+      "win_rate": 0.55
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 5.36,
+      "std_sharpe": 21.104,
+      "windows": 129,
+      "win_rate": 0.496
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 27.0,
+        "p3": 30.0
+      },
+      "avg_sharpe": 1.204,
+      "std_sharpe": 14.259,
+      "windows": 160,
+      "win_rate": 0.463
+    }
+  },
+  "SUI_3m": {
+    "RSI": null,
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 9.0
+      },
+      "avg_sharpe": 37.316,
+      "std_sharpe": 32.337,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 15.0,
+        "r2": 15.0,
+        "r3": 15.0,
+        "r4": 40.0
+      },
+      "avg_sharpe": 9.292,
+      "std_sharpe": 14.684,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 0.841,
+      "std_sharpe": 8.783,
+      "windows": 6,
+      "win_rate": 0.667
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "ap": 17.0,
+        "ch": 6.0
+      },
+      "avg_sharpe": 24.308,
+      "std_sharpe": 35.504,
+      "windows": 12,
+      "win_rate": 0.833
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 11.0,
+        "sf": 5.0,
+        "qqe_m": 3.0
+      },
+      "avg_sharpe": 0.99,
+      "std_sharpe": 22.228,
+      "windows": 91,
+      "win_rate": 0.484
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": 15.132,
+      "std_sharpe": 44.204,
+      "windows": 48,
+      "win_rate": 0.625
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 13.255,
+      "std_sharpe": 27.117,
+      "windows": 5,
+      "win_rate": 0.6
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": null,
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "SUI_6m": {
+    "RSI": null,
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "short",
+      "strategy": "meanrev",
+      "params": {
+        "p": 13.0
+      },
+      "avg_sharpe": 6.028,
+      "std_sharpe": 9.563,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 10.0,
+        "r2": 20.0,
+        "r3": 15.0,
+        "r4": 40.0
+      },
+      "avg_sharpe": 9.489,
+      "std_sharpe": 11.44,
+      "windows": 6,
+      "win_rate": 0.833
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 62.381,
+      "std_sharpe": 171.246,
+      "windows": 14,
+      "win_rate": 0.929
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 5.0,
+        "sf": 3.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 20.731,
+      "std_sharpe": 28.065,
+      "windows": 5,
+      "win_rate": 0.4
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": 46.16,
+      "std_sharpe": 96.286,
+      "windows": 10,
+      "win_rate": 0.7
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": 1.443,
+      "std_sharpe": 19.017,
+      "windows": 16,
+      "win_rate": 0.625
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 19.0,
+        "smooth": 5.0
+      },
+      "avg_sharpe": -1.239,
+      "std_sharpe": 8.43,
+      "windows": 283,
+      "win_rate": 0.424
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 24.0,
+        "p3": 25.0
+      },
+      "avg_sharpe": -0.762,
+      "std_sharpe": 11.924,
+      "windows": 281,
+      "win_rate": 0.409
+    }
+  },
+  "SUI_9m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 23.0
+      },
+      "avg_sharpe": 0.735,
+      "std_sharpe": 13.039,
+      "windows": 280,
+      "win_rate": 0.421
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "short",
+      "strategy": "meanrev",
+      "params": {
+        "p": 11.0
+      },
+      "avg_sharpe": 15.371,
+      "std_sharpe": 10.415,
+      "windows": 5,
+      "win_rate": 1.0
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 20.0,
+        "r2": 10.0,
+        "r3": 30.0,
+        "r4": 35.0
+      },
+      "avg_sharpe": 8.976,
+      "std_sharpe": 11.731,
+      "windows": 7,
+      "win_rate": 0.857
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 24.144,
+      "std_sharpe": 7.344,
+      "windows": 9,
+      "win_rate": 1.0
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 17.0,
+        "ch": 15.0
+      },
+      "avg_sharpe": 108.082,
+      "std_sharpe": 110.007,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 17.0,
+        "sf": 3.0,
+        "qqe_m": 6.0
+      },
+      "avg_sharpe": 7.195,
+      "std_sharpe": 13.547,
+      "windows": 7,
+      "win_rate": 0.714
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": 17.203,
+      "std_sharpe": 8.952,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 15.021,
+      "std_sharpe": 11.021,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 1.475,
+      "std_sharpe": 15.763,
+      "windows": 256,
+      "win_rate": 0.504
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 21.0,
+        "p3": 45.0
+      },
+      "avg_sharpe": 0.231,
+      "std_sharpe": 11.624,
+      "windows": 279,
+      "win_rate": 0.437
+    }
+  },
+  "SUI_18m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 2.203,
+      "std_sharpe": 11.097,
+      "windows": 161,
+      "win_rate": 0.553
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 177.573,
+      "std_sharpe": 257.941,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 15.0,
+        "r2": 10.0,
+        "r3": 25.0,
+        "r4": 40.0
+      },
+      "avg_sharpe": 19.782,
+      "std_sharpe": 10.967,
+      "windows": 10,
+      "win_rate": 1.0
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 21.815,
+      "std_sharpe": 20.744,
+      "windows": 5,
+      "win_rate": 1.0
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 14.0,
+        "ch": 12.0
+      },
+      "avg_sharpe": 19.946,
+      "std_sharpe": 2.979,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 11.0,
+        "sf": 9.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 7.233,
+      "std_sharpe": 7.939,
+      "windows": 6,
+      "win_rate": 0.667
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": 8.774,
+      "std_sharpe": 14.561,
+      "windows": 13,
+      "win_rate": 0.615
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": -0.49,
+      "std_sharpe": 16.426,
+      "windows": 22,
+      "win_rate": 0.455
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 5.704,
+      "std_sharpe": 16.814,
+      "windows": 123,
+      "win_rate": 0.626
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 11.0,
+        "p2": 18.0,
+        "p3": 30.0
+      },
+      "avg_sharpe": 0.375,
+      "std_sharpe": 15.478,
+      "windows": 171,
+      "win_rate": 0.433
+    }
+  },
+  "WLD_3m": {
+    "RSI": null,
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 7.0
+      },
+      "avg_sharpe": 12.76,
+      "std_sharpe": 19.029,
+      "windows": 15,
+      "win_rate": 0.8
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 15.0,
+        "r2": 15.0,
+        "r3": 20.0,
+        "r4": 40.0
+      },
+      "avg_sharpe": 2.416,
+      "std_sharpe": 9.513,
+      "windows": 6,
+      "win_rate": 0.667
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 12.0
+      },
+      "avg_sharpe": 12.309,
+      "std_sharpe": 9.001,
+      "windows": 11,
+      "win_rate": 0.818
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 8.0,
+        "sf": 7.0,
+        "qqe_m": 6.0
+      },
+      "avg_sharpe": 2.696,
+      "std_sharpe": 16.334,
+      "windows": 23,
+      "win_rate": 0.522
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": 12.661,
+      "std_sharpe": 28.998,
+      "windows": 84,
+      "win_rate": 0.655
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": -2.394,
+      "std_sharpe": 24.912,
+      "windows": 60,
+      "win_rate": 0.417
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": null,
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "WLD_6m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 0.001,
+      "std_sharpe": 8.833,
+      "windows": 281,
+      "win_rate": 0.423
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "short",
+      "strategy": "meanrev",
+      "params": {
+        "p": 13.0
+      },
+      "avg_sharpe": 23.653,
+      "std_sharpe": 23.0,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 20.0,
+        "r2": 15.0,
+        "r3": 15.0,
+        "r4": 25.0
+      },
+      "avg_sharpe": 10.336,
+      "std_sharpe": 10.512,
+      "windows": 6,
+      "win_rate": 0.833
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 15.0
+      },
+      "avg_sharpe": 22.015,
+      "std_sharpe": 1.719,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "rsi_p": 5.0,
+        "sf": 5.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 1.324,
+      "std_sharpe": 24.571,
+      "windows": 42,
+      "win_rate": 0.524
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 10.306,
+      "std_sharpe": 47.44,
+      "windows": 113,
+      "win_rate": 0.549
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": -2.73,
+      "std_sharpe": 17.556,
+      "windows": 118,
+      "win_rate": 0.424
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": -0.48,
+      "std_sharpe": 11.599,
+      "windows": 283,
+      "win_rate": 0.445
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 11.0,
+        "p2": 27.0,
+        "p3": 25.0
+      },
+      "avg_sharpe": -0.941,
+      "std_sharpe": 7.107,
+      "windows": 283,
+      "win_rate": 0.41
+    }
+  },
+  "WLD_9m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 27.0
+      },
+      "avg_sharpe": 1.138,
+      "std_sharpe": 12.78,
+      "windows": 271,
+      "win_rate": 0.469
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 14.278,
+      "std_sharpe": 28.442,
+      "windows": 5,
+      "win_rate": 0.6
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 5.0,
+        "r2": 15.0,
+        "r3": 15.0,
+        "r4": 20.0
+      },
+      "avg_sharpe": 4.761,
+      "std_sharpe": 15.575,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 12.0
+      },
+      "avg_sharpe": 34.418,
+      "std_sharpe": 10.878,
+      "windows": 6,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 17.0,
+        "sf": 5.0,
+        "qqe_m": 6.0
+      },
+      "avg_sharpe": 12.556,
+      "std_sharpe": 16.233,
+      "windows": 10,
+      "win_rate": 0.7
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 12.144,
+      "std_sharpe": 29.342,
+      "windows": 14,
+      "win_rate": 0.643
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 5.398,
+      "std_sharpe": 15.803,
+      "windows": 5,
+      "win_rate": 0.6
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 6.838,
+      "std_sharpe": 53.792,
+      "windows": 253,
+      "win_rate": 0.494
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 18.0,
+        "p3": 50.0
+      },
+      "avg_sharpe": -0.153,
+      "std_sharpe": 11.259,
+      "windows": 275,
+      "win_rate": 0.44
+    }
+  },
+  "WLD_18m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 1.876,
+      "std_sharpe": 12.725,
+      "windows": 153,
+      "win_rate": 0.503
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 13.0
+      },
+      "avg_sharpe": 22.367,
+      "std_sharpe": 29.953,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 20.0,
+        "r2": 20.0,
+        "r3": 20.0,
+        "r4": 35.0
+      },
+      "avg_sharpe": 56.39,
+      "std_sharpe": 45.697,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 17.0,
+        "ch": 12.0
+      },
+      "avg_sharpe": 27.408,
+      "std_sharpe": 8.459,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 11.0,
+        "sf": 5.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 12.87,
+      "std_sharpe": 25.033,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": 13.328,
+      "std_sharpe": 15.052,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "MFI": null,
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 17.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 2.568,
+      "std_sharpe": 21.971,
+      "windows": 151,
+      "win_rate": 0.49
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 15.0,
+        "p3": 25.0
+      },
+      "avg_sharpe": 1.556,
+      "std_sharpe": 14.713,
+      "windows": 165,
+      "win_rate": 0.491
+    }
+  },
+  "BNB_3m": {
+    "RSI": null,
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 17.0
+      },
+      "avg_sharpe": 19.995,
+      "std_sharpe": 40.717,
+      "windows": 11,
+      "win_rate": 0.727
+    },
+    "KST": null,
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 23.0
+      },
+      "avg_sharpe": 9.887,
+      "std_sharpe": 10.918,
+      "windows": 11,
+      "win_rate": 0.818
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "fast": 3.0,
+        "slow": 30.0
+      },
+      "avg_sharpe": 11.243,
+      "std_sharpe": 13.251,
+      "windows": 6,
+      "win_rate": 0.833
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 6.816,
+      "std_sharpe": 8.833,
+      "windows": 11,
+      "win_rate": 0.909
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 11.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 47.165,
+      "std_sharpe": 93.386,
+      "windows": 10,
+      "win_rate": 0.8
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "rsi_p": 8.0,
+        "sf": 3.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": -2.33,
+      "std_sharpe": 20.696,
+      "windows": 162,
+      "win_rate": 0.407
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": 14.406,
+      "std_sharpe": 25.646,
+      "windows": 27,
+      "win_rate": 0.593
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": -1.525,
+      "std_sharpe": 6.588,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": null,
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "BNB_6m": {
+    "RSI": null,
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 19.0
+      },
+      "avg_sharpe": 29.671,
+      "std_sharpe": 8.125,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "KST": null,
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 7.0
+      },
+      "avg_sharpe": 15.151,
+      "std_sharpe": 14.822,
+      "windows": 6,
+      "win_rate": 0.833
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "fast": 3.0,
+        "slow": 30.0
+      },
+      "avg_sharpe": 14.141,
+      "std_sharpe": 19.786,
+      "windows": 7,
+      "win_rate": 0.857
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "ap": 20.0,
+        "ch": 6.0
+      },
+      "avg_sharpe": 27.509,
+      "std_sharpe": 5.383,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 5.0,
+        "sf": 9.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 0.648,
+      "std_sharpe": 15.684,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 11.514,
+      "std_sharpe": 36.408,
+      "windows": 95,
+      "win_rate": 0.6
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": 1.403,
+      "std_sharpe": 24.971,
+      "windows": 18,
+      "win_rate": 0.444
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": null,
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "BNB_9m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 27.0
+      },
+      "avg_sharpe": -0.303,
+      "std_sharpe": 10.088,
+      "windows": 265,
+      "win_rate": 0.43
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "short",
+      "strategy": "meanrev",
+      "params": {
+        "p": 9.0
+      },
+      "avg_sharpe": 8.227,
+      "std_sharpe": 25.859,
+      "windows": 12,
+      "win_rate": 0.583
+    },
+    "KST": null,
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 18.177,
+      "std_sharpe": 8.911,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "fast": 3.0,
+        "slow": 30.0
+      },
+      "avg_sharpe": 15.405,
+      "std_sharpe": 4.2,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 8.081,
+      "std_sharpe": 21.309,
+      "windows": 6,
+      "win_rate": 0.667
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 11.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 20.111,
+      "std_sharpe": 3.615,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 5.0,
+        "sf": 9.0,
+        "qqe_m": 3.0
+      },
+      "avg_sharpe": 4.234,
+      "std_sharpe": 14.063,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 12.676,
+      "std_sharpe": 13.322,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 16.044,
+      "std_sharpe": 70.145,
+      "windows": 5,
+      "win_rate": 0.4
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 7.0
+      },
+      "avg_sharpe": 0.691,
+      "std_sharpe": 15.047,
+      "windows": 269,
+      "win_rate": 0.435
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 21.0,
+        "p3": 35.0
+      },
+      "avg_sharpe": -1.265,
+      "std_sharpe": 9.501,
+      "windows": 272,
+      "win_rate": 0.401
+    }
+  },
+  "BNB_18m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 1.427,
+      "std_sharpe": 12.563,
+      "windows": 162,
+      "win_rate": 0.481
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "short",
+      "strategy": "meanrev",
+      "params": {
+        "p": 9.0
+      },
+      "avg_sharpe": 9.798,
+      "std_sharpe": 19.906,
+      "windows": 7,
+      "win_rate": 0.714
+    },
+    "KST": null,
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": {
+      "indicator": "Momentum",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "p": 19.0
+      },
+      "avg_sharpe": 21.731,
+      "std_sharpe": 23.121,
+      "windows": 6,
+      "win_rate": 0.833
+    },
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": {
+      "indicator": "AO",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "fast": 7.0,
+        "slow": 20.0
+      },
+      "avg_sharpe": 14.165,
+      "std_sharpe": 6.85,
+      "windows": 9,
+      "win_rate": 0.889
+    },
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 4.663,
+      "std_sharpe": 13.42,
+      "windows": 5,
+      "win_rate": 0.6
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 12.0
+      },
+      "avg_sharpe": 24.128,
+      "std_sharpe": 8.363,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 5.0,
+        "sf": 7.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 9.408,
+      "std_sharpe": 25.044,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 8.766,
+      "std_sharpe": 20.955,
+      "windows": 13,
+      "win_rate": 0.692
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 10.954,
+      "std_sharpe": 10.443,
+      "windows": 5,
+      "win_rate": 0.8
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 7.0
+      },
+      "avg_sharpe": 6.486,
+      "std_sharpe": 28.212,
+      "windows": 135,
+      "win_rate": 0.556
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 8.0,
+        "p2": 21.0,
+        "p3": 45.0
+      },
+      "avg_sharpe": 0.699,
+      "std_sharpe": 14.813,
+      "windows": 171,
+      "win_rate": 0.415
+    }
+  },
+  "DOGE_3m": {
+    "RSI": null,
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0
+      },
+      "avg_sharpe": 10.93,
+      "std_sharpe": 36.275,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "KST": null,
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 30.901,
+      "std_sharpe": 39.495,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 15.0
+      },
+      "avg_sharpe": 26.986,
+      "std_sharpe": 7.876,
+      "windows": 5,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 8.0,
+        "sf": 9.0,
+        "qqe_m": 6.0
+      },
+      "avg_sharpe": 4.904,
+      "std_sharpe": 19.133,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": 7.778,
+      "std_sharpe": 30.589,
+      "windows": 54,
+      "win_rate": 0.556
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 6.462,
+      "std_sharpe": 10.798,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": null,
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "DOGE_6m": {
+    "RSI": null,
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 25.631,
+      "std_sharpe": 1.951,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 10.0,
+        "r2": 10.0,
+        "r3": 30.0,
+        "r4": 30.0
+      },
+      "avg_sharpe": 7.713,
+      "std_sharpe": 12.013,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 9.134,
+      "std_sharpe": 15.9,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 15.0
+      },
+      "avg_sharpe": 17.652,
+      "std_sharpe": 9.945,
+      "windows": 5,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 11.0,
+        "sf": 9.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 8.005,
+      "std_sharpe": 75.749,
+      "windows": 32,
+      "win_rate": 0.438
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": 25.099,
+      "std_sharpe": 90.938,
+      "windows": 25,
+      "win_rate": 0.6
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 15.788,
+      "std_sharpe": 20.533,
+      "windows": 5,
+      "win_rate": 0.8
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 19.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": -0.923,
+      "std_sharpe": 10.381,
+      "windows": 283,
+      "win_rate": 0.42
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "DOGE_9m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 1.144,
+      "std_sharpe": 12.335,
+      "windows": 269,
+      "win_rate": 0.472
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 13.0
+      },
+      "avg_sharpe": 50.426,
+      "std_sharpe": 145.767,
+      "windows": 7,
+      "win_rate": 0.714
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 15.0,
+        "r2": 15.0,
+        "r3": 30.0,
+        "r4": 20.0
+      },
+      "avg_sharpe": 21.209,
+      "std_sharpe": 14.139,
+      "windows": 6,
+      "win_rate": 1.0
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 25.111,
+      "std_sharpe": 8.762,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 17.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 42.588,
+      "std_sharpe": 133.226,
+      "windows": 27,
+      "win_rate": 0.778
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 17.0,
+        "sf": 7.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 17.281,
+      "std_sharpe": 4.991,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": 17.434,
+      "std_sharpe": 18.196,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": 19.146,
+      "std_sharpe": 23.116,
+      "windows": 5,
+      "win_rate": 0.6
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 7.0
+      },
+      "avg_sharpe": 1.629,
+      "std_sharpe": 15.716,
+      "windows": 266,
+      "win_rate": 0.451
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 27.0,
+        "p3": 45.0
+      },
+      "avg_sharpe": -0.479,
+      "std_sharpe": 9.438,
+      "windows": 279,
+      "win_rate": 0.477
+    }
+  },
+  "DOGE_18m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 3.762,
+      "std_sharpe": 14.496,
+      "windows": 147,
+      "win_rate": 0.558
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 14.45,
+      "std_sharpe": 30.861,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 5.0,
+        "r2": 20.0,
+        "r3": 25.0,
+        "r4": 40.0
+      },
+      "avg_sharpe": 10.01,
+      "std_sharpe": 2.98,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 20.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 21.151,
+      "std_sharpe": 16.519,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 14.0,
+        "sf": 3.0,
+        "qqe_m": 6.0
+      },
+      "avg_sharpe": 26.637,
+      "std_sharpe": 59.701,
+      "windows": 10,
+      "win_rate": 0.7
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 16.487,
+      "std_sharpe": 16.31,
+      "windows": 11,
+      "win_rate": 0.818
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 0.545,
+      "std_sharpe": 18.819,
+      "windows": 12,
+      "win_rate": 0.417
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 6.152,
+      "std_sharpe": 18.721,
+      "windows": 116,
+      "win_rate": 0.552
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 11.0,
+        "p2": 21.0,
+        "p3": 30.0
+      },
+      "avg_sharpe": -0.204,
+      "std_sharpe": 10.238,
+      "windows": 168,
+      "win_rate": 0.47
+    }
+  },
+  "ENA_3m": {
+    "RSI": null,
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "short",
+      "strategy": "meanrev",
+      "params": {
+        "p": 19.0
+      },
+      "avg_sharpe": 13.158,
+      "std_sharpe": 3.468,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 20.0,
+        "r2": 15.0,
+        "r3": 30.0,
+        "r4": 35.0
+      },
+      "avg_sharpe": 4.878,
+      "std_sharpe": 9.957,
+      "windows": 5,
+      "win_rate": 0.6
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 17.0,
+        "ch": 15.0
+      },
+      "avg_sharpe": 36.222,
+      "std_sharpe": 20.355,
+      "windows": 3,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "meanrev",
+      "params": {
+        "rsi_p": 5.0,
+        "sf": 3.0,
+        "qqe_m": 3.0
+      },
+      "avg_sharpe": 8.456,
+      "std_sharpe": 0.886,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 12.899,
+      "std_sharpe": 167.242,
+      "windows": 289,
+      "win_rate": 0.491
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": -3.555,
+      "std_sharpe": 25.632,
+      "windows": 313,
+      "win_rate": 0.409
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 7.0
+      },
+      "avg_sharpe": -1.71,
+      "std_sharpe": 8.233,
+      "windows": 425,
+      "win_rate": 0.4
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "ENA_6m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": -0.87,
+      "std_sharpe": 7.764,
+      "windows": 283,
+      "win_rate": 0.424
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 7.0
+      },
+      "avg_sharpe": 2.21,
+      "std_sharpe": 25.785,
+      "windows": 7,
+      "win_rate": 0.429
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 10.0,
+        "r2": 20.0,
+        "r3": 25.0,
+        "r4": 40.0
+      },
+      "avg_sharpe": 4.275,
+      "std_sharpe": 18.365,
+      "windows": 10,
+      "win_rate": 0.8
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 14.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 28.119,
+      "std_sharpe": 1.874,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 20.0,
+        "sf": 9.0,
+        "qqe_m": 6.0
+      },
+      "avg_sharpe": 9.567,
+      "std_sharpe": 12.04,
+      "windows": 7,
+      "win_rate": 0.714
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": 16.881,
+      "std_sharpe": 27.786,
+      "windows": 15,
+      "win_rate": 0.667
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": -0.096,
+      "std_sharpe": 38.646,
+      "windows": 103,
+      "win_rate": 0.417
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 19.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": -1.029,
+      "std_sharpe": 10.468,
+      "windows": 283,
+      "win_rate": 0.42
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 18.0,
+        "p3": 30.0
+      },
+      "avg_sharpe": -0.321,
+      "std_sharpe": 8.361,
+      "windows": 279,
+      "win_rate": 0.437
+    }
+  },
+  "ENA_9m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 1.837,
+      "std_sharpe": 12.082,
+      "windows": 261,
+      "win_rate": 0.506
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 7.0
+      },
+      "avg_sharpe": 4.215,
+      "std_sharpe": 32.781,
+      "windows": 5,
+      "win_rate": 0.4
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 20.0,
+        "r2": 10.0,
+        "r3": 30.0,
+        "r4": 40.0
+      },
+      "avg_sharpe": 7.736,
+      "std_sharpe": 10.625,
+      "windows": 8,
+      "win_rate": 0.875
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 8.0,
+        "ch": 6.0
+      },
+      "avg_sharpe": 21.709,
+      "std_sharpe": 35.61,
+      "windows": 17,
+      "win_rate": 0.706
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 5.0,
+        "sf": 7.0,
+        "qqe_m": 3.0
+      },
+      "avg_sharpe": -0.69,
+      "std_sharpe": 19.535,
+      "windows": 147,
+      "win_rate": 0.401
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 12.19,
+      "std_sharpe": 25.472,
+      "windows": 26,
+      "win_rate": 0.692
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": -6.574,
+      "std_sharpe": 39.188,
+      "windows": 146,
+      "win_rate": 0.445
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 5.0
+      },
+      "avg_sharpe": 0.593,
+      "std_sharpe": 14.96,
+      "windows": 275,
+      "win_rate": 0.469
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 27.0,
+        "p3": 25.0
+      },
+      "avg_sharpe": 1.146,
+      "std_sharpe": 20.074,
+      "windows": 272,
+      "win_rate": 0.449
+    }
+  },
+  "ENA_18m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 3.48,
+      "std_sharpe": 12.887,
+      "windows": 156,
+      "win_rate": 0.59
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "short",
+      "strategy": "meanrev",
+      "params": {
+        "p": 13.0
+      },
+      "avg_sharpe": 8.469,
+      "std_sharpe": 7.041,
+      "windows": 3,
+      "win_rate": 0.667
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 15.0,
+        "r2": 10.0,
+        "r3": 25.0,
+        "r4": 25.0
+      },
+      "avg_sharpe": 8.907,
+      "std_sharpe": 17.508,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 14.0,
+        "ch": 6.0
+      },
+      "avg_sharpe": 13.203,
+      "std_sharpe": 13.836,
+      "windows": 9,
+      "win_rate": 0.778
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 5.0,
+        "sf": 9.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 0.417,
+      "std_sharpe": 14.283,
+      "windows": 8,
+      "win_rate": 0.625
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 20.765,
+      "std_sharpe": 19.357,
+      "windows": 6,
+      "win_rate": 0.833
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": -1.926,
+      "std_sharpe": 23.896,
+      "windows": 15,
+      "win_rate": 0.6
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 19.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 5.722,
+      "std_sharpe": 21.048,
+      "windows": 127,
+      "win_rate": 0.528
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 27.0,
+        "p3": 30.0
+      },
+      "avg_sharpe": 1.101,
+      "std_sharpe": 13.423,
+      "windows": 153,
+      "win_rate": 0.431
+    }
+  },
+  "AVAX_3m": {
+    "RSI": null,
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "short",
+      "strategy": "meanrev",
+      "params": {
+        "p": 17.0
+      },
+      "avg_sharpe": 11.899,
+      "std_sharpe": 14.905,
+      "windows": 7,
+      "win_rate": 0.714
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 15.0,
+        "r2": 10.0,
+        "r3": 15.0,
+        "r4": 35.0
+      },
+      "avg_sharpe": 8.897,
+      "std_sharpe": 18.834,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 13.62,
+      "std_sharpe": 0.932,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "ap": 14.0,
+        "ch": 6.0
+      },
+      "avg_sharpe": 37.629,
+      "std_sharpe": 37.675,
+      "windows": 8,
+      "win_rate": 0.875
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 14.0,
+        "sf": 3.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 3.99,
+      "std_sharpe": 20.503,
+      "windows": 32,
+      "win_rate": 0.531
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": 31.496,
+      "std_sharpe": 375.615,
+      "windows": 160,
+      "win_rate": 0.512
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": -2.211,
+      "std_sharpe": 20.139,
+      "windows": 9,
+      "win_rate": 0.444
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": null,
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "AVAX_6m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 19.0
+      },
+      "avg_sharpe": -15.903,
+      "std_sharpe": 22.585,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 7.0
+      },
+      "avg_sharpe": 15.387,
+      "std_sharpe": 22.645,
+      "windows": 4,
+      "win_rate": 0.5
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 15.0,
+        "r2": 20.0,
+        "r3": 30.0,
+        "r4": 25.0
+      },
+      "avg_sharpe": 9.367,
+      "std_sharpe": 13.482,
+      "windows": 6,
+      "win_rate": 0.667
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": {
+      "indicator": "OBV",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {},
+      "avg_sharpe": 5.938,
+      "std_sharpe": 13.928,
+      "windows": 4,
+      "win_rate": 0.75
+    },
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 17.0,
+        "ch": 9.0
+      },
+      "avg_sharpe": 26.675,
+      "std_sharpe": 16.821,
+      "windows": 6,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 8.0,
+        "sf": 7.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 14.319,
+      "std_sharpe": 13.202,
+      "windows": 6,
+      "win_rate": 0.833
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": 59.23,
+      "std_sharpe": 812.921,
+      "windows": 223,
+      "win_rate": 0.43
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 7.603,
+      "std_sharpe": 36.305,
+      "windows": 5,
+      "win_rate": 0.6
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 19.0,
+        "smooth": 5.0
+      },
+      "avg_sharpe": -1.864,
+      "std_sharpe": 9.666,
+      "windows": 283,
+      "win_rate": 0.41
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": null
+  },
+  "AVAX_9m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 0.542,
+      "std_sharpe": 11.698,
+      "windows": 268,
+      "win_rate": 0.455
+    },
+    "MACD": null,
+    "ADX": null,
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 20.0,
+        "r2": 25.0,
+        "r3": 15.0,
+        "r4": 30.0
+      },
+      "avg_sharpe": 14.599,
+      "std_sharpe": 6.272,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 17.0,
+        "ch": 15.0
+      },
+      "avg_sharpe": 62.507,
+      "std_sharpe": 42.19,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 20.0,
+        "sf": 5.0,
+        "qqe_m": 6.0
+      },
+      "avg_sharpe": 13.62,
+      "std_sharpe": 6.889,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": 17.778,
+      "std_sharpe": 21.443,
+      "windows": 9,
+      "win_rate": 0.778
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 4.525,
+      "std_sharpe": 10.196,
+      "windows": 7,
+      "win_rate": 0.714
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 21.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 5.947,
+      "std_sharpe": 72.117,
+      "windows": 254,
+      "win_rate": 0.48
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 24.0,
+        "p3": 30.0
+      },
+      "avg_sharpe": 0.005,
+      "std_sharpe": 11.85,
+      "windows": 270,
+      "win_rate": 0.452
+    }
+  },
+  "AVAX_18m": {
+    "RSI": {
+      "indicator": "RSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 2.975,
+      "std_sharpe": 12.69,
+      "windows": 160,
+      "win_rate": 0.519
+    },
+    "MACD": null,
+    "ADX": {
+      "indicator": "ADX",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 7.0
+      },
+      "avg_sharpe": 0.647,
+      "std_sharpe": 27.877,
+      "windows": 54,
+      "win_rate": 0.444
+    },
+    "KST": {
+      "indicator": "KST",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "r1": 15.0,
+        "r2": 20.0,
+        "r3": 20.0,
+        "r4": 40.0
+      },
+      "avg_sharpe": 23.368,
+      "std_sharpe": 13.83,
+      "windows": 6,
+      "win_rate": 1.0
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": null,
+    "Chandelier": null,
+    "ATR": null,
+    "Momentum": null,
+    "ROC": null,
+    "WilliamsR": null,
+    "AO": null,
+    "BB_PctB": null,
+    "VWAP": null,
+    "DonchianBO": null,
+    "TTMSqueeze": null,
+    "OBV": null,
+    "Lorentzian": null,
+    "WaveTrend": {
+      "indicator": "WaveTrend",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "ap": 17.0,
+        "ch": 12.0
+      },
+      "avg_sharpe": 19.47,
+      "std_sharpe": 14.811,
+      "windows": 8,
+      "win_rate": 0.875
+    },
+    "QQE": {
+      "indicator": "QQE",
+      "direction": "short",
+      "strategy": "momentum",
+      "params": {
+        "rsi_p": 8.0,
+        "sf": 7.0,
+        "qqe_m": 5.0
+      },
+      "avg_sharpe": 15.208,
+      "std_sharpe": 20.857,
+      "windows": 10,
+      "win_rate": 0.7
+    },
+    "AroonOsc": {
+      "indicator": "AroonOsc",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": 33.768,
+      "std_sharpe": 13.953,
+      "windows": 4,
+      "win_rate": 1.0
+    },
+    "MFI": {
+      "indicator": "MFI",
+      "direction": "long",
+      "strategy": "momentum",
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": -2.367,
+      "std_sharpe": 19.118,
+      "windows": 20,
+      "win_rate": 0.4
+    },
+    "CMF": null,
+    "Vortex": null,
+    "StochRSI": {
+      "indicator": "StochRSI",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p": 19.0,
+        "smooth": 9.0
+      },
+      "avg_sharpe": 2.754,
+      "std_sharpe": 15.894,
+      "windows": 128,
+      "win_rate": 0.539
+    },
+    "Coppock": null,
+    "TRIX": null,
+    "UltimateOsc": {
+      "indicator": "UltimateOsc",
+      "direction": "long",
+      "strategy": "meanrev",
+      "params": {
+        "p1": 14.0,
+        "p2": 27.0,
+        "p3": 40.0
+      },
+      "avg_sharpe": 1.023,
+      "std_sharpe": 16.997,
+      "windows": 163,
+      "win_rate": 0.46
+    }
+  }
+}

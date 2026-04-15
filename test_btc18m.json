@@ -1,0 +1,140 @@
+{
+  "RSI": {
+    "indicator": "RSI",
+    "direction": "short",
+    "strategy": "meanrev",
+    "params": {
+      "p": 27.0
+    },
+    "avg_sharpe": 4.219,
+    "std_sharpe": 10.547,
+    "windows": 159,
+    "win_rate": 0.629
+  },
+  "CCI": {
+    "indicator": "CCI",
+    "direction": "long",
+    "strategy": "meanrev",
+    "params": {
+      "p": 29.0
+    },
+    "avg_sharpe": 6.237,
+    "std_sharpe": 12.871,
+    "windows": 127,
+    "win_rate": 0.638
+  },
+  "StochK": {
+    "indicator": "StochK",
+    "direction": "short",
+    "strategy": "meanrev",
+    "params": {
+      "p": 21.0
+    },
+    "avg_sharpe": 13.73,
+    "std_sharpe": 80.791,
+    "windows": 140,
+    "win_rate": 0.636
+  },
+  "StochD": {
+    "indicator": "StochD",
+    "direction": "short",
+    "strategy": "meanrev",
+    "params": {
+      "p": 29.0
+    },
+    "avg_sharpe": 17.276,
+    "std_sharpe": 22.595,
+    "windows": 72,
+    "win_rate": 0.833
+  },
+  "ADX": {
+    "indicator": "ADX",
+    "direction": "short",
+    "strategy": "momentum",
+    "params": {
+      "p": 21.0
+    },
+    "avg_sharpe": 1.128,
+    "std_sharpe": 6.537,
+    "windows": 44,
+    "win_rate": 0.682
+  },
+  "WilliamsR": null,
+  "KST": {
+    "indicator": "KST",
+    "direction": "short",
+    "strategy": "momentum",
+    "params": {
+      "r1": 10.0,
+      "r2": 10.0,
+      "r3": 20.0,
+      "r4": 20.0,
+      "s_": 5.0,
+      "sig": 15.0
+    },
+    "avg_sharpe": 2.769,
+    "std_sharpe": 10.423,
+    "windows": 18,
+    "win_rate": 0.556
+  },
+  "DPO": {
+    "indicator": "DPO",
+    "direction": "short",
+    "strategy": "momentum",
+    "params": {
+      "p": 35.0
+    },
+    "avg_sharpe": -0.638,
+    "std_sharpe": 8.587,
+    "windows": 174,
+    "win_rate": 0.466
+  },
+  "Fisher": null,
+  "Supertrend": null,
+  "Chandelier": null,
+  "MACDHist": {
+    "indicator": "MACDHist",
+    "direction": "long",
+    "strategy": "meanrev",
+    "params": {
+      "f": 20.0,
+      "ss": 35.0,
+      "sig": 9.0
+    },
+    "avg_sharpe": 80.037,
+    "std_sharpe": 230.751,
+    "windows": 16,
+    "win_rate": 0.812
+  },
+  "MACDSignal": {
+    "indicator": "MACDSignal",
+    "direction": "long",
+    "strategy": "meanrev",
+    "params": {
+      "f": 16.0,
+      "ss": 35.0,
+      "sig": 5.0
+    },
+    "avg_sharpe": 64.314,
+    "std_sharpe": 30.056,
+    "windows": 3,
+    "win_rate": 1.0
+  },
+  "MACD": {
+    "indicator": "MACD",
+    "direction": "long",
+    "strategy": "meanrev",
+    "params": {
+      "f": 16.0,
+      "ss": 25.0,
+      "sig": 7.0
+    },
+    "avg_sharpe": 48.72,
+    "std_sharpe": 37.738,
+    "windows": 8,
+    "win_rate": 1.0
+  },
+  "PPO": null,
+  "PPOSignal": null,
+  "PPOHist": null
+}

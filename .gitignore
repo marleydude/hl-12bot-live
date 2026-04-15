@@ -1,0 +1,10 @@
+.key
+__pycache__/
+*.pyc
+12bot_state.json
+12bot_live.log
+12bot_watchdog.log
+audit_sl.py
+sweep*.py
+*.tmp
+.DS_Store

@@ -1,0 +1,1453 @@
+Full sweep: 12 coins × 27 indicators × 4 TFs × 7 TP/SL configs
+TP/SL grid: [{'tp': 1.0, 'sl': 0.5}, {'tp': 1.5, 'sl': 0.75}, {'tp': 2.0, 'sl': 1.0}, {'tp': 3.0, 'sl': 1.5}, {'tp': 4.0, 'sl': 2.0}, {'tp': 5.0, 'sl': 2.5}, {'tp': 0.0, 'sl': 0.0}]
+Timeframes: 3m, 6m, 9m, 18m
+Coins: BTC, ETH, SOL, TAO, XRP, ZEC, SUI, WLD, BNB, DOGE, ENA, AVAX
+
+
+=======================================================
+BTC: 129600 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [BTC 3m] 43201 bars | 426 windows
+    RSI            [mean] long  Sharpe=10548489.674  WR=41%  n=415  TP1/SL0  {'p': 15.0}
+    MACD           [mean] long  Sharpe=5355752.981  WR=46%  n=302  TP1/SL0  {'f': 20.0, 'ss': 30.0, 'sig': 15.0}
+    ADX            [mome] long  Sharpe= -0.663  WR=40%  n=10  TP1/SL0  {'p': 12.0}
+    KST            [mean] long  Sharpe=-10.234  WR=40%  n=139  TP2/SL1  {'r1': 5.0, 'r2': 20.0, 'r3': 15.0, 'r4': 40.0}
+    Fisher         [mean] long  Sharpe=-10.234  WR=40%  n=139  TP2/SL1  {'p': 30.0}
+    Supertrend     [mome] long  Sharpe=-10.234  WR=40%  n=139  TP2/SL1  {'p': 12.0, 'm': 15.0}
+    Chandelier     [mome] long  Sharpe=-10.234  WR=40%  n=139  TP2/SL1  {'p': 40.0}
+    ATR            [mome] long  Sharpe= -6.951  WR=44%  n=312  TP1/SL0  {'p': 30.0}
+    WilliamsR      [mean] long  Sharpe=-10.234  WR=40%  n=139  TP2/SL1  {'p': 5.0}
+    AO             [mean] long  Sharpe=  1.249  WR=49%  n=327  no TP/SL  {'fast': 9.0, 'slow': 40.0}
+    BB_PctB        [mean] long  Sharpe=-10.234  WR=40%  n=139  TP2/SL1  {'p': 30.0, 'n': 3.0}
+    VWAP           [mome] long  Sharpe=-10.234  WR=40%  n=139  TP2/SL1  {'p': 11.0}
+    DonchianBO     [mean] long  Sharpe=-10.234  WR=40%  n=139  TP2/SL1  {'p': 10.0}
+    TTMSqueeze     [mean] long  Sharpe=-10.135  WR=40%  n=141  TP2/SL1  {'bb_p': 15.0, 'bb_n': 20.0, 'kc_p': 10.0, 'kc_n': 15.0}
+    OBV            [mean] long  Sharpe=  1.927  WR=60%  n=5  no TP/SL  {}
+    WaveTrend      [mome] short Sharpe=  5.438  WR=63%  n=51  no TP/SL  {'ap': 20.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe= -3.612  WR=50%  n=8  no TP/SL  {'rsi_p': 20.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe= -0.145  WR=47%  n=189  no TP/SL  {'p': 30.0}
+    MFI            [mean] long  Sharpe=  2.492  WR=80%  n=5  TP1/SL0  {'p': 30.0}
+    CMF            [mean] long  Sharpe=-10.234  WR=40%  n=139  TP2/SL1  {'p': 35.0}
+    Vortex         [mean] long  Sharpe=-10.234  WR=40%  n=139  TP2/SL1  {'p': 20.0}
+    Coppock        [mean] long  Sharpe=-10.234  WR=40%  n=139  TP2/SL1  {'r1': 16.0, 'r2': 19.0, 'ema': 8.0}
+    TRIX           [mean] long  Sharpe=-10.234  WR=40%  n=139  TP2/SL1  {'p': 20.0, 'sig': 5.0}
+    UltimateOsc    [mome] long  Sharpe=3378445803.437  WR=100%  n=4  TP1/SL0  {'p1': 14.0, 'p2': 15.0, 'p3': 30.0}
+
+  ── 6m (21601 bars) ──
+  [BTC 6m] 21601 bars | 283 windows
+    RSI            [mome] long  Sharpe=702782596.904  WR=77%  n=13  TP2/SL1  {'p': 30.0}
+    MACD           [mean] long  Sharpe= 32.981  WR=97%  n=29  no TP/SL  {'f': 20.0, 'ss': 35.0, 'sig': 11.0}
+    ADX            [mome] long  Sharpe= -0.880  WR=67%  n=3  TP5/SL2  {'p': 7.0}
+    KST            [mean] long  Sharpe= -5.719  WR=41%  n=133  TP2/SL1  {'r1': 10.0, 'r2': 15.0, 'r3': 15.0, 'r4': 30.0}
+    Fisher         [mean] long  Sharpe= -5.719  WR=41%  n=133  TP2/SL1  {'p': 20.0}
+    Supertrend     [mome] long  Sharpe= -5.719  WR=41%  n=133  TP2/SL1  {'p': 15.0, 'm': 40.0}
+    Chandelier     [mome] long  Sharpe= -5.719  WR=41%  n=133  TP2/SL1  {'p': 30.0}
+    ATR            [mome] long  Sharpe= -5.543  WR=41%  n=133  TP2/SL1  {'p': 30.0}
+    WilliamsR      [mean] long  Sharpe= -5.719  WR=41%  n=133  TP2/SL1  {'p': 20.0}
+    AO             [mean] long  Sharpe=  7.978  WR=58%  n=125  no TP/SL  {'fast': 12.0, 'slow': 40.0}
+    BB_PctB        [mean] long  Sharpe= -5.719  WR=41%  n=133  TP2/SL1  {'p': 15.0, 'n': 3.0}
+    VWAP           [mome] long  Sharpe= -5.719  WR=41%  n=133  TP2/SL1  {'p': 11.0}
+    DonchianBO     [mean] long  Sharpe= -5.719  WR=41%  n=133  TP2/SL1  {'p': 50.0}
+    TTMSqueeze     [mome] long  Sharpe= 18.603  WR=100%  n=4  TP1/SL0  {'bb_p': 30.0, 'bb_n': 15.0, 'kc_p': 15.0, 'kc_n': 15.0}
+    OBV            [mean] long  Sharpe=  1.649  WR=60%  n=5  no TP/SL  {}
+    WaveTrend      [mome] short Sharpe= 10.159  WR=100%  n=3  no TP/SL  {'ap': 8.0, 'ch': 9.0}
+    QQE            [mean] long  Sharpe= -5.719  WR=41%  n=133  TP2/SL1  {'rsi_p': 20.0, 'sf': 7.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe=  1.341  WR=60%  n=38  no TP/SL  {'p': 35.0}
+    MFI            [mome] long  Sharpe=1094405954.102  WR=50%  n=4  TP1/SL0  {'p': 25.0}
+    CMF            [mean] long  Sharpe= -5.719  WR=41%  n=133  TP2/SL1  {'p': 20.0}
+    Vortex         [mean] long  Sharpe= -5.719  WR=41%  n=133  TP2/SL1  {'p': 40.0}
+    StochRSI       [mean] long  Sharpe= -1.328  WR=41%  n=278  TP1/SL0  {'p': 11.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe= -5.719  WR=41%  n=133  TP2/SL1  {'r1': 14.0, 'r2': 10.0, 'ema': 14.0}
+    TRIX           [mean] long  Sharpe= -5.719  WR=41%  n=133  TP2/SL1  {'p': 15.0, 'sig': 15.0}
+    UltimateOsc    [mome] long  Sharpe=1522693217.458  WR=100%  n=6  TP2/SL1  {'p1': 11.0, 'p2': 27.0, 'p3': 45.0}
+
+  ── 9m (14401 bars) ──
+  [BTC 9m] 14401 bars | 283 windows
+    RSI            [mome] long  Sharpe=597748502.047  WR=88%  n=16  TP1/SL0  {'p': 25.0}
+    MACD           [mean] long  Sharpe=45896876.781  WR=52%  n=226  TP1/SL0  {'f': 20.0, 'ss': 25.0, 'sig': 7.0}
+    ADX            [mean] long  Sharpe=70290112.386  WR=47%  n=176  TP1/SL0  {'p': 27.0}
+    KST            [mean] long  Sharpe=-11.089  WR=42%  n=135  TP2/SL1  {'r1': 20.0, 'r2': 25.0, 'r3': 30.0, 'r4': 30.0}
+    Fisher         [mean] long  Sharpe=-11.089  WR=42%  n=135  TP2/SL1  {'p': 20.0}
+    Supertrend     [mome] long  Sharpe=-11.089  WR=42%  n=135  TP2/SL1  {'p': 17.0, 'm': 20.0}
+    Chandelier     [mome] long  Sharpe=-11.089  WR=42%  n=135  TP2/SL1  {'p': 35.0}
+    ATR            [mome] long  Sharpe=-11.008  WR=42%  n=135  TP2/SL1  {'p': 15.0}
+    Momentum       [mean] long  Sharpe= -0.783  WR=47%  n=276  TP1/SL0  {'p': 25.0}
+    WilliamsR      [mean] long  Sharpe=-11.089  WR=42%  n=135  TP2/SL1  {'p': 10.0}
+    AO             [mean] long  Sharpe=16772532.534  WR=52%  n=261  TP1/SL0  {'fast': 9.0, 'slow': 15.0}
+    BB_PctB        [mean] long  Sharpe=-11.089  WR=42%  n=135  TP2/SL1  {'p': 10.0, 'n': 2.0}
+    VWAP           [mome] long  Sharpe=-11.089  WR=42%  n=135  TP2/SL1  {'p': 26.0}
+    DonchianBO     [mean] long  Sharpe=-11.089  WR=42%  n=135  TP2/SL1  {'p': 10.0}
+    TTMSqueeze     [mean] long  Sharpe=  6.012  WR=67%  n=9  no TP/SL  {'bb_p': 10.0, 'bb_n': 15.0, 'kc_p': 20.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe=  7.713  WR=67%  n=3  no TP/SL  {}
+    WaveTrend      [mean] long  Sharpe=15091814.610  WR=48%  n=186  TP1/SL0  {'ap': 5.0, 'ch': 3.0}
+    QQE            [mome] short Sharpe= 19.952  WR=100%  n=6  no TP/SL  {'rsi_p': 15.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe=43776235.284  WR=46%  n=100  TP1/SL0  {'p': 40.0}
+    MFI            [mean] long  Sharpe= 15.423  WR=100%  n=5  TP4/SL2  {'p': 20.0}
+    CMF            [mean] long  Sharpe=-11.089  WR=42%  n=135  TP2/SL1  {'p': 25.0}
+    Vortex         [mean] long  Sharpe=-11.089  WR=42%  n=135  TP2/SL1  {'p': 15.0}
+    StochRSI       [mean] long  Sharpe=33450012.380  WR=41%  n=202  TP1/SL0  {'p': 15.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe=-11.089  WR=42%  n=135  TP2/SL1  {'r1': 14.0, 'r2': 10.0, 'ema': 11.0}
+    TRIX           [mean] long  Sharpe=-11.089  WR=42%  n=135  TP2/SL1  {'p': 15.0, 'sig': 15.0}
+    UltimateOsc    [mome] long  Sharpe=2702756638.818  WR=80%  n=5  TP1/SL0  {'p1': 8.0, 'p2': 15.0, 'p3': 25.0}
+
+  ── 18m (7201 bars) ──
+  [BTC 18m] 7201 bars | 175 windows
+    RSI            [mome] long  Sharpe=482635074.799  WR=100%  n=14  TP1/SL0  {'p': 25.0}
+    MACD           [mean] long  Sharpe=80850965.100  WR=49%  n=113  TP2/SL1  {'f': 8.0, 'ss': 35.0, 'sig': 5.0}
+    ADX            [mome] long  Sharpe=1930540457.054  WR=57%  n=7  TP1/SL0  {'p': 7.0}
+    KST            [mean] long  Sharpe=20194805.438  WR=52%  n=139  TP1/SL0  {'r1': 15.0, 'r2': 25.0, 'r3': 15.0, 'r4': 40.0}
+    DPO            [mome] long  Sharpe= -1.307  WR=42%  n=175  TP1/SL0  {'p': 15.0}
+    Fisher         [mean] long  Sharpe=20194805.438  WR=52%  n=139  TP1/SL0  {'p': 10.0}
+    Supertrend     [mome] long  Sharpe=20194805.438  WR=52%  n=139  TP1/SL0  {'p': 13.0, 'm': 40.0}
+    Chandelier     [mome] long  Sharpe=20194805.438  WR=52%  n=139  TP1/SL0  {'p': 15.0}
+    ATR            [mome] long  Sharpe=20194805.438  WR=52%  n=139  TP1/SL0  {'p': 30.0}
+    Momentum       [mean] long  Sharpe=  0.394  WR=51%  n=172  TP1/SL0  {'p': 20.0}
+    WilliamsR      [mean] long  Sharpe=20194805.438  WR=52%  n=139  TP1/SL0  {'p': 15.0}
+    AO             [mean] long  Sharpe=69741673.255  WR=46%  n=131  TP2/SL1  {'fast': 6.0, 'slow': 30.0}
+    BB_PctB        [mean] long  Sharpe=20194805.438  WR=52%  n=139  TP1/SL0  {'p': 10.0, 'n': 1.0}
+    VWAP           [mome] long  Sharpe=20194805.438  WR=52%  n=139  TP1/SL0  {'p': 1.0}
+    DonchianBO     [mean] long  Sharpe=20194805.438  WR=52%  n=139  TP1/SL0  {'p': 30.0}
+    TTMSqueeze     [mean] long  Sharpe=20194805.438  WR=52%  n=139  TP1/SL0  {'bb_p': 30.0, 'bb_n': 25.0, 'kc_p': 25.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe=21592908.956  WR=56%  n=130  TP1/SL0  {}
+    WaveTrend      [mean] long  Sharpe=20341144.862  WR=53%  n=138  TP1/SL0  {'ap': 5.0, 'ch': 6.0}
+    QQE            [mean] long  Sharpe=116577600.789  WR=53%  n=140  TP1/SL0  {'rsi_p': 10.0, 'sf': 3.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe=70530214.209  WR=48%  n=85  TP1/SL0  {'p': 20.0}
+    MFI            [mome] long  Sharpe=675689157.363  WR=40%  n=10  TP1/SL0  {'p': 20.0}
+    CMF            [mean] long  Sharpe=20194805.438  WR=52%  n=139  TP1/SL0  {'p': 20.0}
+    Vortex         [mean] long  Sharpe=20194805.438  WR=52%  n=139  TP1/SL0  {'p': 20.0}
+    StochRSI       [mean] long  Sharpe=58368320.167  WR=55%  n=150  TP1/SL0  {'p': 21.0, 'smooth': 5.0}
+    Coppock        [mean] long  Sharpe=20194805.438  WR=52%  n=139  TP1/SL0  {'r1': 8.0, 'r2': 19.0, 'ema': 11.0}
+    TRIX           [mean] long  Sharpe=20194805.438  WR=52%  n=139  TP1/SL0  {'p': 15.0, 'sig': 11.0}
+    UltimateOsc    [mome] long  Sharpe=  4.319  WR=80%  n=5  TP2/SL1  {'p1': 8.0, 'p2': 18.0, 'p3': 30.0}
+
+BTC done in 1526s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/results_tp_sl.json
+
+=======================================================
+ETH: 129600 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [ETH 3m] 43201 bars | 426 windows
+    RSI            [mome] long  Sharpe=199249358.789  WR=60%  n=48  TP1/SL0  {'p': 30.0}
+    MACD           [mome] short Sharpe=  6.015  WR=100%  n=6  no TP/SL  {'f': 8.0, 'ss': 20.0, 'sig': 11.0}
+    ADX            [mome] long  Sharpe= 24.221  WR=100%  n=3  TP5/SL2  {'p': 7.0}
+    KST            [mean] long  Sharpe= -2.687  WR=47%  n=370  TP1/SL0  {'r1': 10.0, 'r2': 10.0, 'r3': 30.0, 'r4': 20.0}
+    DPO            [mean] short Sharpe=  0.451  WR=50%  n=16  TP5/SL2  {'p': 30.0}
+    Fisher         [mean] long  Sharpe= -2.687  WR=47%  n=370  TP1/SL0  {'p': 10.0}
+    Supertrend     [mome] long  Sharpe= -2.687  WR=47%  n=370  TP1/SL0  {'p': 16.0, 'm': 20.0}
+    Chandelier     [mome] long  Sharpe= -2.687  WR=47%  n=370  TP1/SL0  {'p': 20.0}
+    ATR            [mean] short Sharpe= 11.705  WR=67%  n=6  no TP/SL  {'p': 10.0}
+    Momentum       [mean] long  Sharpe= 11.136  WR=75%  n=4  no TP/SL  {'p': 10.0}
+    WilliamsR      [mean] long  Sharpe= -2.687  WR=47%  n=370  TP1/SL0  {'p': 5.0}
+    AO             [mome] short Sharpe=  3.954  WR=88%  n=8  no TP/SL  {'fast': 15.0, 'slow': 25.0}
+    BB_PctB        [mean] long  Sharpe= -2.687  WR=47%  n=370  TP1/SL0  {'p': 10.0, 'n': 1.0}
+    VWAP           [mome] long  Sharpe= -2.687  WR=47%  n=370  TP1/SL0  {'p': 11.0}
+    DonchianBO     [mean] long  Sharpe= -2.687  WR=47%  n=370  TP1/SL0  {'p': 40.0}
+    TTMSqueeze     [mean] long  Sharpe= -2.687  WR=47%  n=370  TP1/SL0  {'bb_p': 15.0, 'bb_n': 15.0, 'kc_p': 10.0, 'kc_n': 25.0}
+    OBV            [mean] long  Sharpe= 10.028  WR=76%  n=17  no TP/SL  {}
+    WaveTrend      [mome] short Sharpe= 20.999  WR=67%  n=3  no TP/SL  {'ap': 8.0, 'ch': 9.0}
+    QQE            [mean] long  Sharpe= -2.687  WR=47%  n=370  TP1/SL0  {'rsi_p': 10.0, 'sf': 5.0, 'qqe_m': 3.0}
+    AroonOsc       [mome] long  Sharpe=5184117.059  WR=47%  n=312  TP1/SL0  {'p': 30.0}
+    MFI            [mome] long  Sharpe=13435325.505  WR=41%  n=106  TP1/SL0  {'p': 25.0}
+    CMF            [mean] long  Sharpe= -2.687  WR=47%  n=370  TP1/SL0  {'p': 40.0}
+    Vortex         [mean] long  Sharpe= -2.687  WR=47%  n=370  TP1/SL0  {'p': 40.0}
+    StochRSI       [mean] long  Sharpe= -2.148  WR=41%  n=426  TP1/SL0  {'p': 11.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe= -2.687  WR=47%  n=370  TP1/SL0  {'r1': 10.0, 'r2': 13.0, 'ema': 8.0}
+    TRIX           [mean] long  Sharpe= -2.687  WR=47%  n=370  TP1/SL0  {'p': 15.0, 'sig': 7.0}
+    UltimateOsc    [mome] long  Sharpe=1459207964.360  WR=100%  n=3  TP1/SL0  {'p1': 11.0, 'p2': 24.0, 'p3': 40.0}
+
+  ── 6m (21601 bars) ──
+  [ETH 6m] 21601 bars | 283 windows
+    RSI            [mome] long  Sharpe=329791859.925  WR=55%  n=29  TP1/SL0  {'p': 30.0}
+    MACD           [mean] long  Sharpe=48339461.187  WR=46%  n=189  TP2/SL1  {'f': 8.0, 'ss': 40.0, 'sig': 7.0}
+    ADX            [mome] long  Sharpe=1403539380.705  WR=50%  n=4  TP1/SL0  {'p': 12.0}
+    KST            [mean] long  Sharpe= -1.307  WR=52%  n=263  TP1/SL0  {'r1': 20.0, 'r2': 10.0, 'r3': 25.0, 'r4': 40.0}
+    DPO            [mean] short Sharpe=  2.712  WR=60%  n=5  no TP/SL  {'p': 10.0}
+    Fisher         [mean] long  Sharpe= -1.307  WR=52%  n=263  TP1/SL0  {'p': 20.0}
+    Supertrend     [mome] long  Sharpe= -1.307  WR=52%  n=263  TP1/SL0  {'p': 12.0, 'm': 35.0}
+    Chandelier     [mome] long  Sharpe= -1.307  WR=52%  n=263  TP1/SL0  {'p': 30.0}
+    ATR            [mean] short Sharpe= 13.886  WR=100%  n=4  TP5/SL2  {'p': 15.0}
+    Momentum       [mome] long  Sharpe=875524775.222  WR=60%  n=10  TP1/SL0  {'p': 10.0}
+    WilliamsR      [mean] long  Sharpe= -1.307  WR=52%  n=263  TP1/SL0  {'p': 10.0}
+    AO             [mome] short Sharpe=  6.149  WR=90%  n=20  no TP/SL  {'fast': 9.0, 'slow': 20.0}
+    BB_PctB        [mean] long  Sharpe= -1.307  WR=52%  n=263  TP1/SL0  {'p': 35.0, 'n': 4.0}
+    VWAP           [mome] long  Sharpe= -1.307  WR=52%  n=263  TP1/SL0  {'p': 6.0}
+    DonchianBO     [mean] long  Sharpe= -1.307  WR=52%  n=263  TP1/SL0  {'p': 20.0}
+    TTMSqueeze     [mean] long  Sharpe= -1.307  WR=52%  n=263  TP1/SL0  {'bb_p': 20.0, 'bb_n': 30.0, 'kc_p': 25.0, 'kc_n': 20.0}
+    OBV            [mean] long  Sharpe= -0.474  WR=53%  n=222  TP1/SL0  {}
+    WaveTrend      [mome] short Sharpe= 11.699  WR=93%  n=15  no TP/SL  {'ap': 14.0, 'ch': 12.0}
+    QQE            [mean] long  Sharpe= -1.287  WR=52%  n=263  TP1/SL0  {'rsi_p': 10.0, 'sf': 7.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe=118314258.734  WR=44%  n=148  TP1/SL0  {'p': 35.0}
+    MFI            [mean] long  Sharpe=563074296.289  WR=50%  n=12  TP1/SL0  {'p': 20.0}
+    CMF            [mean] long  Sharpe= -1.307  WR=52%  n=263  TP1/SL0  {'p': 15.0}
+    Vortex         [mean] long  Sharpe= -1.307  WR=52%  n=263  TP1/SL0  {'p': 40.0}
+    StochRSI       [mean] long  Sharpe=  0.713  WR=47%  n=281  TP1/SL0  {'p': 21.0, 'smooth': 7.0}
+    Coppock        [mean] long  Sharpe= -1.307  WR=52%  n=263  TP1/SL0  {'r1': 14.0, 'r2': 16.0, 'ema': 5.0}
+    TRIX           [mean] long  Sharpe= -1.307  WR=52%  n=263  TP1/SL0  {'p': 10.0, 'sig': 15.0}
+    UltimateOsc    [mome] long  Sharpe=2918415919.293  WR=100%  n=3  TP1/SL0  {'p1': 8.0, 'p2': 21.0, 'p3': 45.0}
+
+  ── 9m (14401 bars) ──
+  [ETH 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=100849121.960  WR=44%  n=134  TP1/SL0  {'p': 20.0}
+    MACD           [mome] short Sharpe=  5.590  WR=100%  n=8  no TP/SL  {'f': 16.0, 'ss': 40.0, 'sig': 9.0}
+    ADX            [mean] long  Sharpe=9403084.469  WR=47%  n=177  TP1/SL0  {'p': 7.0}
+    DPO            [mome] short Sharpe=  8.220  WR=54%  n=26  no TP/SL  {'p': 25.0}
+    ATR            [mean] short Sharpe= 10.129  WR=100%  n=4  no TP/SL  {'p': 15.0}
+    Momentum       [mome] long  Sharpe=1218156511.572  WR=60%  n=15  TP2/SL1  {'p': 30.0}
+    AO             [mean] long  Sharpe=61902708.665  WR=43%  n=103  TP3/SL1  {'fast': 3.0, 'slow': 40.0}
+    OBV            [mome] long  Sharpe= -4.967  WR=48%  n=21  TP1/SL0  {}
+    WaveTrend      [mean] long  Sharpe=59588606.004  WR=40%  n=107  TP3/SL1  {'ap': 17.0, 'ch': 6.0}
+    QQE            [mean] long  Sharpe=89249903.303  WR=42%  n=209  TP4/SL2  {'rsi_p': 5.0, 'sf': 3.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe=45763883.040  WR=57%  n=131  TP1/SL0  {'p': 30.0}
+    MFI            [mome] long  Sharpe=438954242.332  WR=42%  n=31  TP1/SL0  {'p': 25.0}
+    StochRSI       [mean] long  Sharpe=  4.054  WR=55%  n=146  no TP/SL  {'p': 21.0, 'smooth': 5.0}
+    UltimateOsc    [mome] long  Sharpe=92946797.650  WR=44%  n=43  TP2/SL1  {'p1': 5.0, 'p2': 18.0, 'p3': 40.0}
+
+  ── 18m (7201 bars) ──
+  [ETH 18m] 7201 bars | 175 windows
+    RSI            [mome] long  Sharpe=563074307.015  WR=75%  n=12  TP1/SL0  {'p': 30.0}
+    MACD           [mean] long  Sharpe=149405308.319  WR=41%  n=93  TP3/SL1  {'f': 12.0, 'ss': 30.0, 'sig': 5.0}
+    ADX            [mome] long  Sharpe=4631564687.580  WR=67%  n=6  TP3/SL1  {'p': 7.0}
+    KST            [mean] long  Sharpe=  0.605  WR=59%  n=168  TP1/SL0  {'r1': 10.0, 'r2': 20.0, 'r3': 20.0, 'r4': 20.0}
+    DPO            [mean] long  Sharpe=  0.612  WR=59%  n=168  TP1/SL0  {'p': 20.0}
+    Fisher         [mean] long  Sharpe=  0.598  WR=59%  n=168  TP1/SL0  {'p': 25.0}
+    Supertrend     [mome] long  Sharpe=  0.598  WR=59%  n=168  TP1/SL0  {'p': 17.0, 'm': 40.0}
+    Chandelier     [mome] long  Sharpe=  0.598  WR=59%  n=168  TP1/SL0  {'p': 35.0}
+    ATR            [mean] long  Sharpe=96565284.969  WR=50%  n=136  TP2/SL1  {'p': 5.0}
+    Momentum       [mome] long  Sharpe=761346611.198  WR=83%  n=12  TP2/SL1  {'p': 15.0}
+    WilliamsR      [mean] long  Sharpe=  0.598  WR=59%  n=168  TP1/SL0  {'p': 10.0}
+    AO             [mean] long  Sharpe=159709121.987  WR=40%  n=87  TP3/SL1  {'fast': 6.0, 'slow': 30.0}
+    BB_PctB        [mean] long  Sharpe=  0.598  WR=59%  n=168  TP1/SL0  {'p': 25.0, 'n': 2.0}
+    VWAP           [mome] long  Sharpe=  0.598  WR=59%  n=168  TP1/SL0  {'p': 1.0}
+    DonchianBO     [mean] long  Sharpe=  0.598  WR=59%  n=168  TP1/SL0  {'p': 30.0}
+    TTMSqueeze     [mean] long  Sharpe=  0.598  WR=59%  n=168  TP1/SL0  {'bb_p': 10.0, 'bb_n': 15.0, 'kc_p': 10.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe=  0.802  WR=60%  n=152  TP1/SL0  {}
+    WaveTrend      [mome] short Sharpe= 17.832  WR=92%  n=13  no TP/SL  {'ap': 20.0, 'ch': 9.0}
+    QQE            [mean] long  Sharpe=  0.667  WR=58%  n=166  TP1/SL0  {'rsi_p': 5.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe=190331583.083  WR=55%  n=69  TP1/SL0  {'p': 40.0}
+    MFI            [mome] long  Sharpe=875524876.209  WR=60%  n=5  TP1/SL0  {'p': 25.0}
+    CMF            [mean] long  Sharpe=  0.598  WR=59%  n=168  TP1/SL0  {'p': 15.0}
+    Vortex         [mean] long  Sharpe=  0.598  WR=59%  n=168  TP1/SL0  {'p': 40.0}
+    StochRSI       [mome] long  Sharpe=98091983.975  WR=43%  n=65  TP3/SL1  {'p': 21.0, 'smooth': 7.0}
+    Coppock        [mean] long  Sharpe=  0.598  WR=59%  n=168  TP1/SL0  {'r1': 14.0, 'r2': 10.0, 'ema': 8.0}
+    TRIX           [mean] long  Sharpe=  0.598  WR=59%  n=168  TP1/SL0  {'p': 10.0, 'sig': 15.0}
+    UltimateOsc    [mome] long  Sharpe=2626574029.340  WR=40%  n=5  TP2/SL1  {'p1': 8.0, 'p2': 24.0, 'p3': 30.0}
+
+ETH done in 1535s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/results_tp_sl.json
+
+=======================================================
+SOL: 129600 raw 1m candles
+
+  ── 3m (43200 bars) ──
+  [SOL 3m] 43200 bars | 426 windows
+    RSI            [mome] long  Sharpe=217527600.255  WR=67%  n=42  TP2/SL1  {'p': 25.0}
+    MACD           [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'f': 8.0, 'ss': 20.0, 'sig': 15.0}
+    ADX            [mean] long  Sharpe=12972630.817  WR=43%  n=220  TP2/SL1  {'p': 17.0}
+    KST            [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'r1': 5.0, 'r2': 25.0, 'r3': 15.0, 'r4': 30.0}
+    DPO            [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'p': 10.0}
+    Fisher         [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'p': 25.0}
+    Supertrend     [mome] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'p': 15.0, 'm': 15.0}
+    Chandelier     [mome] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'p': 15.0}
+    ATR            [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'p': 30.0}
+    Momentum       [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'p': 20.0}
+    WilliamsR      [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'p': 25.0}
+    AO             [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'fast': 12.0, 'slow': 25.0}
+    BB_PctB        [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'p': 30.0, 'n': 1.0}
+    VWAP           [mome] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'p': 1.0}
+    DonchianBO     [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'p': 50.0}
+    TTMSqueeze     [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'bb_p': 10.0, 'bb_n': 20.0, 'kc_p': 10.0, 'kc_n': 15.0}
+    OBV            [mome] long  Sharpe=  1.766  WR=71%  n=7  TP3/SL1  {}
+    WaveTrend      [mean] long  Sharpe= 13.369  WR=84%  n=19  no TP/SL  {'ap': 20.0, 'ch': 3.0}
+    QQE            [mome] short Sharpe= -1.034  WR=52%  n=63  no TP/SL  {'rsi_p': 10.0, 'sf': 5.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=10435241.463  WR=47%  n=269  TP1/SL0  {'p': 30.0}
+    MFI            [mome] long  Sharpe= -4.420  WR=45%  n=20  TP5/SL2  {'p': 20.0}
+    CMF            [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'p': 40.0}
+    Vortex         [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'p': 35.0}
+    StochRSI       [mean] long  Sharpe= -0.957  WR=42%  n=426  TP1/SL0  {'p': 9.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'r1': 10.0, 'r2': 13.0, 'ema': 8.0}
+    TRIX           [mean] long  Sharpe= -3.749  WR=44%  n=376  TP1/SL0  {'p': 15.0, 'sig': 15.0}
+    UltimateOsc    [mome] long  Sharpe=1827231852.199  WR=80%  n=10  TP2/SL1  {'p1': 14.0, 'p2': 18.0, 'p3': 40.0}
+
+  ── 6m (21601 bars) ──
+  [SOL 6m] 21601 bars | 283 windows
+    RSI            [mome] long  Sharpe=382558817.022  WR=52%  n=25  TP1/SL0  {'p': 30.0}
+    MACD           [mean] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'f': 16.0, 'ss': 30.0, 'sig': 7.0}
+    ADX            [mean] long  Sharpe=  2.465  WR=50%  n=4  no TP/SL  {'p': 7.0}
+    KST            [mean] long  Sharpe= -1.679  WR=50%  n=265  TP1/SL0  {'r1': 15.0, 'r2': 20.0, 'r3': 15.0, 'r4': 35.0}
+    DPO            [mean] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'p': 35.0}
+    Fisher         [mean] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'p': 25.0}
+    Supertrend     [mome] long  Sharpe= -1.679  WR=50%  n=265  TP1/SL0  {'p': 13.0, 'm': 30.0}
+    Chandelier     [mome] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'p': 35.0}
+    ATR            [mean] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'p': 10.0}
+    Momentum       [mean] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'p': 10.0}
+    WilliamsR      [mean] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'p': 5.0}
+    AO             [mean] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'fast': 3.0, 'slow': 35.0}
+    BB_PctB        [mean] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'p': 15.0, 'n': 1.0}
+    VWAP           [mome] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'p': 1.0}
+    DonchianBO     [mean] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'p': 10.0}
+    TTMSqueeze     [mean] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'bb_p': 10.0, 'bb_n': 30.0, 'kc_p': 20.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe=  5.183  WR=56%  n=9  no TP/SL  {}
+    WaveTrend      [mome] short Sharpe= 19.013  WR=89%  n=9  no TP/SL  {'ap': 11.0, 'ch': 9.0}
+    QQE            [mean] long  Sharpe= -1.667  WR=51%  n=265  TP1/SL0  {'rsi_p': 5.0, 'sf': 3.0, 'qqe_m': 2.0}
+    AroonOsc       [mome] long  Sharpe=39284262.119  WR=44%  n=172  TP1/SL0  {'p': 25.0}
+    MFI            [mome] long  Sharpe=263163733.025  WR=44%  n=32  TP1/SL0  {'p': 25.0}
+    CMF            [mean] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'p': 10.0}
+    Vortex         [mean] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'p': 20.0}
+    StochRSI       [mean] long  Sharpe=  0.128  WR=52%  n=283  TP1/SL0  {'p': 9.0, 'smooth': 7.0}
+    Coppock        [mean] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'r1': 14.0, 'r2': 10.0, 'ema': 8.0}
+    TRIX           [mean] long  Sharpe= -1.681  WR=50%  n=265  TP1/SL0  {'p': 25.0, 'sig': 15.0}
+    UltimateOsc    [mome] long  Sharpe=597746710.233  WR=44%  n=16  TP1/SL0  {'p1': 11.0, 'p2': 18.0, 'p3': 35.0}
+
+  ── 9m (14400 bars) ──
+  [SOL 9m] 14400 bars | 283 windows
+    RSI            [mome] long  Sharpe=2315779474.866  WR=100%  n=6  TP3/SL1  {'p': 30.0}
+    MACD           [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'f': 12.0, 'ss': 30.0, 'sig': 11.0}
+    ADX            [mome] long  Sharpe=1501531455.850  WR=44%  n=9  TP1/SL0  {'p': 7.0}
+    KST            [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'r1': 20.0, 'r2': 25.0, 'r3': 25.0, 'r4': 20.0}
+    DPO            [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'p': 35.0}
+    Fisher         [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'p': 20.0}
+    Supertrend     [mome] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'p': 12.0, 'm': 15.0}
+    Chandelier     [mome] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'p': 30.0}
+    ATR            [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'p': 10.0}
+    Momentum       [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'p': 25.0}
+    WilliamsR      [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'p': 30.0}
+    AO             [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'fast': 3.0, 'slow': 30.0}
+    BB_PctB        [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'p': 45.0, 'n': 3.0}
+    VWAP           [mome] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'p': 1.0}
+    DonchianBO     [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'p': 40.0}
+    TTMSqueeze     [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'bb_p': 30.0, 'bb_n': 30.0, 'kc_p': 10.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe=  7.373  WR=100%  n=4  no TP/SL  {}
+    WaveTrend      [mean] long  Sharpe= 13.387  WR=100%  n=5  no TP/SL  {'ap': 11.0, 'ch': 3.0}
+    QQE            [mome] short Sharpe= -1.390  WR=42%  n=170  no TP/SL  {'rsi_p': 10.0, 'sf': 5.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe=44453227.793  WR=41%  n=152  TP1/SL0  {'p': 20.0}
+    MFI            [mome] long  Sharpe=225229715.145  WR=43%  n=30  TP1/SL0  {'p': 15.0}
+    CMF            [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'p': 40.0}
+    Vortex         [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'p': 35.0}
+    StochRSI       [mean] long  Sharpe=38226610.397  WR=43%  n=239  TP2/SL1  {'p': 17.0, 'smooth': 7.0}
+    Coppock        [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'r1': 8.0, 'r2': 19.0, 'ema': 14.0}
+    TRIX           [mean] long  Sharpe= -7.472  WR=43%  n=67  TP4/SL2  {'p': 20.0, 'sig': 13.0}
+    UltimateOsc    [mome] long  Sharpe=1228525747.262  WR=64%  n=11  TP1/SL0  {'p1': 5.0, 'p2': 18.0, 'p3': 25.0}
+
+  ── 18m (7201 bars) ──
+  [SOL 18m] 7201 bars | 175 windows
+    RSI            [mome] long  Sharpe=1068822625.385  WR=77%  n=13  TP3/SL1  {'p': 20.0}
+    MACD           [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'f': 8.0, 'ss': 30.0, 'sig': 5.0}
+    ADX            [mome] long  Sharpe=1351380573.513  WR=50%  n=10  TP1/SL0  {'p': 7.0}
+    KST            [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'r1': 20.0, 'r2': 25.0, 'r3': 30.0, 'r4': 40.0}
+    DPO            [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'p': 20.0}
+    Fisher         [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'p': 25.0}
+    Supertrend     [mome] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'p': 18.0, 'm': 10.0}
+    Chandelier     [mome] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'p': 15.0}
+    ATR            [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'p': 5.0}
+    Momentum       [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'p': 25.0}
+    WilliamsR      [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'p': 15.0}
+    AO             [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'fast': 3.0, 'slow': 40.0}
+    BB_PctB        [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'p': 10.0, 'n': 1.0}
+    VWAP           [mome] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'p': 6.0}
+    DonchianBO     [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'p': 50.0}
+    TTMSqueeze     [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'bb_p': 10.0, 'bb_n': 15.0, 'kc_p': 15.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe=132330250.639  WR=48%  n=105  TP3/SL1  {}
+    WaveTrend      [mean] long  Sharpe=121883125.019  WR=51%  n=114  TP3/SL1  {'ap': 8.0, 'ch': 6.0}
+    QQE            [mean] long  Sharpe=122961736.649  WR=52%  n=113  TP3/SL1  {'rsi_p': 5.0, 'sf': 5.0, 'qqe_m': 5.0}
+    AroonOsc       [mean] long  Sharpe=185262349.039  WR=51%  n=75  TP3/SL1  {'p': 40.0}
+    MFI            [mean] long  Sharpe=1522693168.718  WR=50%  n=6  TP2/SL1  {'p': 15.0}
+    CMF            [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'p': 10.0}
+    Vortex         [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'p': 25.0}
+    StochRSI       [mean] long  Sharpe=82401066.659  WR=51%  n=164  TP1/SL0  {'p': 19.0, 'smooth': 5.0}
+    Coppock        [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'r1': 12.0, 'r2': 10.0, 'ema': 5.0}
+    TRIX           [mean] long  Sharpe=122961736.408  WR=50%  n=113  TP3/SL1  {'p': 10.0, 'sig': 13.0}
+    UltimateOsc    [mome] long  Sharpe=280708537.787  WR=40%  n=10  TP1/SL0  {'p1': 8.0, 'p2': 21.0, 'p3': 35.0}
+
+SOL done in 1532s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/results_tp_sl.json
+
+=======================================================
+TAO: 129600 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [TAO 3m] 43201 bars | 426 windows
+    RSI            [mean] long  Sharpe=67795352.503  WR=60%  n=306  TP1/SL0  {'p': 30.0}
+    MACD           [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'f': 16.0, 'ss': 20.0, 'sig': 7.0}
+    ADX            [mean] long  Sharpe=191315476.559  WR=46%  n=195  TP4/SL2  {'p': 7.0}
+    KST            [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'r1': 20.0, 'r2': 25.0, 'r3': 20.0, 'r4': 25.0}
+    DPO            [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'p': 35.0}
+    Fisher         [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'p': 30.0}
+    Supertrend     [mome] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'p': 11.0, 'm': 15.0}
+    Chandelier     [mome] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'p': 15.0}
+    ATR            [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'p': 10.0}
+    Momentum       [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'p': 25.0}
+    WilliamsR      [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'p': 25.0}
+    AO             [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'fast': 12.0, 'slow': 20.0}
+    BB_PctB        [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'p': 45.0, 'n': 3.0}
+    VWAP           [mome] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'p': 1.0}
+    DonchianBO     [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'p': 50.0}
+    TTMSqueeze     [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'bb_p': 15.0, 'bb_n': 30.0, 'kc_p': 15.0, 'kc_n': 15.0}
+    OBV            [mean] long  Sharpe= -0.025  WR=54%  n=386  TP1/SL0  {}
+    WaveTrend      [mean] long  Sharpe=  5.702  WR=48%  n=21  no TP/SL  {'ap': 17.0, 'ch': 3.0}
+    QQE            [mome] short Sharpe=  4.742  WR=75%  n=8  no TP/SL  {'rsi_p': 5.0, 'sf': 9.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=26329032.173  WR=47%  n=347  TP2/SL1  {'p': 25.0}
+    MFI            [mome] long  Sharpe=107710973.589  WR=54%  n=129  TP3/SL1  {'p': 15.0}
+    CMF            [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'p': 35.0}
+    Vortex         [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'p': 40.0}
+    StochRSI       [mean] long  Sharpe=10276103.259  WR=54%  n=426  TP1/SL0  {'p': 15.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'r1': 16.0, 'r2': 10.0, 'ema': 5.0}
+    TRIX           [mean] long  Sharpe= -0.149  WR=53%  n=421  TP1/SL0  {'p': 25.0, 'sig': 13.0}
+    UltimateOsc    [mome] long  Sharpe=7803921451.023  WR=100%  n=3  TP5/SL2  {'p1': 14.0, 'p2': 21.0, 'p3': 40.0}
+
+  ── 6m (21601 bars) ──
+  [TAO 6m] 21601 bars | 283 windows
+    RSI            [mome] long  Sharpe=487745153.929  WR=60%  n=48  TP5/SL2  {'p': 25.0}
+    MACD           [mean] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'f': 16.0, 'ss': 30.0, 'sig': 13.0}
+    ADX            [mean] long  Sharpe=195852068.897  WR=51%  n=207  TP3/SL1  {'p': 22.0}
+    KST            [mean] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'r1': 20.0, 'r2': 15.0, 'r3': 25.0, 'r4': 40.0}
+    DPO            [mean] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'p': 20.0}
+    Fisher         [mean] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'p': 10.0}
+    Supertrend     [mome] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'p': 8.0, 'm': 40.0}
+    Chandelier     [mome] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'p': 20.0}
+    ATR            [mean] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'p': 25.0}
+    Momentum       [mean] long  Sharpe=209033964.082  WR=53%  n=112  TP5/SL2  {'p': 30.0}
+    WilliamsR      [mean] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'p': 15.0}
+    AO             [mean] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'fast': 3.0, 'slow': 30.0}
+    BB_PctB        [mean] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'p': 30.0, 'n': 2.0}
+    VWAP           [mome] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'p': 16.0}
+    DonchianBO     [mean] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'p': 50.0}
+    TTMSqueeze     [mean] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'bb_p': 20.0, 'bb_n': 25.0, 'kc_p': 15.0, 'kc_n': 20.0}
+    OBV            [mean] long  Sharpe=198405118.977  WR=53%  n=118  TP5/SL2  {}
+    WaveTrend      [mean] long  Sharpe=209033964.165  WR=53%  n=112  TP5/SL2  {'ap': 11.0, 'ch': 6.0}
+    QQE            [mean] long  Sharpe=210917153.103  WR=54%  n=111  TP5/SL2  {'rsi_p': 5.0, 'sf': 5.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe=148244390.240  WR=60%  n=199  TP1/SL0  {'p': 35.0}
+    MFI            [mome] long  Sharpe=1459207961.222  WR=67%  n=3  TP1/SL0  {'p': 25.0}
+    CMF            [mean] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'p': 10.0}
+    Vortex         [mean] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'p': 25.0}
+    StochRSI       [mean] long  Sharpe=32746090.480  WR=56%  n=279  TP2/SL1  {'p': 21.0, 'smooth': 7.0}
+    Coppock        [mean] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'r1': 12.0, 'r2': 10.0, 'ema': 8.0}
+    TRIX           [mean] long  Sharpe=209033964.068  WR=53%  n=112  TP5/SL2  {'p': 20.0, 'sig': 9.0}
+    UltimateOsc    [mome] long  Sharpe=4568079629.014  WR=100%  n=4  TP2/SL1  {'p1': 14.0, 'p2': 15.0, 'p3': 35.0}
+
+  ── 9m (14401 bars) ──
+  [TAO 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=291841594.109  WR=67%  n=45  TP1/SL0  {'p': 30.0}
+    MACD           [mean] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'f': 16.0, 'ss': 20.0, 'sig': 11.0}
+    ADX            [mean] long  Sharpe=266043227.582  WR=53%  n=88  TP5/SL2  {'p': 27.0}
+    KST            [mome] short Sharpe=  3.185  WR=67%  n=6  no TP/SL  {'r1': 15.0, 'r2': 15.0, 'r3': 20.0, 'r4': 20.0}
+    DPO            [mean] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'p': 35.0}
+    Fisher         [mean] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'p': 10.0}
+    Supertrend     [mome] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'p': 15.0, 'm': 15.0}
+    Chandelier     [mome] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'p': 25.0}
+    ATR            [mean] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'p': 30.0}
+    Momentum       [mean] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'p': 30.0}
+    WilliamsR      [mean] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'p': 20.0}
+    AO             [mean] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'fast': 3.0, 'slow': 20.0}
+    BB_PctB        [mean] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'p': 25.0, 'n': 2.0}
+    VWAP           [mome] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'p': 26.0}
+    DonchianBO     [mean] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'p': 50.0}
+    TTMSqueeze     [mean] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'bb_p': 25.0, 'bb_n': 20.0, 'kc_p': 10.0, 'kc_n': 15.0}
+    OBV            [mean] long  Sharpe= 10.578  WR=67%  n=12  no TP/SL  {}
+    WaveTrend      [mome] short Sharpe= 28.802  WR=100%  n=8  no TP/SL  {'ap': 17.0, 'ch': 12.0}
+    QQE            [mean] short Sharpe= 20.097  WR=100%  n=3  TP5/SL2  {'rsi_p': 10.0, 'sf': 5.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=108033040.387  WR=63%  n=207  TP1/SL0  {'p': 25.0}
+    MFI            [mome] long  Sharpe=168875098.270  WR=49%  n=142  TP2/SL1  {'p': 10.0}
+    CMF            [mean] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'p': 10.0}
+    Vortex         [mean] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'p': 10.0}
+    StochRSI       [mean] long  Sharpe=67675255.665  WR=56%  n=270  TP2/SL1  {'p': 15.0, 'smooth': 7.0}
+    Coppock        [mean] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'r1': 10.0, 'r2': 19.0, 'ema': 5.0}
+    TRIX           [mean] long  Sharpe=  1.094  WR=61%  n=283  TP1/SL0  {'p': 25.0, 'sig': 5.0}
+    UltimateOsc    [mome] long  Sharpe=3071314362.391  WR=100%  n=11  TP1/SL0  {'p1': 8.0, 'p2': 18.0, 'p3': 40.0}
+
+  ── 18m (7201 bars) ──
+  [TAO 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sharpe=643513077.973  WR=43%  n=21  TP1/SL0  {'p': 30.0}
+    MACD           [mean] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'f': 8.0, 'ss': 25.0, 'sig': 13.0}
+    ADX            [mome] long  Sharpe=702781395.586  WR=54%  n=13  TP2/SL1  {'p': 7.0}
+    KST            [mome] short Sharpe=  7.583  WR=100%  n=6  no TP/SL  {'r1': 20.0, 'r2': 10.0, 'r3': 25.0, 'r4': 30.0}
+    DPO            [mean] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'p': 40.0}
+    Fisher         [mean] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'p': 10.0}
+    Supertrend     [mome] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'p': 16.0, 'm': 30.0}
+    Chandelier     [mome] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'p': 30.0}
+    ATR            [mean] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'p': 20.0}
+    Momentum       [mean] short Sharpe=875524781.276  WR=60%  n=5  TP1/SL0  {'p': 30.0}
+    WilliamsR      [mean] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'p': 5.0}
+    AO             [mean] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'fast': 6.0, 'slow': 35.0}
+    BB_PctB        [mean] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'p': 45.0, 'n': 1.0}
+    VWAP           [mome] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'p': 11.0}
+    DonchianBO     [mean] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'p': 60.0}
+    TTMSqueeze     [mean] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'bb_p': 10.0, 'bb_n': 25.0, 'kc_p': 20.0, 'kc_n': 25.0}
+    OBV            [mean] long  Sharpe=33870544.281  WR=56%  n=118  TP2/SL1  {}
+    WaveTrend      [mome] short Sharpe= 10.916  WR=71%  n=7  no TP/SL  {'ap': 20.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe=  9.275  WR=75%  n=4  no TP/SL  {'rsi_p': 20.0, 'sf': 3.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=328004438.877  WR=64%  n=103  TP1/SL0  {'p': 30.0}
+    MFI            [mome] long  Sharpe=2664742671.317  WR=86%  n=7  TP4/SL2  {'p': 15.0}
+    CMF            [mean] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'p': 40.0}
+    Vortex         [mean] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'p': 40.0}
+    StochRSI       [mean] long  Sharpe=166998818.675  WR=63%  n=155  TP1/SL0  {'p': 13.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'r1': 10.0, 'r2': 16.0, 'ema': 14.0}
+    TRIX           [mean] long  Sharpe=  1.804  WR=71%  n=175  TP1/SL0  {'p': 15.0, 'sig': 15.0}
+    UltimateOsc    [mome] long  Sharpe=2702761155.134  WR=100%  n=5  TP1/SL0  {'p1': 5.0, 'p2': 24.0, 'p3': 35.0}
+
+TAO done in 1507s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/results_tp_sl.json
+
+=======================================================
+XRP: 129600 raw 1m candles
+
+  ── 3m (43200 bars) ──
+  [XRP 3m] 43200 bars | 426 windows
+    RSI            [mome] long  Sharpe=207912754.499  WR=63%  n=46  TP1/SL0  {'p': 30.0}
+    MACD           [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'f': 12.0, 'ss': 30.0, 'sig': 13.0}
+    ADX            [mean] long  Sharpe=23236693.951  WR=41%  n=172  TP2/SL1  {'p': 17.0}
+    KST            [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'r1': 5.0, 'r2': 20.0, 'r3': 20.0, 'r4': 40.0}
+    DPO            [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'p': 20.0}
+    Fisher         [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'p': 15.0}
+    Supertrend     [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'p': 17.0, 'm': 15.0}
+    Chandelier     [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'p': 25.0}
+    ATR            [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'p': 30.0}
+    Momentum       [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'p': 25.0}
+    WilliamsR      [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'p': 25.0}
+    AO             [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'fast': 3.0, 'slow': 40.0}
+    BB_PctB        [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'p': 25.0, 'n': 3.0}
+    VWAP           [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'p': 1.0}
+    DonchianBO     [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'p': 50.0}
+    TTMSqueeze     [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'bb_p': 30.0, 'bb_n': 20.0, 'kc_p': 25.0, 'kc_n': 20.0}
+    OBV            [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {}
+    WaveTrend      [mean] long  Sharpe=  8.322  WR=70%  n=10  no TP/SL  {'ap': 14.0, 'ch': 3.0}
+    QQE            [mome] short Sharpe=  1.357  WR=42%  n=12  no TP/SL  {'rsi_p': 20.0, 'sf': 3.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=24218291.881  WR=43%  n=279  TP1/SL0  {'p': 30.0}
+    MFI            [mean] long  Sharpe=486402655.152  WR=67%  n=9  TP1/SL0  {'p': 25.0}
+    CMF            [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'p': 20.0}
+    Vortex         [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'p': 10.0}
+    Coppock        [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'r1': 10.0, 'r2': 16.0, 'ema': 14.0}
+    TRIX           [mean] long  Sharpe= -8.533  WR=42%  n=101  TP3/SL1  {'p': 20.0, 'sig': 9.0}
+    UltimateOsc    [mome] long  Sharpe=2252300959.227  WR=67%  n=6  TP1/SL0  {'p1': 14.0, 'p2': 15.0, 'p3': 25.0}
+
+  ── 6m (21601 bars) ──
+  [XRP 6m] 21601 bars | 283 windows
+    RSI            [mean] long  Sharpe=60800378.249  WR=42%  n=144  TP1/SL0  {'p': 30.0}
+    MACD           [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'f': 12.0, 'ss': 30.0, 'sig': 13.0}
+    ADX            [mean] long  Sharpe=1170588205.954  WR=65%  n=20  TP5/SL2  {'p': 7.0}
+    KST            [mean] long  Sharpe= -2.102  WR=44%  n=260  TP1/SL0  {'r1': 20.0, 'r2': 25.0, 'r3': 25.0, 'r4': 25.0}
+    DPO            [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'p': 20.0}
+    Fisher         [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'p': 15.0}
+    Supertrend     [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'p': 10.0, 'm': 40.0}
+    Chandelier     [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'p': 40.0}
+    ATR            [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'p': 20.0}
+    Momentum       [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'p': 25.0}
+    WilliamsR      [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'p': 25.0}
+    AO             [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'fast': 15.0, 'slow': 20.0}
+    BB_PctB        [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'p': 15.0, 'n': 3.0}
+    VWAP           [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'p': 16.0}
+    DonchianBO     [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'p': 60.0}
+    TTMSqueeze     [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'bb_p': 20.0, 'bb_n': 15.0, 'kc_p': 15.0, 'kc_n': 15.0}
+    OBV            [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {}
+    WaveTrend      [mome] short Sharpe=  9.508  WR=100%  n=3  no TP/SL  {'ap': 14.0, 'ch': 12.0}
+    QQE            [mean] long  Sharpe= -2.035  WR=43%  n=261  TP1/SL0  {'rsi_p': 5.0, 'sf': 7.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe=50317453.538  WR=46%  n=174  TP1/SL0  {'p': 35.0}
+    MFI            [mome] long  Sharpe=750765731.472  WR=44%  n=9  TP1/SL0  {'p': 20.0}
+    CMF            [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'p': 15.0}
+    Vortex         [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'p': 30.0}
+    StochRSI       [mean] long  Sharpe= -1.037  WR=42%  n=281  TP1/SL0  {'p': 13.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'r1': 12.0, 'r2': 19.0, 'ema': 5.0}
+    TRIX           [mean] long  Sharpe= -2.108  WR=44%  n=260  TP1/SL0  {'p': 20.0, 'sig': 11.0}
+    UltimateOsc    [mome] long  Sharpe=500299451.311  WR=54%  n=35  TP1/SL0  {'p1': 5.0, 'p2': 18.0, 'p3': 40.0}
+
+  ── 9m (14401 bars) ──
+  [XRP 9m] 14401 bars | 283 windows
+    RSI            [mome] long  Sharpe=338376246.886  WR=82%  n=27  TP2/SL1  {'p': 20.0}
+    MACD           [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'f': 16.0, 'ss': 25.0, 'sig': 15.0}
+    ADX            [mean] long  Sharpe=109930687.277  WR=45%  n=58  TP3/SL1  {'p': 12.0}
+    KST            [mean] long  Sharpe= -3.155  WR=47%  n=230  TP1/SL0  {'r1': 20.0, 'r2': 25.0, 'r3': 30.0, 'r4': 35.0}
+    DPO            [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'p': 40.0}
+    Fisher         [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'p': 25.0}
+    Supertrend     [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'p': 20.0, 'm': 30.0}
+    Chandelier     [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'p': 15.0}
+    ATR            [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'p': 25.0}
+    Momentum       [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'p': 30.0}
+    WilliamsR      [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'p': 10.0}
+    AO             [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'fast': 6.0, 'slow': 15.0}
+    BB_PctB        [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'p': 25.0, 'n': 3.0}
+    VWAP           [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'p': 26.0}
+    DonchianBO     [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'p': 60.0}
+    TTMSqueeze     [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'bb_p': 10.0, 'bb_n': 20.0, 'kc_p': 25.0, 'kc_n': 20.0}
+    OBV            [mean] long  Sharpe=  7.033  WR=70%  n=10  no TP/SL  {}
+    WaveTrend      [mome] short Sharpe=  8.648  WR=100%  n=3  no TP/SL  {'ap': 11.0, 'ch': 12.0}
+    QQE            [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'rsi_p': 20.0, 'sf': 9.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe=55413005.369  WR=48%  n=158  TP1/SL0  {'p': 25.0}
+    MFI            [mean] long  Sharpe=1865323053.320  WR=90%  n=10  TP4/SL2  {'p': 15.0}
+    CMF            [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'p': 35.0}
+    Vortex         [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'p': 15.0}
+    StochRSI       [mean] long  Sharpe=23236725.085  WR=50%  n=258  TP1/SL0  {'p': 11.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'r1': 16.0, 'r2': 10.0, 'ema': 14.0}
+    TRIX           [mean] long  Sharpe= -3.170  WR=47%  n=230  TP1/SL0  {'p': 15.0, 'sig': 11.0}
+    UltimateOsc    [mome] long  Sharpe=965269421.425  WR=57%  n=14  TP1/SL0  {'p1': 5.0, 'p2': 15.0, 'p3': 30.0}
+
+  ── 18m (7201 bars) ──
+  [XRP 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sharpe=53385667.125  WR=57%  n=164  TP1/SL0  {'p': 10.0}
+    MACD           [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'f': 8.0, 'ss': 25.0, 'sig': 5.0}
+    ADX            [mome] long  Sharpe=794929090.574  WR=71%  n=17  TP1/SL0  {'p': 7.0}
+    KST            [mome] short Sharpe=  3.082  WR=67%  n=3  no TP/SL  {'r1': 10.0, 'r2': 20.0, 'r3': 25.0, 'r4': 25.0}
+    DPO            [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'p': 30.0}
+    Fisher         [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'p': 25.0}
+    Supertrend     [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'p': 10.0, 'm': 35.0}
+    Chandelier     [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'p': 15.0}
+    ATR            [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'p': 15.0}
+    Momentum       [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'p': 10.0}
+    WilliamsR      [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'p': 25.0}
+    AO             [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'fast': 3.0, 'slow': 35.0}
+    BB_PctB        [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'p': 20.0, 'n': 2.0}
+    VWAP           [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'p': 6.0}
+    DonchianBO     [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'p': 10.0}
+    TTMSqueeze     [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'bb_p': 30.0, 'bb_n': 30.0, 'kc_p': 10.0, 'kc_n': 25.0}
+    OBV            [mean] long  Sharpe= 43.536  WR=100%  n=4  no TP/SL  {}
+    WaveTrend      [mome] short Sharpe=  7.631  WR=69%  n=32  no TP/SL  {'ap': 20.0, 'ch': 9.0}
+    QQE            [mean] long  Sharpe= -8.016  WR=41%  n=32  TP5/SL2  {'rsi_p': 5.0, 'sf': 5.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe=37615145.540  WR=51%  n=86  TP1/SL0  {'p': 30.0}
+    MFI            [mome] long  Sharpe=1751049553.102  WR=80%  n=5  TP1/SL0  {'p': 25.0}
+    CMF            [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'p': 15.0}
+    Vortex         [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'p': 30.0}
+    StochRSI       [mean] long  Sharpe=53385657.854  WR=59%  n=164  TP1/SL0  {'p': 17.0, 'smooth': 5.0}
+    Coppock        [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'r1': 14.0, 'r2': 16.0, 'ema': 14.0}
+    TRIX           [mean] long  Sharpe=-13.995  WR=40%  n=55  TP4/SL2  {'p': 20.0, 'sig': 7.0}
+    UltimateOsc    [mome] long  Sharpe=1459207985.934  WR=67%  n=6  TP1/SL0  {'p1': 14.0, 'p2': 18.0, 'p3': 30.0}
+
+XRP done in 1521s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/results_tp_sl.json
+
+=======================================================
+ZEC: 129601 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [ZEC 3m] 43201 bars | 426 windows
+    RSI            [mean] long  Sharpe=65625064.677  WR=45%  n=232  TP1/SL0  {'p': 25.0}
+    MACD           [mean] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'f': 12.0, 'ss': 30.0, 'sig': 5.0}
+    ADX            [mome] long  Sharpe=6947357899.990  WR=50%  n=4  TP3/SL1  {'p': 12.0}
+    KST            [mean] long  Sharpe= -8.688  WR=48%  n=173  TP4/SL2  {'r1': 15.0, 'r2': 20.0, 'r3': 15.0, 'r4': 20.0}
+    DPO            [mean] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'p': 10.0}
+    Fisher         [mean] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'p': 25.0}
+    Supertrend     [mome] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'p': 15.0, 'm': 35.0}
+    Chandelier     [mome] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'p': 20.0}
+    ATR            [mean] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'p': 5.0}
+    Momentum       [mean] long  Sharpe= -8.684  WR=48%  n=173  TP4/SL2  {'p': 30.0}
+    WilliamsR      [mean] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'p': 10.0}
+    AO             [mean] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'fast': 6.0, 'slow': 25.0}
+    BB_PctB        [mean] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'p': 20.0, 'n': 1.0}
+    VWAP           [mome] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'p': 11.0}
+    DonchianBO     [mean] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'p': 20.0}
+    TTMSqueeze     [mean] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'bb_p': 25.0, 'bb_n': 30.0, 'kc_p': 20.0, 'kc_n': 15.0}
+    OBV            [mean] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {}
+    WaveTrend      [mome] long  Sharpe= 12.688  WR=100%  n=3  TP3/SL1  {'ap': 14.0, 'ch': 3.0}
+    QQE            [mean] long  Sharpe= -6.838  WR=49%  n=175  TP4/SL2  {'rsi_p': 10.0, 'sf': 3.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=41785605.862  WR=52%  n=353  TP1/SL0  {'p': 30.0}
+    MFI            [mome] long  Sharpe=118115335.418  WR=47%  n=58  TP2/SL1  {'p': 20.0}
+    CMF            [mean] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'p': 15.0}
+    Vortex         [mean] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'p': 25.0}
+    StochRSI       [mean] long  Sharpe=  0.330  WR=54%  n=426  TP1/SL0  {'p': 19.0, 'smooth': 7.0}
+    Coppock        [mean] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'r1': 10.0, 'r2': 16.0, 'ema': 11.0}
+    TRIX           [mean] long  Sharpe= -8.695  WR=48%  n=173  TP4/SL2  {'p': 25.0, 'sig': 13.0}
+    UltimateOsc    [mome] long  Sharpe=4682352881.379  WR=100%  n=5  TP5/SL2  {'p1': 14.0, 'p2': 24.0, 'p3': 50.0}
+
+  ── 6m (21601 bars) ──
+  [ZEC 6m] 21601 bars | 283 windows
+    RSI            [mome] long  Sharpe=1036290844.908  WR=83%  n=18  TP4/SL2  {'p': 30.0}
+    MACD           [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'f': 16.0, 'ss': 25.0, 'sig': 7.0}
+    ADX            [mome] long  Sharpe=12435486965.892  WR=67%  n=3  TP4/SL2  {'p': 12.0}
+    KST            [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'r1': 20.0, 'r2': 10.0, 'r3': 20.0, 'r4': 30.0}
+    DPO            [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'p': 40.0}
+    Fisher         [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'p': 15.0}
+    Supertrend     [mome] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'p': 17.0, 'm': 25.0}
+    Chandelier     [mome] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'p': 20.0}
+    ATR            [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'p': 10.0}
+    Momentum       [mome] short Sharpe=  8.283  WR=100%  n=6  no TP/SL  {'p': 25.0}
+    WilliamsR      [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'p': 15.0}
+    AO             [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'fast': 15.0, 'slow': 40.0}
+    BB_PctB        [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'p': 15.0, 'n': 2.0}
+    VWAP           [mome] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'p': 26.0}
+    DonchianBO     [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'p': 30.0}
+    TTMSqueeze     [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'bb_p': 30.0, 'bb_n': 15.0, 'kc_p': 20.0, 'kc_n': 25.0}
+    OBV            [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {}
+    WaveTrend      [mean] long  Sharpe= 12.269  WR=92%  n=13  no TP/SL  {'ap': 14.0, 'ch': 3.0}
+    QQE            [mean] long  Sharpe=  0.728  WR=58%  n=283  TP1/SL0  {'rsi_p': 10.0, 'sf': 3.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe=180665542.286  WR=58%  n=187  TP1/SL0  {'p': 30.0}
+    MFI            [mome] long  Sharpe=625374844.167  WR=57%  n=7  TP1/SL0  {'p': 30.0}
+    CMF            [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'p': 30.0}
+    Vortex         [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'p': 40.0}
+    StochRSI       [mean] long  Sharpe=15468613.636  WR=57%  n=283  TP1/SL0  {'p': 21.0, 'smooth': 5.0}
+    Coppock        [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'r1': 8.0, 'r2': 13.0, 'ema': 8.0}
+    TRIX           [mean] long  Sharpe=  0.540  WR=57%  n=283  TP1/SL0  {'p': 15.0, 'sig': 13.0}
+    UltimateOsc    [mome] long  Sharpe=11705902106.510  WR=75%  n=4  TP5/SL2  {'p1': 14.0, 'p2': 18.0, 'p3': 25.0}
+
+  ── 9m (14401 bars) ──
+  [ZEC 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=152000739.683  WR=62%  n=144  TP1/SL0  {'p': 30.0}
+    MACD           [mean] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'f': 20.0, 'ss': 25.0, 'sig': 9.0}
+    ADX            [mome] long  Sharpe=355625925.161  WR=58%  n=19  TP1/SL0  {'p': 7.0}
+    KST            [mome] short Sharpe= 10.159  WR=100%  n=4  no TP/SL  {'r1': 20.0, 'r2': 10.0, 'r3': 20.0, 'r4': 40.0}
+    DPO            [mean] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'p': 25.0}
+    Fisher         [mean] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'p': 20.0}
+    Supertrend     [mome] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'p': 16.0, 'm': 15.0}
+    Chandelier     [mome] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'p': 40.0}
+    ATR            [mean] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'p': 5.0}
+    Momentum       [mome] short Sharpe= 11.185  WR=100%  n=4  no TP/SL  {'p': 15.0}
+    WilliamsR      [mean] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'p': 25.0}
+    AO             [mean] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'fast': 12.0, 'slow': 30.0}
+    BB_PctB        [mean] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'p': 25.0, 'n': 2.0}
+    VWAP           [mome] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'p': 21.0}
+    DonchianBO     [mean] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'p': 40.0}
+    TTMSqueeze     [mean] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'bb_p': 10.0, 'bb_n': 30.0, 'kc_p': 15.0, 'kc_n': 20.0}
+    OBV            [mean] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {}
+    WaveTrend      [mean] short Sharpe= 28.978  WR=57%  n=14  no TP/SL  {'ap': 14.0, 'ch': 9.0}
+    QQE            [mean] long  Sharpe=  1.019  WR=62%  n=283  TP1/SL0  {'rsi_p': 10.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe=197182920.080  WR=47%  n=139  TP2/SL1  {'p': 30.0}
+    MFI            [mome] long  Sharpe=1459209598.557  WR=67%  n=9  TP1/SL0  {'p': 25.0}
+    CMF            [mean] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'p': 20.0}
+    Vortex         [mean] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'p': 40.0}
+    StochRSI       [mome] long  Sharpe=130442159.924  WR=41%  n=143  TP4/SL2  {'p': 17.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'r1': 16.0, 'r2': 19.0, 'ema': 8.0}
+    TRIX           [mean] long  Sharpe=  1.009  WR=62%  n=283  TP1/SL0  {'p': 25.0, 'sig': 13.0}
+    UltimateOsc    [mome] long  Sharpe=11705902111.354  WR=100%  n=4  TP5/SL2  {'p1': 8.0, 'p2': 27.0, 'p3': 35.0}
+
+  ── 18m (7201 bars) ──
+  [ZEC 18m] 7201 bars | 175 windows
+    RSI            [mome] long  Sharpe=463156470.499  WR=73%  n=30  TP3/SL1  {'p': 25.0}
+    MACD           [mean] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'f': 8.0, 'ss': 35.0, 'sig': 5.0}
+    ADX            [mome] long  Sharpe=1522693213.305  WR=100%  n=6  TP2/SL1  {'p': 12.0}
+    KST            [mean] long  Sharpe=231799241.672  WR=46%  n=101  TP5/SL2  {'r1': 15.0, 'r2': 15.0, 'r3': 20.0, 'r4': 30.0}
+    DPO            [mean] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'p': 40.0}
+    Fisher         [mean] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'p': 20.0}
+    Supertrend     [mome] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'p': 8.0, 'm': 10.0}
+    Chandelier     [mome] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'p': 25.0}
+    ATR            [mean] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'p': 30.0}
+    Momentum       [mean] long  Sharpe=137156075.696  WR=48%  n=136  TP4/SL2  {'p': 30.0}
+    WilliamsR      [mean] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'p': 10.0}
+    AO             [mean] long  Sharpe=136154935.927  WR=49%  n=137  TP4/SL2  {'fast': 6.0, 'slow': 40.0}
+    BB_PctB        [mean] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'p': 20.0, 'n': 2.0}
+    VWAP           [mome] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'p': 21.0}
+    DonchianBO     [mean] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'p': 40.0}
+    TTMSqueeze     [mean] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'bb_p': 30.0, 'bb_n': 20.0, 'kc_p': 10.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {}
+    WaveTrend      [mean] long  Sharpe=209033598.926  WR=46%  n=112  TP5/SL2  {'ap': 20.0, 'ch': 3.0}
+    QQE            [mean] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'rsi_p': 5.0, 'sf': 7.0, 'qqe_m': 3.0}
+    AroonOsc       [mome] long  Sharpe=170556718.480  WR=71%  n=154  TP1/SL0  {'p': 10.0}
+    MFI            [mean] long  Sharpe=1062661203.534  WR=50%  n=6  TP3/SL1  {'p': 15.0}
+    CMF            [mean] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'p': 30.0}
+    Vortex         [mean] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'p': 40.0}
+    StochRSI       [mean] long  Sharpe=255290329.848  WR=66%  n=167  TP1/SL0  {'p': 7.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'r1': 10.0, 'r2': 10.0, 'ema': 14.0}
+    TRIX           [mean] long  Sharpe=136154935.857  WR=49%  n=137  TP4/SL2  {'p': 20.0, 'sig': 13.0}
+    UltimateOsc    [mean] long  Sharpe=4631572578.684  WR=100%  n=3  TP3/SL1  {'p1': 5.0, 'p2': 27.0, 'p3': 30.0}
+
+ZEC done in 1687s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/results_tp_sl.json
+
+=======================================================
+SUI: 129601 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [SUI 3m] 43201 bars | 426 windows
+    RSI            [mome] long  Sharpe=61487905.592  WR=66%  n=65  TP2/SL1  {'p': 25.0}
+    MACD           [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'f': 8.0, 'ss': 20.0, 'sig': 7.0}
+    ADX            [mean] long  Sharpe=4741702.452  WR=44%  n=351  TP1/SL0  {'p': 22.0}
+    KST            [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'r1': 15.0, 'r2': 20.0, 'r3': 15.0, 'r4': 25.0}
+    DPO            [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'p': 25.0}
+    Fisher         [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'p': 15.0}
+    Supertrend     [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'p': 14.0, 'm': 35.0}
+    Chandelier     [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'p': 35.0}
+    ATR            [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'p': 25.0}
+    Momentum       [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'p': 20.0}
+    WilliamsR      [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'p': 20.0}
+    AO             [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'fast': 15.0, 'slow': 20.0}
+    BB_PctB        [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'p': 50.0, 'n': 3.0}
+    VWAP           [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'p': 16.0}
+    DonchianBO     [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'p': 40.0}
+    TTMSqueeze     [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'bb_p': 10.0, 'bb_n': 15.0, 'kc_p': 15.0, 'kc_n': 15.0}
+    OBV            [mean] long  Sharpe=  0.841  WR=67%  n=6  no TP/SL  {}
+    WaveTrend      [mean] long  Sharpe=  3.916  WR=71%  n=17  no TP/SL  {'ap': 8.0, 'ch': 3.0}
+    QQE            [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'rsi_p': 15.0, 'sf': 3.0, 'qqe_m': 2.0}
+    AroonOsc       [mome] long  Sharpe=33544995.100  WR=54%  n=261  TP1/SL0  {'p': 40.0}
+    MFI            [mome] long  Sharpe=12222493.546  WR=44%  n=397  TP1/SL0  {'p': 10.0}
+    CMF            [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'p': 35.0}
+    Vortex         [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'p': 10.0}
+    StochRSI       [mean] long  Sharpe= -0.166  WR=48%  n=424  TP1/SL0  {'p': 15.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'r1': 8.0, 'r2': 13.0, 'ema': 11.0}
+    TRIX           [mean] long  Sharpe= -1.960  WR=46%  n=406  TP1/SL0  {'p': 10.0, 'sig': 9.0}
+    UltimateOsc    [mome] long  Sharpe=129395575.192  WR=44%  n=50  TP1/SL0  {'p1': 11.0, 'p2': 27.0, 'p3': 35.0}
+
+  ── 6m (21601 bars) ──
+  [SUI 6m] 21601 bars | 283 windows
+    RSI            [mean] long  Sharpe=162933283.927  WR=60%  n=198  TP1/SL0  {'p': 25.0}
+    MACD           [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'f': 20.0, 'ss': 25.0, 'sig': 5.0}
+    ADX            [mean] long  Sharpe=15860941.598  WR=47%  n=276  TP1/SL0  {'p': 22.0}
+    KST            [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'r1': 20.0, 'r2': 20.0, 'r3': 15.0, 'r4': 25.0}
+    DPO            [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'p': 15.0}
+    Fisher         [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'p': 25.0}
+    Supertrend     [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'p': 16.0, 'm': 40.0}
+    Chandelier     [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'p': 40.0}
+    ATR            [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'p': 25.0}
+    Momentum       [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'p': 5.0}
+    WilliamsR      [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'p': 20.0}
+    AO             [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'fast': 6.0, 'slow': 30.0}
+    BB_PctB        [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'p': 40.0, 'n': 3.0}
+    VWAP           [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'p': 16.0}
+    DonchianBO     [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'p': 20.0}
+    TTMSqueeze     [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'bb_p': 10.0, 'bb_n': 30.0, 'kc_p': 15.0, 'kc_n': 20.0}
+    OBV            [mean] short Sharpe=217964217.431  WR=42%  n=31  TP1/SL0  {}
+    WaveTrend      [mean] long  Sharpe=  8.025  WR=75%  n=8  no TP/SL  {'ap': 20.0, 'ch': 3.0}
+    QQE            [mean] long  Sharpe= -0.450  WR=50%  n=276  TP1/SL0  {'rsi_p': 15.0, 'sf': 5.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe=64928399.922  WR=45%  n=214  TP3/SL1  {'p': 20.0}
+    MFI            [mean] long  Sharpe=482635113.929  WR=43%  n=14  TP1/SL0  {'p': 25.0}
+    CMF            [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'p': 15.0}
+    Vortex         [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'p': 35.0}
+    StochRSI       [mean] long  Sharpe=15690411.949  WR=61%  n=279  TP1/SL0  {'p': 17.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'r1': 16.0, 'r2': 13.0, 'ema': 8.0}
+    TRIX           [mean] long  Sharpe= -0.456  WR=50%  n=276  TP1/SL0  {'p': 20.0, 'sig': 11.0}
+    UltimateOsc    [mome] long  Sharpe=1736836755.372  WR=62%  n=8  TP3/SL1  {'p1': 11.0, 'p2': 18.0, 'p3': 45.0}
+
+  ── 9m (14401 bars) ──
+  [SUI 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=154569113.803  WR=51%  n=173  TP1/SL0  {'p': 15.0}
+    MACD           [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'f': 20.0, 'ss': 30.0, 'sig': 15.0}
+    ADX            [mome] long  Sharpe=1827231850.189  WR=40%  n=10  TP2/SL1  {'p': 7.0}
+    KST            [mean] long  Sharpe= -2.537  WR=50%  n=256  TP1/SL0  {'r1': 10.0, 'r2': 10.0, 'r3': 15.0, 'r4': 30.0}
+    DPO            [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'p': 30.0}
+    Fisher         [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'p': 30.0}
+    Supertrend     [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'p': 8.0, 'm': 30.0}
+    Chandelier     [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'p': 15.0}
+    ATR            [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'p': 5.0}
+    Momentum       [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'p': 15.0}
+    WilliamsR      [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'p': 25.0}
+    AO             [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'fast': 9.0, 'slow': 40.0}
+    BB_PctB        [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'p': 20.0, 'n': 2.0}
+    VWAP           [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'p': 11.0}
+    DonchianBO     [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'p': 30.0}
+    TTMSqueeze     [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'bb_p': 30.0, 'bb_n': 15.0, 'kc_p': 10.0, 'kc_n': 15.0}
+    OBV            [mean] long  Sharpe= 18.549  WR=100%  n=9  no TP/SL  {}
+    WaveTrend      [mean] short Sharpe= 19.479  WR=67%  n=6  no TP/SL  {'ap': 11.0, 'ch': 9.0}
+    QQE            [mean] long  Sharpe= -2.422  WR=48%  n=256  TP1/SL0  {'rsi_p': 5.0, 'sf': 3.0, 'qqe_m': 3.0}
+    AroonOsc       [mome] long  Sharpe=45130141.317  WR=48%  n=194  TP1/SL0  {'p': 20.0}
+    MFI            [mome] long  Sharpe=2626574402.696  WR=80%  n=5  TP2/SL1  {'p': 30.0}
+    CMF            [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'p': 20.0}
+    Vortex         [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'p': 30.0}
+    StochRSI       [mean] long  Sharpe=49557996.784  WR=59%  n=265  TP1/SL0  {'p': 7.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'r1': 16.0, 'r2': 16.0, 'ema': 11.0}
+    TRIX           [mean] long  Sharpe= -2.538  WR=50%  n=256  TP1/SL0  {'p': 20.0, 'sig': 9.0}
+    UltimateOsc    [mome] long  Sharpe=2533831280.474  WR=62%  n=8  TP3/SL1  {'p1': 8.0, 'p2': 27.0, 'p3': 25.0}
+
+  ── 18m (7201 bars) ──
+  [SUI 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sharpe=140171510.837  WR=57%  n=74  TP1/SL0  {'p': 20.0}
+    MACD           [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'f': 20.0, 'ss': 25.0, 'sig': 15.0}
+    ADX            [mean] long  Sharpe=9295654.864  WR=56%  n=174  TP1/SL0  {'p': 17.0}
+    KST            [mean] long  Sharpe=  0.861  WR=63%  n=174  TP1/SL0  {'r1': 15.0, 'r2': 25.0, 'r3': 30.0, 'r4': 35.0}
+    DPO            [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'p': 25.0}
+    Fisher         [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'p': 25.0}
+    Supertrend     [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'p': 19.0, 'm': 40.0}
+    Chandelier     [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'p': 35.0}
+    ATR            [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'p': 30.0}
+    Momentum       [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'p': 30.0}
+    WilliamsR      [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'p': 30.0}
+    AO             [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'fast': 15.0, 'slow': 30.0}
+    BB_PctB        [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'p': 45.0, 'n': 2.0}
+    VWAP           [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'p': 16.0}
+    DonchianBO     [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'p': 40.0}
+    TTMSqueeze     [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'bb_p': 25.0, 'bb_n': 30.0, 'kc_p': 10.0, 'kc_n': 20.0}
+    OBV            [mean] long  Sharpe=  2.851  WR=80%  n=5  no TP/SL  {}
+    WaveTrend      [mome] short Sharpe=  2.103  WR=62%  n=47  no TP/SL  {'ap': 11.0, 'ch': 6.0}
+    QQE            [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'rsi_p': 10.0, 'sf': 7.0, 'qqe_m': 2.0}
+    AroonOsc       [mome] long  Sharpe=201346973.962  WR=63%  n=95  TP1/SL0  {'p': 40.0}
+    MFI            [mean] long  Sharpe=1689222895.053  WR=50%  n=4  TP1/SL0  {'p': 15.0}
+    CMF            [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'p': 40.0}
+    Vortex         [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'p': 30.0}
+    StochRSI       [mome] long  Sharpe=454956802.294  WR=44%  n=41  TP4/SL2  {'p': 19.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'r1': 12.0, 'r2': 19.0, 'ema': 8.0}
+    TRIX           [mean] long  Sharpe=  0.842  WR=63%  n=174  TP1/SL0  {'p': 15.0, 'sig': 15.0}
+    UltimateOsc    [mome] long  Sharpe=3045386421.421  WR=67%  n=3  TP2/SL1  {'p1': 5.0, 'p2': 18.0, 'p3': 50.0}
+
+SUI done in 1689s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/results_tp_sl.json
+
+=======================================================
+WLD: 129601 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [WLD 3m] 43201 bars | 426 windows
+    RSI            [mome] long  Sharpe=496239075.571  WR=79%  n=28  TP3/SL1  {'p': 25.0}
+    MACD           [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'f': 12.0, 'ss': 35.0, 'sig': 7.0}
+    ADX            [mome] long  Sharpe=53914830.882  WR=57%  n=30  TP1/SL0  {'p': 7.0}
+    KST            [mean] short Sharpe=  6.187  WR=100%  n=4  no TP/SL  {'r1': 20.0, 'r2': 15.0, 'r3': 15.0, 'r4': 25.0}
+    DPO            [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'p': 15.0}
+    Fisher         [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'p': 10.0}
+    Supertrend     [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'p': 16.0, 'm': 20.0}
+    Chandelier     [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'p': 15.0}
+    ATR            [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'p': 30.0}
+    Momentum       [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'p': 25.0}
+    WilliamsR      [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'p': 30.0}
+    AO             [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'fast': 15.0, 'slow': 30.0}
+    BB_PctB        [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'p': 25.0, 'n': 1.0}
+    VWAP           [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'p': 6.0}
+    DonchianBO     [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'p': 50.0}
+    TTMSqueeze     [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'bb_p': 15.0, 'bb_n': 25.0, 'kc_p': 25.0, 'kc_n': 10.0}
+    OBV            [mean] short Sharpe=  6.104  WR=67%  n=3  TP1/SL0  {}
+    WaveTrend      [mome] short Sharpe=  2.927  WR=41%  n=34  no TP/SL  {'ap': 17.0, 'ch': 9.0}
+    QQE            [mean] long  Sharpe= -3.136  WR=45%  n=424  TP1/SL0  {'rsi_p': 5.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe=  8.629  WR=55%  n=207  no TP/SL  {'p': 35.0}
+    MFI            [mome] long  Sharpe=23102375.569  WR=41%  n=173  TP2/SL1  {'p': 20.0}
+    CMF            [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'p': 25.0}
+    Vortex         [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'p': 15.0}
+    StochRSI       [mean] long  Sharpe= -0.154  WR=47%  n=426  TP1/SL0  {'p': 11.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'r1': 12.0, 'r2': 10.0, 'ema': 11.0}
+    TRIX           [mean] long  Sharpe= -3.211  WR=46%  n=421  TP1/SL0  {'p': 10.0, 'sig': 7.0}
+    UltimateOsc    [mome] long  Sharpe=1351379450.548  WR=70%  n=10  TP1/SL0  {'p1': 8.0, 'p2': 21.0, 'p3': 50.0}
+
+  ── 6m (21601 bars) ──
+  [WLD 6m] 21601 bars | 283 windows
+    RSI            [mean] long  Sharpe=186281859.720  WR=62%  n=235  TP1/SL0  {'p': 15.0}
+    MACD           [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'f': 12.0, 'ss': 35.0, 'sig': 15.0}
+    ADX            [mome] long  Sharpe=218881566.410  WR=65%  n=20  TP1/SL0  {'p': 7.0}
+    KST            [mean] long  Sharpe=-11.066  WR=46%  n=112  TP4/SL2  {'r1': 20.0, 'r2': 20.0, 'r3': 30.0, 'r4': 35.0}
+    DPO            [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'p': 10.0}
+    Fisher         [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'p': 30.0}
+    Supertrend     [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'p': 12.0, 'm': 30.0}
+    Chandelier     [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'p': 40.0}
+    ATR            [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'p': 10.0}
+    Momentum       [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'p': 30.0}
+    WilliamsR      [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'p': 15.0}
+    AO             [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'fast': 15.0, 'slow': 35.0}
+    BB_PctB        [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'p': 25.0, 'n': 2.0}
+    VWAP           [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'p': 16.0}
+    DonchianBO     [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'p': 50.0}
+    TTMSqueeze     [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'bb_p': 10.0, 'bb_n': 25.0, 'kc_p': 10.0, 'kc_n': 15.0}
+    OBV            [mean] long  Sharpe=-10.934  WR=47%  n=112  TP4/SL2  {}
+    WaveTrend      [mean] long  Sharpe=15860048.107  WR=43%  n=252  TP2/SL1  {'ap': 17.0, 'ch': 6.0}
+    QQE            [mome] long  Sharpe=  1.310  WR=57%  n=7  TP1/SL0  {'rsi_p': 5.0, 'sf': 3.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=38400272.722  WR=57%  n=228  TP1/SL0  {'p': 25.0}
+    MFI            [mome] long  Sharpe=95825492.583  WR=41%  n=145  TP3/SL1  {'p': 15.0}
+    CMF            [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'p': 20.0}
+    Vortex         [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'p': 15.0}
+    StochRSI       [mean] long  Sharpe=  1.596  WR=56%  n=283  TP1/SL0  {'p': 13.0, 'smooth': 7.0}
+    Coppock        [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'r1': 12.0, 'r2': 19.0, 'ema': 11.0}
+    TRIX           [mean] long  Sharpe=-10.962  WR=46%  n=112  TP4/SL2  {'p': 20.0, 'sig': 5.0}
+    UltimateOsc    [mome] long  Sharpe=6217743457.881  WR=67%  n=3  TP4/SL2  {'p1': 11.0, 'p2': 18.0, 'p3': 45.0}
+
+  ── 9m (14401 bars) ──
+  [WLD 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=206816635.545  WR=54%  n=127  TP1/SL0  {'p': 20.0}
+    MACD           [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'f': 20.0, 'ss': 25.0, 'sig': 13.0}
+    ADX            [mome] long  Sharpe=4663301758.228  WR=75%  n=4  TP4/SL2  {'p': 7.0}
+    KST            [mome] short Sharpe= -3.976  WR=50%  n=6  no TP/SL  {'r1': 20.0, 'r2': 25.0, 'r3': 25.0, 'r4': 25.0}
+    DPO            [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'p': 25.0}
+    Fisher         [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'p': 15.0}
+    Supertrend     [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'p': 12.0, 'm': 25.0}
+    Chandelier     [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'p': 35.0}
+    ATR            [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'p': 10.0}
+    Momentum       [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'p': 15.0}
+    WilliamsR      [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'p': 20.0}
+    AO             [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'fast': 9.0, 'slow': 15.0}
+    BB_PctB        [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'p': 45.0, 'n': 4.0}
+    VWAP           [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'p': 16.0}
+    DonchianBO     [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'p': 50.0}
+    TTMSqueeze     [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'bb_p': 15.0, 'bb_n': 30.0, 'kc_p': 15.0, 'kc_n': 15.0}
+    OBV            [mean] long  Sharpe=-11.221  WR=52%  n=283  TP1/SL0  {}
+    WaveTrend      [mome] short Sharpe= 22.085  WR=100%  n=6  no TP/SL  {'ap': 20.0, 'ch': 12.0}
+    QQE            [mean] long  Sharpe=-11.201  WR=53%  n=283  TP1/SL0  {'rsi_p': 10.0, 'sf': 7.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe=49558038.097  WR=59%  n=265  TP1/SL0  {'p': 10.0}
+    MFI            [mean] long  Sharpe=6630826.711  WR=40%  n=251  TP1/SL0  {'p': 10.0}
+    CMF            [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'p': 35.0}
+    Vortex         [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'p': 20.0}
+    StochRSI       [mean] long  Sharpe=86417558.672  WR=58%  n=272  TP1/SL0  {'p': 9.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'r1': 12.0, 'r2': 10.0, 'ema': 5.0}
+    TRIX           [mean] long  Sharpe=-11.207  WR=53%  n=283  TP1/SL0  {'p': 25.0, 'sig': 13.0}
+    UltimateOsc    [mome] long  Sharpe=677789109.658  WR=49%  n=41  TP3/SL1  {'p1': 5.0, 'p2': 21.0, 'p3': 35.0}
+
+  ── 18m (7201 bars) ──
+  [WLD 18m] 7201 bars | 175 windows
+    RSI            [mome] long  Sharpe=5852951067.678  WR=100%  n=4  TP5/SL2  {'p': 30.0}
+    MACD           [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'f': 12.0, 'ss': 20.0, 'sig': 11.0}
+    ADX            [mean] long  Sharpe=231968454.512  WR=48%  n=48  TP5/SL2  {'p': 17.0}
+    KST            [mome] short Sharpe= 14.607  WR=83%  n=6  no TP/SL  {'r1': 15.0, 'r2': 15.0, 'r3': 15.0, 'r4': 40.0}
+    DPO            [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'p': 10.0}
+    Fisher         [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'p': 25.0}
+    Supertrend     [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'p': 9.0, 'm': 35.0}
+    Chandelier     [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'p': 25.0}
+    ATR            [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'p': 5.0}
+    Momentum       [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'p': 30.0}
+    WilliamsR      [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'p': 30.0}
+    AO             [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'fast': 12.0, 'slow': 40.0}
+    BB_PctB        [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'p': 20.0, 'n': 2.0}
+    VWAP           [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'p': 21.0}
+    DonchianBO     [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'p': 40.0}
+    TTMSqueeze     [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'bb_p': 30.0, 'bb_n': 20.0, 'kc_p': 20.0, 'kc_n': 20.0}
+    OBV            [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {}
+    WaveTrend      [mean] short Sharpe= 10.114  WR=50%  n=4  no TP/SL  {'ap': 14.0, 'ch': 6.0}
+    QQE            [mean] short Sharpe=  9.771  WR=83%  n=6  TP5/SL2  {'rsi_p': 5.0, 'sf': 7.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=112597813.548  WR=56%  n=131  TP1/SL0  {'p': 25.0}
+    MFI            [mome] long  Sharpe=4682352865.779  WR=60%  n=5  TP5/SL2  {'p': 20.0}
+    CMF            [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'p': 10.0}
+    Vortex         [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'p': 30.0}
+    StochRSI       [mean] long  Sharpe=76800396.095  WR=61%  n=171  TP1/SL0  {'p': 17.0, 'smooth': 7.0}
+    Coppock        [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'r1': 8.0, 'r2': 16.0, 'ema': 11.0}
+    TRIX           [mean] long  Sharpe=  0.287  WR=64%  n=175  TP1/SL0  {'p': 15.0, 'sig': 13.0}
+    UltimateOsc    [mome] long  Sharpe=6217752800.585  WR=100%  n=3  TP4/SL2  {'p1': 8.0, 'p2': 24.0, 'p3': 45.0}
+
+WLD done in 1681s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/results_tp_sl.json
+
+=======================================================
+BNB: 129601 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [BNB 3m] 43201 bars | 426 windows
+    RSI            [mean] long  Sharpe= 20.792  WR=70%  n=50  no TP/SL  {'p': 20.0}
+    MACD           [mean] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'f': 20.0, 'ss': 30.0, 'sig': 13.0}
+    ADX            [mean] long  Sharpe=  3.980  WR=42%  n=19  no TP/SL  {'p': 7.0}
+    KST            [mean] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'r1': 20.0, 'r2': 25.0, 'r3': 15.0, 'r4': 35.0}
+    DPO            [mean] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'p': 40.0}
+    Fisher         [mean] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'p': 20.0}
+    Supertrend     [mome] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'p': 19.0, 'm': 35.0}
+    Chandelier     [mome] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'p': 30.0}
+    ATR            [mean] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'p': 25.0}
+    Momentum       [mean] long  Sharpe= -4.831  WR=41%  n=308  TP1/SL0  {'p': 10.0}
+    WilliamsR      [mean] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'p': 25.0}
+    AO             [mean] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'fast': 3.0, 'slow': 35.0}
+    BB_PctB        [mean] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'p': 15.0, 'n': 2.0}
+    VWAP           [mome] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'p': 1.0}
+    DonchianBO     [mean] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'p': 40.0}
+    TTMSqueeze     [mean] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'bb_p': 10.0, 'bb_n': 20.0, 'kc_p': 20.0, 'kc_n': 25.0}
+    OBV            [mean] long  Sharpe= 10.667  WR=91%  n=11  no TP/SL  {}
+    WaveTrend      [mean] long  Sharpe=14259359.764  WR=41%  n=307  TP1/SL0  {'ap': 14.0, 'ch': 6.0}
+    QQE            [mome] short Sharpe= 12.311  WR=75%  n=4  no TP/SL  {'rsi_p': 5.0, 'sf': 7.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe=  2.506  WR=43%  n=138  no TP/SL  {'p': 35.0}
+    MFI            [mean] long  Sharpe=  7.430  WR=83%  n=6  TP1/SL0  {'p': 25.0}
+    CMF            [mean] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'p': 35.0}
+    Vortex         [mean] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'p': 20.0}
+    Coppock        [mean] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'r1': 12.0, 'r2': 16.0, 'ema': 5.0}
+    TRIX           [mean] long  Sharpe= -4.833  WR=41%  n=308  TP1/SL0  {'p': 25.0, 'sig': 13.0}
+    UltimateOsc    [mome] long  Sharpe=422305724.354  WR=44%  n=16  TP1/SL0  {'p1': 8.0, 'p2': 15.0, 'p3': 50.0}
+
+  ── 6m (21601 bars) ──
+  [BNB 6m] 21601 bars | 283 windows
+    RSI            [mome] long  Sharpe=482635189.049  WR=71%  n=14  TP1/SL0  {'p': 30.0}
+    MACD           [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'f': 12.0, 'ss': 35.0, 'sig': 9.0}
+    ADX            [mean] long  Sharpe= -1.308  WR=44%  n=18  no TP/SL  {'p': 7.0}
+    KST            [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'r1': 10.0, 'r2': 10.0, 'r3': 25.0, 'r4': 40.0}
+    DPO            [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'p': 10.0}
+    Fisher         [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'p': 25.0}
+    Supertrend     [mome] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'p': 12.0, 'm': 20.0}
+    Chandelier     [mome] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'p': 30.0}
+    ATR            [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'p': 25.0}
+    Momentum       [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'p': 25.0}
+    WilliamsR      [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'p': 10.0}
+    AO             [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'fast': 3.0, 'slow': 40.0}
+    BB_PctB        [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'p': 30.0, 'n': 3.0}
+    VWAP           [mome] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'p': 26.0}
+    DonchianBO     [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'p': 30.0}
+    TTMSqueeze     [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'bb_p': 15.0, 'bb_n': 25.0, 'kc_p': 20.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe=35369132.965  WR=43%  n=113  TP2/SL1  {}
+    WaveTrend      [mean] long  Sharpe=33305930.119  WR=40%  n=120  TP2/SL1  {'ap': 5.0, 'ch': 3.0}
+    QQE            [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'rsi_p': 20.0, 'sf': 5.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe=  3.520  WR=44%  n=149  no TP/SL  {'p': 20.0}
+    MFI            [mean] long  Sharpe= 14.878  WR=50%  n=4  TP1/SL0  {'p': 25.0}
+    CMF            [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'p': 20.0}
+    Vortex         [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'p': 10.0}
+    StochRSI       [mean] long  Sharpe=16153620.938  WR=46%  n=271  TP1/SL0  {'p': 17.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'r1': 16.0, 'r2': 16.0, 'ema': 14.0}
+    TRIX           [mean] long  Sharpe=33305930.264  WR=41%  n=120  TP2/SL1  {'p': 10.0, 'sig': 13.0}
+    UltimateOsc    [mome] long  Sharpe=2188810619.417  WR=62%  n=8  TP1/SL0  {'p1': 8.0, 'p2': 18.0, 'p3': 50.0}
+
+  ── 9m (14401 bars) ──
+  [BNB 9m] 14401 bars | 283 windows
+    RSI            [mome] long  Sharpe=3045386411.335  WR=67%  n=3  TP2/SL1  {'p': 25.0}
+    MACD           [mean] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'f': 12.0, 'ss': 40.0, 'sig': 5.0}
+    ADX            [mome] long  Sharpe=  7.911  WR=100%  n=4  TP1/SL0  {'p': 17.0}
+    KST            [mean] long  Sharpe= -4.952  WR=48%  n=245  TP1/SL0  {'r1': 10.0, 'r2': 10.0, 'r3': 30.0, 'r4': 25.0}
+    DPO            [mean] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'p': 35.0}
+    Fisher         [mean] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'p': 20.0}
+    Supertrend     [mome] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'p': 19.0, 'm': 35.0}
+    Chandelier     [mome] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'p': 25.0}
+    ATR            [mean] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'p': 5.0}
+    Momentum       [mean] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'p': 30.0}
+    WilliamsR      [mean] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'p': 25.0}
+    AO             [mean] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'fast': 15.0, 'slow': 35.0}
+    BB_PctB        [mean] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'p': 45.0, 'n': 2.0}
+    VWAP           [mome] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'p': 26.0}
+    DonchianBO     [mean] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'p': 10.0}
+    TTMSqueeze     [mean] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'bb_p': 25.0, 'bb_n': 25.0, 'kc_p': 25.0, 'kc_n': 20.0}
+    OBV            [mean] long  Sharpe=18788080.380  WR=49%  n=233  TP1/SL0  {}
+    WaveTrend      [mome] short Sharpe=  9.769  WR=80%  n=10  no TP/SL  {'ap': 20.0, 'ch': 12.0}
+    QQE            [mean] long  Sharpe=  2.498  WR=56%  n=25  no TP/SL  {'rsi_p': 5.0, 'sf': 3.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=  3.804  WR=51%  n=59  no TP/SL  {'p': 20.0}
+    MFI            [mean] long  Sharpe=299754157.891  WR=60%  n=20  TP1/SL0  {'p': 20.0}
+    CMF            [mean] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'p': 30.0}
+    Vortex         [mean] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'p': 15.0}
+    StochRSI       [mean] long  Sharpe=69741670.128  WR=41%  n=131  TP2/SL1  {'p': 19.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'r1': 16.0, 'r2': 16.0, 'ema': 8.0}
+    TRIX           [mean] long  Sharpe= -4.956  WR=48%  n=245  TP1/SL0  {'p': 20.0, 'sig': 9.0}
+    UltimateOsc    [mome] long  Sharpe=333058941.511  WR=56%  n=18  TP1/SL0  {'p1': 5.0, 'p2': 24.0, 'p3': 50.0}
+
+  ── 18m (7201 bars) ──
+  [BNB 18m] 7201 bars | 175 windows
+    RSI            [mome] long  Sharpe=486402658.818  WR=78%  n=9  TP1/SL0  {'p': 30.0}
+    MACD           [mean] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'f': 20.0, 'ss': 35.0, 'sig': 9.0}
+    ADX            [mome] long  Sharpe=  2.693  WR=40%  n=5  TP1/SL0  {'p': 12.0}
+    KST            [mean] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'r1': 10.0, 'r2': 25.0, 'r3': 30.0, 'r4': 35.0}
+    DPO            [mean] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'p': 15.0}
+    Fisher         [mean] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'p': 15.0}
+    Supertrend     [mome] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'p': 12.0, 'm': 10.0}
+    Chandelier     [mome] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'p': 40.0}
+    ATR            [mean] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'p': 25.0}
+    Momentum       [mome] short Sharpe=  8.699  WR=88%  n=8  no TP/SL  {'p': 20.0}
+    WilliamsR      [mean] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'p': 5.0}
+    AO             [mean] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'fast': 6.0, 'slow': 35.0}
+    BB_PctB        [mean] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'p': 35.0, 'n': 2.0}
+    VWAP           [mome] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'p': 6.0}
+    DonchianBO     [mean] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'p': 60.0}
+    TTMSqueeze     [mean] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'bb_p': 30.0, 'bb_n': 20.0, 'kc_p': 10.0, 'kc_n': 25.0}
+    OBV            [mean] long  Sharpe= -0.648  WR=60%  n=5  no TP/SL  {}
+    WaveTrend      [mome] short Sharpe= 12.942  WR=100%  n=4  no TP/SL  {'ap': 20.0, 'ch': 12.0}
+    QQE            [mean] long  Sharpe= -3.513  WR=53%  n=166  TP1/SL0  {'rsi_p': 15.0, 'sf': 3.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=162134229.937  WR=54%  n=81  TP1/SL0  {'p': 30.0}
+    MFI            [mome] long  Sharpe=124417913.329  WR=46%  n=13  TP1/SL0  {'p': 20.0}
+    CMF            [mean] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'p': 10.0}
+    Vortex         [mean] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'p': 40.0}
+    StochRSI       [mean] long  Sharpe=34257593.313  WR=50%  n=175  TP1/SL0  {'p': 9.0, 'smooth': 7.0}
+    Coppock        [mean] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'r1': 8.0, 'r2': 10.0, 'ema': 11.0}
+    TRIX           [mean] long  Sharpe= -3.600  WR=52%  n=165  TP1/SL0  {'p': 15.0, 'sig': 5.0}
+    UltimateOsc    [mome] long  Sharpe=539146514.749  WR=67%  n=3  TP1/SL0  {'p1': 14.0, 'p2': 18.0, 'p3': 50.0}
+
+BNB done in 1671s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/results_tp_sl.json
+
+=======================================================
+DOGE: 129601 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [DOGE 3m] 43201 bars | 426 windows
+    RSI            [mome] long  Sharpe=1068822695.712  WR=77%  n=13  TP3/SL1  {'p': 30.0}
+    MACD           [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'f': 12.0, 'ss': 30.0, 'sig': 13.0}
+    ADX            [mean] long  Sharpe=310594083.134  WR=44%  n=110  TP3/SL1  {'p': 22.0}
+    KST            [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'r1': 20.0, 'r2': 25.0, 'r3': 20.0, 'r4': 40.0}
+    DPO            [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'p': 35.0}
+    Fisher         [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'p': 25.0}
+    Supertrend     [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'p': 16.0, 'm': 10.0}
+    Chandelier     [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'p': 20.0}
+    ATR            [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'p': 10.0}
+    Momentum       [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'p': 15.0}
+    WilliamsR      [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'p': 30.0}
+    AO             [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'fast': 6.0, 'slow': 20.0}
+    BB_PctB        [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'p': 30.0, 'n': 4.0}
+    VWAP           [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'p': 26.0}
+    DonchianBO     [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'p': 20.0}
+    TTMSqueeze     [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'bb_p': 25.0, 'bb_n': 20.0, 'kc_p': 15.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe= 24.697  WR=75%  n=4  no TP/SL  {}
+    WaveTrend      [mome] short Sharpe= 15.972  WR=100%  n=3  no TP/SL  {'ap': 14.0, 'ch': 15.0}
+    QQE            [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'rsi_p': 5.0, 'sf': 9.0, 'qqe_m': 3.0}
+    AroonOsc       [mome] long  Sharpe=36254538.804  WR=41%  n=252  TP2/SL1  {'p': 35.0}
+    MFI            [mean] long  Sharpe=1094405976.802  WR=50%  n=4  TP1/SL0  {'p': 30.0}
+    CMF            [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'p': 10.0}
+    Vortex         [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'p': 30.0}
+    StochRSI       [mean] long  Sharpe= -0.553  WR=48%  n=426  TP1/SL0  {'p': 13.0, 'smooth': 7.0}
+    Coppock        [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'r1': 10.0, 'r2': 19.0, 'ema': 8.0}
+    TRIX           [mean] long  Sharpe= -4.042  WR=50%  n=60  TP4/SL2  {'p': 15.0, 'sig': 15.0}
+    UltimateOsc    [mome] long  Sharpe=675689166.160  WR=100%  n=10  TP1/SL0  {'p1': 14.0, 'p2': 21.0, 'p3': 45.0}
+
+  ── 6m (21601 bars) ──
+  [DOGE 6m] 21601 bars | 283 windows
+    RSI            [mome] long  Sharpe=5329498614.453  WR=100%  n=7  TP4/SL2  {'p': 30.0}
+    MACD           [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'f': 12.0, 'ss': 25.0, 'sig': 15.0}
+    ADX            [mome] long  Sharpe=4568074826.503  WR=50%  n=4  TP2/SL1  {'p': 17.0}
+    KST            [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'r1': 15.0, 'r2': 20.0, 'r3': 25.0, 'r4': 20.0}
+    DPO            [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'p': 15.0}
+    Fisher         [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'p': 30.0}
+    Supertrend     [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'p': 9.0, 'm': 10.0}
+    Chandelier     [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'p': 30.0}
+    ATR            [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'p': 25.0}
+    Momentum       [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'p': 15.0}
+    WilliamsR      [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'p': 25.0}
+    AO             [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'fast': 6.0, 'slow': 30.0}
+    BB_PctB        [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'p': 40.0, 'n': 4.0}
+    VWAP           [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'p': 1.0}
+    DonchianBO     [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'p': 40.0}
+    TTMSqueeze     [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'bb_p': 25.0, 'bb_n': 30.0, 'kc_p': 15.0, 'kc_n': 25.0}
+    OBV            [mean] long  Sharpe=19307773.811  WR=47%  n=207  TP2/SL1  {}
+    WaveTrend      [mome] long  Sharpe=1459207960.935  WR=100%  n=3  TP1/SL0  {'ap': 20.0, 'ch': 3.0}
+    QQE            [mean] long  Sharpe=19401500.881  WR=48%  n=206  TP2/SL1  {'rsi_p': 10.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe=41104447.848  WR=49%  n=213  TP1/SL0  {'p': 30.0}
+    MFI            [mome] long  Sharpe=727710087.564  WR=53%  n=17  TP1/SL0  {'p': 20.0}
+    CMF            [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'p': 10.0}
+    Vortex         [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'p': 15.0}
+    StochRSI       [mean] long  Sharpe=  0.474  WR=53%  n=283  TP1/SL0  {'p': 17.0, 'smooth': 3.0}
+    Coppock        [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'r1': 8.0, 'r2': 19.0, 'ema': 8.0}
+    TRIX           [mean] long  Sharpe=19307773.710  WR=47%  n=207  TP2/SL1  {'p': 15.0, 'sig': 11.0}
+    UltimateOsc    [mome] long  Sharpe=6217732894.364  WR=67%  n=3  TP4/SL2  {'p1': 5.0, 'p2': 27.0, 'p3': 35.0}
+
+  ── 9m (14401 bars) ──
+  [DOGE 9m] 14401 bars | 283 windows
+    RSI            [mome] long  Sharpe=5329498782.752  WR=100%  n=7  TP4/SL2  {'p': 25.0}
+    MACD           [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'f': 16.0, 'ss': 40.0, 'sig': 9.0}
+    ADX            [mome] long  Sharpe=4568074708.946  WR=50%  n=4  TP2/SL1  {'p': 12.0}
+    KST            [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'r1': 10.0, 'r2': 10.0, 'r3': 30.0, 'r4': 30.0}
+    DPO            [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'p': 25.0}
+    Fisher         [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'p': 25.0}
+    Supertrend     [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'p': 16.0, 'm': 20.0}
+    Chandelier     [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'p': 20.0}
+    ATR            [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'p': 10.0}
+    Momentum       [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'p': 15.0}
+    WilliamsR      [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'p': 15.0}
+    AO             [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'fast': 3.0, 'slow': 25.0}
+    BB_PctB        [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'p': 50.0, 'n': 2.0}
+    VWAP           [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'p': 6.0}
+    DonchianBO     [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'p': 50.0}
+    TTMSqueeze     [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'bb_p': 20.0, 'bb_n': 30.0, 'kc_p': 25.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe=43923769.086  WR=46%  n=208  TP2/SL1  {}
+    WaveTrend      [mean] long  Sharpe=44135961.001  WR=46%  n=207  TP2/SL1  {'ap': 5.0, 'ch': 9.0}
+    QQE            [mean] long  Sharpe=300858546.747  WR=47%  n=62  TP4/SL2  {'rsi_p': 5.0, 'sf': 5.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe=40533552.550  WR=45%  n=216  TP1/SL0  {'p': 15.0}
+    MFI            [mome] long  Sharpe=631576998.183  WR=41%  n=22  TP3/SL1  {'p': 20.0}
+    CMF            [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'p': 20.0}
+    Vortex         [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'p': 35.0}
+    StochRSI       [mean] long  Sharpe=81255658.999  WR=47%  n=171  TP3/SL1  {'p': 21.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'r1': 14.0, 'r2': 16.0, 'ema': 5.0}
+    TRIX           [mean] long  Sharpe=44135960.984  WR=45%  n=207  TP2/SL1  {'p': 10.0, 'sig': 7.0}
+    UltimateOsc    [mome] long  Sharpe=3473673511.117  WR=50%  n=4  TP3/SL1  {'p1': 11.0, 'p2': 18.0, 'p3': 45.0}
+
+  ── 18m (7201 bars) ──
+  [DOGE 18m] 7201 bars | 175 windows
+    RSI            [mome] long  Sharpe=5852931141.570  WR=100%  n=4  TP5/SL2  {'p': 30.0}
+    MACD           [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'f': 8.0, 'ss': 35.0, 'sig': 11.0}
+    ADX            [mome] long  Sharpe=9263117918.200  WR=100%  n=3  TP3/SL1  {'p': 7.0}
+    KST            [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'r1': 15.0, 'r2': 15.0, 'r3': 30.0, 'r4': 25.0}
+    DPO            [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'p': 10.0}
+    Fisher         [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'p': 25.0}
+    Supertrend     [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'p': 11.0, 'm': 20.0}
+    Chandelier     [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'p': 40.0}
+    ATR            [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'p': 25.0}
+    Momentum       [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'p': 5.0}
+    WilliamsR      [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'p': 15.0}
+    AO             [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'fast': 9.0, 'slow': 40.0}
+    BB_PctB        [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'p': 30.0, 'n': 1.0}
+    VWAP           [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'p': 21.0}
+    DonchianBO     [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'p': 50.0}
+    TTMSqueeze     [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'bb_p': 20.0, 'bb_n': 15.0, 'kc_p': 15.0, 'kc_n': 20.0}
+    OBV            [mean] long  Sharpe=17879435.745  WR=53%  n=157  TP1/SL0  {}
+    WaveTrend      [mean] long  Sharpe=17435226.102  WR=53%  n=161  TP1/SL0  {'ap': 17.0, 'ch': 6.0}
+    QQE            [mean] long  Sharpe=17221296.924  WR=52%  n=163  TP1/SL0  {'rsi_p': 15.0, 'sf': 3.0, 'qqe_m': 5.0}
+    AroonOsc       [mean] long  Sharpe=161565925.566  WR=46%  n=86  TP3/SL1  {'p': 30.0}
+    MFI            [mome] long  Sharpe=168814207.457  WR=50%  n=93  TP1/SL0  {'p': 10.0}
+    CMF            [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'p': 20.0}
+    Vortex         [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'p': 30.0}
+    StochRSI       [mome] long  Sharpe=1300653571.799  WR=44%  n=18  TP5/SL2  {'p': 17.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'r1': 10.0, 'r2': 19.0, 'ema': 14.0}
+    TRIX           [mean] long  Sharpe=17221296.848  WR=52%  n=163  TP1/SL0  {'p': 15.0, 'sig': 7.0}
+    UltimateOsc    [mome] long  Sharpe=9326594225.477  WR=100%  n=4  TP4/SL2  {'p1': 5.0, 'p2': 24.0, 'p3': 40.0}
+
+DOGE done in 1681s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/results_tp_sl.json
+
+=======================================================
+ENA: 129601 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [ENA 3m] 43201 bars | 426 windows
+    RSI            [mome] long  Sharpe=717431900.792  WR=42%  n=26  TP4/SL2  {'p': 25.0}
+    MACD           [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'f': 16.0, 'ss': 35.0, 'sig': 7.0}
+    ADX            [mome] long  Sharpe= -3.422  WR=50%  n=20  no TP/SL  {'p': 7.0}
+    KST            [mean] long  Sharpe=66165119.042  WR=40%  n=210  TP3/SL1  {'r1': 15.0, 'r2': 20.0, 'r3': 15.0, 'r4': 20.0}
+    DPO            [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'p': 20.0}
+    Fisher         [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'p': 25.0}
+    Supertrend     [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'p': 18.0, 'm': 20.0}
+    Chandelier     [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'p': 35.0}
+    ATR            [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'p': 15.0}
+    Momentum       [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'p': 10.0}
+    WilliamsR      [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'p': 20.0}
+    AO             [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'fast': 3.0, 'slow': 20.0}
+    BB_PctB        [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'p': 30.0, 'n': 4.0}
+    VWAP           [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'p': 26.0}
+    DonchianBO     [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'p': 40.0}
+    TTMSqueeze     [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'bb_p': 15.0, 'bb_n': 25.0, 'kc_p': 25.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe=66481698.673  WR=40%  n=209  TP3/SL1  {}
+    WaveTrend      [mean] long  Sharpe=66481698.451  WR=40%  n=209  TP3/SL1  {'ap': 20.0, 'ch': 9.0}
+    QQE            [mean] long  Sharpe=66165119.050  WR=40%  n=210  TP3/SL1  {'rsi_p': 15.0, 'sf': 5.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe=26856590.575  WR=45%  n=326  TP1/SL0  {'p': 30.0}
+    MFI            [mean] long  Sharpe=702781467.121  WR=62%  n=13  TP2/SL1  {'p': 30.0}
+    CMF            [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'p': 30.0}
+    Vortex         [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'p': 25.0}
+    StochRSI       [mean] long  Sharpe=15861246.244  WR=43%  n=426  TP1/SL0  {'p': 21.0, 'smooth': 7.0}
+    Coppock        [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'r1': 14.0, 'r2': 13.0, 'ema': 14.0}
+    TRIX           [mean] long  Sharpe=66165119.032  WR=40%  n=210  TP3/SL1  {'p': 10.0, 'sig': 9.0}
+    UltimateOsc    [mome] long  Sharpe=88323873.177  WR=55%  n=42  TP1/SL0  {'p1': 11.0, 'p2': 18.0, 'p3': 25.0}
+
+  ── 6m (21601 bars) ──
+  [ENA 6m] 21601 bars | 283 windows
+    RSI            [mome] long  Sharpe=1736836583.702  WR=69%  n=16  TP3/SL1  {'p': 30.0}
+    MACD           [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'f': 12.0, 'ss': 25.0, 'sig': 13.0}
+    ADX            [mome] long  Sharpe=3378446023.397  WR=50%  n=4  TP1/SL0  {'p': 12.0}
+    KST            [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'r1': 10.0, 'r2': 20.0, 'r3': 20.0, 'r4': 40.0}
+    DPO            [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'p': 25.0}
+    Fisher         [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'p': 10.0}
+    Supertrend     [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'p': 13.0, 'm': 15.0}
+    Chandelier     [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'p': 40.0}
+    ATR            [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'p': 20.0}
+    Momentum       [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'p': 5.0}
+    WilliamsR      [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'p': 20.0}
+    AO             [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'fast': 3.0, 'slow': 35.0}
+    BB_PctB        [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'p': 35.0, 'n': 3.0}
+    VWAP           [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'p': 1.0}
+    DonchianBO     [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'p': 50.0}
+    TTMSqueeze     [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'bb_p': 30.0, 'bb_n': 20.0, 'kc_p': 10.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe=76132170.673  WR=42%  n=115  TP4/SL2  {}
+    WaveTrend      [mome] long  Sharpe=1094407771.241  WR=75%  n=4  TP1/SL0  {'ap': 17.0, 'ch': 3.0}
+    QQE            [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'rsi_p': 20.0, 'sf': 5.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=51776876.571  WR=49%  n=261  TP1/SL0  {'p': 15.0}
+    MFI            [mome] long  Sharpe=2284039804.237  WR=50%  n=4  TP2/SL1  {'p': 25.0}
+    CMF            [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'p': 30.0}
+    Vortex         [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'p': 10.0}
+    StochRSI       [mean] long  Sharpe=30937271.320  WR=49%  n=283  TP1/SL0  {'p': 13.0, 'smooth': 7.0}
+    Coppock        [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'r1': 16.0, 'r2': 13.0, 'ema': 8.0}
+    TRIX           [mean] long  Sharpe=76132170.465  WR=41%  n=115  TP4/SL2  {'p': 20.0, 'sig': 9.0}
+    UltimateOsc    [mome] long  Sharpe=563073393.392  WR=53%  n=36  TP3/SL1  {'p1': 8.0, 'p2': 18.0, 'p3': 25.0}
+
+  ── 9m (14401 bars) ──
+  [ENA 9m] 14401 bars | 283 windows
+    RSI            [mome] long  Sharpe=1157891178.136  WR=58%  n=12  TP3/SL1  {'p': 30.0}
+    MACD           [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'f': 8.0, 'ss': 20.0, 'sig': 9.0}
+    ADX            [mome] long  Sharpe=  6.700  WR=80%  n=5  TP3/SL1  {'p': 7.0}
+    KST            [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'r1': 10.0, 'r2': 15.0, 'r3': 25.0, 'r4': 20.0}
+    DPO            [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'p': 20.0}
+    Fisher         [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'p': 20.0}
+    Supertrend     [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'p': 18.0, 'm': 35.0}
+    Chandelier     [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'p': 15.0}
+    ATR            [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'p': 5.0}
+    Momentum       [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'p': 25.0}
+    WilliamsR      [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'p': 15.0}
+    AO             [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'fast': 12.0, 'slow': 35.0}
+    BB_PctB        [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'p': 10.0, 'n': 1.0}
+    VWAP           [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'p': 6.0}
+    DonchianBO     [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'p': 10.0}
+    TTMSqueeze     [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'bb_p': 15.0, 'bb_n': 15.0, 'kc_p': 15.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe=149405226.701  WR=44%  n=186  TP3/SL1  {}
+    WaveTrend      [mean] long  Sharpe=150212822.715  WR=44%  n=185  TP3/SL1  {'ap': 14.0, 'ch': 6.0}
+    QQE            [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'rsi_p': 20.0, 'sf': 5.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe=53193333.235  WR=46%  n=195  TP1/SL0  {'p': 25.0}
+    MFI            [mome] long  Sharpe=2778935356.191  WR=40%  n=10  TP3/SL1  {'p': 25.0}
+    CMF            [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'p': 10.0}
+    Vortex         [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'p': 25.0}
+    StochRSI       [mean] long  Sharpe=59756377.005  WR=52%  n=254  TP1/SL0  {'p': 15.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'r1': 10.0, 'r2': 16.0, 'ema': 14.0}
+    TRIX           [mean] long  Sharpe=148606268.243  WR=44%  n=187  TP3/SL1  {'p': 15.0, 'sig': 5.0}
+    UltimateOsc    [mome] long  Sharpe=3378445798.564  WR=100%  n=4  TP1/SL0  {'p1': 8.0, 'p2': 21.0, 'p3': 50.0}
+
+  ── 18m (7201 bars) ──
+  [ENA 18m] 7201 bars | 175 windows
+    RSI            [mome] long  Sharpe=1736839724.778  WR=88%  n=8  TP3/SL1  {'p': 30.0}
+    MACD           [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'f': 8.0, 'ss': 40.0, 'sig': 7.0}
+    ADX            [mome] long  Sharpe=1459208158.892  WR=67%  n=6  TP1/SL0  {'p': 12.0}
+    KST            [mome] short Sharpe=  3.969  WR=75%  n=4  no TP/SL  {'r1': 20.0, 'r2': 20.0, 'r3': 25.0, 'r4': 35.0}
+    DPO            [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'p': 25.0}
+    Fisher         [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'p': 30.0}
+    Supertrend     [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'p': 18.0, 'm': 35.0}
+    Chandelier     [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'p': 30.0}
+    ATR            [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'p': 10.0}
+    Momentum       [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'p': 15.0}
+    WilliamsR      [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'p': 10.0}
+    AO             [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'fast': 12.0, 'slow': 35.0}
+    BB_PctB        [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'p': 50.0, 'n': 3.0}
+    VWAP           [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'p': 21.0}
+    DonchianBO     [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'p': 40.0}
+    TTMSqueeze     [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'bb_p': 25.0, 'bb_n': 30.0, 'kc_p': 15.0, 'kc_n': 15.0}
+    OBV            [mome] long  Sharpe=  1.978  WR=67%  n=3  TP1/SL0  {}
+    WaveTrend      [mome] short Sharpe=84723744.805  WR=40%  n=164  TP3/SL1  {'ap': 17.0, 'ch': 6.0}
+    QQE            [mean] short Sharpe=  5.193  WR=100%  n=10  no TP/SL  {'rsi_p': 15.0, 'sf': 3.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=220333427.827  WR=52%  n=92  TP1/SL0  {'p': 40.0}
+    MFI            [mome] long  Sharpe=2331552394.363  WR=57%  n=7  TP1/SL0  {'p': 20.0}
+    CMF            [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'p': 25.0}
+    Vortex         [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'p': 20.0}
+    StochRSI       [mome] long  Sharpe=444123964.236  WR=57%  n=42  TP4/SL2  {'p': 21.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'r1': 12.0, 'r2': 10.0, 'ema': 14.0}
+    TRIX           [mean] long  Sharpe=  0.669  WR=56%  n=175  TP1/SL0  {'p': 15.0, 'sig': 15.0}
+    UltimateOsc    [mome] long  Sharpe=3473673518.365  WR=75%  n=4  TP3/SL1  {'p1': 8.0, 'p2': 18.0, 'p3': 40.0}
+
+ENA done in 1675s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/results_tp_sl.json
+
+=======================================================
+AVAX: 129601 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [AVAX 3m] 43201 bars | 426 windows
+    RSI            [mome] long  Sharpe=127488527.660  WR=64%  n=53  TP1/SL0  {'p': 30.0}
+    MACD           [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'f': 20.0, 'ss': 40.0, 'sig': 15.0}
+    ADX            [mean] long  Sharpe=1590241.252  WR=43%  n=328  TP1/SL0  {'p': 7.0}
+    KST            [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'r1': 15.0, 'r2': 20.0, 'r3': 30.0, 'r4': 20.0}
+    DPO            [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'p': 30.0}
+    Fisher         [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'p': 25.0}
+    Supertrend     [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'p': 12.0, 'm': 10.0}
+    Chandelier     [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'p': 40.0}
+    ATR            [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'p': 10.0}
+    Momentum       [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'p': 30.0}
+    WilliamsR      [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'p': 15.0}
+    AO             [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'fast': 6.0, 'slow': 25.0}
+    BB_PctB        [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'p': 25.0, 'n': 3.0}
+    VWAP           [mean] long  Sharpe=52810162.785  WR=52%  n=173  TP2/SL1  {'p': 21.0}
+    DonchianBO     [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'p': 30.0}
+    TTMSqueeze     [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'bb_p': 30.0, 'bb_n': 25.0, 'kc_p': 20.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe= 11.219  WR=100%  n=4  no TP/SL  {}
+    WaveTrend      [mome] short Sharpe= 13.124  WR=88%  n=8  no TP/SL  {'ap': 20.0, 'ch': 15.0}
+    QQE            [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'rsi_p': 20.0, 'sf': 5.0, 'qqe_m': 3.0}
+    AroonOsc       [mome] long  Sharpe= 44.709  WR=48%  n=160  no TP/SL  {'p': 40.0}
+    MFI            [mean] long  Sharpe=625374831.826  WR=57%  n=7  TP1/SL0  {'p': 30.0}
+    CMF            [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'p': 15.0}
+    Vortex         [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'p': 30.0}
+    StochRSI       [mean] long  Sharpe= -1.552  WR=40%  n=426  TP1/SL0  {'p': 11.0, 'smooth': 9.0}
+    Coppock        [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'r1': 10.0, 'r2': 19.0, 'ema': 5.0}
+    TRIX           [mean] long  Sharpe= -4.020  WR=43%  n=393  TP1/SL0  {'p': 25.0, 'sig': 5.0}
+    UltimateOsc    [mome] long  Sharpe=525315482.421  WR=44%  n=25  TP2/SL1  {'p1': 14.0, 'p2': 18.0, 'p3': 35.0}
+
+  ── 6m (21601 bars) ──
+  [AVAX 6m] 21601 bars | 283 windows
+    RSI            [mome] long  Sharpe=217964250.840  WR=64%  n=31  TP1/SL0  {'p': 30.0}
+    MACD           [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'f': 12.0, 'ss': 20.0, 'sig': 13.0}
+    ADX            [mome] long  Sharpe=3473673514.388  WR=50%  n=4  TP3/SL1  {'p': 12.0}
+    KST            [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'r1': 20.0, 'r2': 15.0, 'r3': 15.0, 'r4': 40.0}
+    DPO            [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'p': 40.0}
+    Fisher         [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'p': 30.0}
+    Supertrend     [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'p': 9.0, 'm': 15.0}
+    Chandelier     [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'p': 35.0}
+    ATR            [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'p': 25.0}
+    Momentum       [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'p': 25.0}
+    WilliamsR      [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'p': 5.0}
+    AO             [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'fast': 3.0, 'slow': 25.0}
+    BB_PctB        [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'p': 15.0, 'n': 3.0}
+    VWAP           [mean] long  Sharpe=121008728.519  WR=51%  n=151  TP2/SL1  {'p': 26.0}
+    DonchianBO     [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'p': 60.0}
+    TTMSqueeze     [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'bb_p': 10.0, 'bb_n': 15.0, 'kc_p': 15.0, 'kc_n': 25.0}
+    OBV            [mean] long  Sharpe=28752725.220  WR=43%  n=235  TP1/SL0  {}
+    WaveTrend      [mome] short Sharpe=  5.551  WR=67%  n=9  no TP/SL  {'ap': 11.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe=  0.540  WR=40%  n=82  no TP/SL  {'rsi_p': 5.0, 'sf': 5.0, 'qqe_m': 3.0}
+    AroonOsc       [mome] long  Sharpe=26856587.515  WR=48%  n=163  TP1/SL0  {'p': 40.0}
+    MFI            [mome] long  Sharpe=482635112.666  WR=50%  n=14  TP1/SL0  {'p': 20.0}
+    CMF            [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'p': 20.0}
+    Vortex         [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'p': 35.0}
+    StochRSI       [mean] long  Sharpe= -0.077  WR=52%  n=283  TP1/SL0  {'p': 21.0, 'smooth': 3.0}
+    Coppock        [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'r1': 10.0, 'r2': 19.0, 'ema': 14.0}
+    TRIX           [mean] long  Sharpe= -1.614  WR=47%  n=273  TP1/SL0  {'p': 25.0, 'sig': 9.0}
+    UltimateOsc    [mome] long  Sharpe=824736176.784  WR=60%  n=15  TP1/SL0  {'p1': 14.0, 'p2': 15.0, 'p3': 45.0}
+
+  ── 9m (14401 bars) ──
+  [AVAX 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=99534953.303  WR=42%  n=65  TP1/SL0  {'p': 30.0}
+    MACD           [mean] long  Sharpe= -0.915  WR=47%  n=268  TP1/SL0  {'f': 16.0, 'ss': 40.0, 'sig': 11.0}
+    ADX            [mome] long  Sharpe=3473673518.339  WR=50%  n=4  TP3/SL1  {'p': 7.0}
+    KST            [mean] long  Sharpe= -0.915  WR=47%  n=268  TP1/SL0  {'r1': 10.0, 'r2': 10.0, 'r3': 25.0, 'r4': 25.0}
+    DPO            [mean] long  Sharpe= -0.915  WR=47%  n=268  TP1/SL0  {'p': 25.0}
+    Fisher         [mean] long  Sharpe= -0.915  WR=47%  n=268  TP1/SL0  {'p': 10.0}
+    Supertrend     [mean] long  Sharpe= -0.915  WR=47%  n=268  TP1/SL0  {'p': 13.0, 'm': 40.0}
+    Chandelier     [mean] long  Sharpe= -0.915  WR=47%  n=268  TP1/SL0  {'p': 35.0}
+    ATR            [mean] long  Sharpe= -0.915  WR=47%  n=268  TP1/SL0  {'p': 10.0}
+    Momentum       [mean] long  Sharpe= -0.915  WR=47%  n=268  TP1/SL0  {'p': 10.0}
+    WilliamsR      [mean] long  Sharpe= -0.915  WR=47%  n=268  TP1/SL0  {'p': 30.0}
+    AO             [mean] long  Sharpe= -0.915  WR=47%  n=268  TP1/SL0  {'fast': 9.0, 'slow': 15.0}
+    BB_PctB        [mean] long  Sharpe= -0.915  WR=47%  n=268  TP1/SL0  {'p': 15.0, 'n': 3.0}
+    VWAP           [mean] long  Sharpe=75495907.020  WR=51%  n=179  TP1/SL0  {'p': 26.0}
+    DonchianBO     [mean] long  Sharpe= -0.915  WR=47%  n=268  TP1/SL0  {'p': 50.0}
+    TTMSqueeze     [mean] long  Sharpe= -0.915  WR=47%  n=268  TP1/SL0  {'bb_p': 20.0, 'bb_n': 25.0, 'kc_p': 10.0, 'kc_n': 10.0}
+                                                                         

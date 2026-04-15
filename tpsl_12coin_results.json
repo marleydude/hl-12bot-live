@@ -1,0 +1,1734 @@
+{
+  "all": {
+    "BTC_3m_WaveTrend": {
+      "coin": "BTC",
+      "tf": 3,
+      "ind": "WaveTrend",
+      "model": "momentum",
+      "dir": "long",
+      "params": {
+        "ap": 17.0,
+        "ch": 6.0
+      },
+      "tp": 0.6,
+      "sl": 0.6,
+      "sharpe": 215160090.303,
+      "win_rate": 0.5,
+      "total_trades": 24,
+      "windows": 12,
+      "avg_pnl": 0.003
+    },
+    "BTC_3m_RSI": {
+      "coin": "BTC",
+      "tf": 3,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 25.0
+      },
+      "tp": 0.4,
+      "sl": 0.8,
+      "sharpe": 263721502.989,
+      "win_rate": 0.661,
+      "total_trades": 1795,
+      "windows": 384,
+      "avg_pnl": -0.0
+    },
+    "BTC_3m_MACD": {
+      "coin": "BTC",
+      "tf": 3,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "f": 16.0,
+        "ss": 20.0,
+        "sig": 15.0
+      },
+      "tp": 1.5,
+      "sl": 0.8,
+      "sharpe": 86770643.561,
+      "win_rate": 0.44,
+      "total_trades": 2392,
+      "windows": 426,
+      "avg_pnl": -0.001
+    },
+    "BTC_6m_WaveTrend": {
+      "coin": "BTC",
+      "tf": 6,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 17.0,
+        "ch": 15.0
+      },
+      "tp": 0.6,
+      "sl": 1.5,
+      "sharpe": 580884917.877,
+      "win_rate": 0.773,
+      "total_trades": 52,
+      "windows": 22,
+      "avg_pnl": 0.009
+    },
+    "BTC_6m_RSI": {
+      "coin": "BTC",
+      "tf": 6,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 20.0
+      },
+      "tp": 0.6,
+      "sl": 1.0,
+      "sharpe": 346239237.166,
+      "win_rate": 0.631,
+      "total_trades": 1242,
+      "windows": 259,
+      "avg_pnl": 0.0
+    },
+    "BTC_6m_MACD": {
+      "coin": "BTC",
+      "tf": 6,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "f": 20.0,
+        "ss": 30.0,
+        "sig": 9.0
+      },
+      "tp": 1.2,
+      "sl": 1.1,
+      "sharpe": 112954529.089,
+      "win_rate": 0.491,
+      "total_trades": 1840,
+      "windows": 283,
+      "avg_pnl": -0.002
+    },
+    "BTC_9m_WaveTrend": {
+      "coin": "BTC",
+      "tf": 9,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 11.0,
+        "ch": 12.0
+      },
+      "tp": 0.5,
+      "sl": 1.5,
+      "sharpe": 892695626.257,
+      "win_rate": 0.818,
+      "total_trades": 50,
+      "windows": 22,
+      "avg_pnl": 0.013
+    },
+    "BTC_9m_RSI": {
+      "coin": "BTC",
+      "tf": 9,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 20.0
+      },
+      "tp": 1.0,
+      "sl": 0.8,
+      "sharpe": 502194710.281,
+      "win_rate": 0.564,
+      "total_trades": 1038,
+      "windows": 234,
+      "avg_pnl": 0.003
+    },
+    "BTC_9m_MACD": {
+      "coin": "BTC",
+      "tf": 9,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "f": 16.0,
+        "ss": 25.0,
+        "sig": 11.0
+      },
+      "tp": 1.4,
+      "sl": 1.1,
+      "sharpe": 189850755.328,
+      "win_rate": 0.489,
+      "total_trades": 1532,
+      "windows": 283,
+      "avg_pnl": -0.001
+    },
+    "BTC_18m_WaveTrend": {
+      "coin": "BTC",
+      "tf": 18,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 17.0,
+        "ch": 15.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 489221598.358,
+      "win_rate": 1.0,
+      "total_trades": 20,
+      "windows": 8,
+      "avg_pnl": 0.01
+    },
+    "BTC_18m_RSI": {
+      "coin": "BTC",
+      "tf": 18,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 30.0
+      },
+      "tp": 1.5,
+      "sl": 1.5,
+      "sharpe": 854274666.163,
+      "win_rate": 0.615,
+      "total_trades": 275,
+      "windows": 90,
+      "avg_pnl": 0.005
+    },
+    "BTC_18m_MACD": {
+      "coin": "BTC",
+      "tf": 18,
+      "ind": "MACD",
+      "model": "momentum",
+      "dir": "long",
+      "params": {
+        "f": 20.0,
+        "ss": 30.0,
+        "sig": 15.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 350687152.1,
+      "win_rate": 0.298,
+      "total_trades": 247,
+      "windows": 119,
+      "avg_pnl": -0.001
+    },
+    "ETH_3m_WaveTrend": {
+      "coin": "ETH",
+      "tf": 3,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 17.0,
+        "ch": 15.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 479182233.934,
+      "win_rate": 0.5,
+      "total_trades": 24,
+      "windows": 12,
+      "avg_pnl": 0.006
+    },
+    "ETH_3m_RSI": {
+      "coin": "ETH",
+      "tf": 3,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 30.0
+      },
+      "tp": 1.4,
+      "sl": 1.3,
+      "sharpe": 583049283.762,
+      "win_rate": 0.58,
+      "total_trades": 1075,
+      "windows": 329,
+      "avg_pnl": 0.003
+    },
+    "ETH_3m_MACD": {
+      "coin": "ETH",
+      "tf": 3,
+      "ind": "MACD",
+      "model": "momentum",
+      "dir": "short",
+      "params": {
+        "f": 12.0,
+        "ss": 20.0,
+        "sig": 7.0
+      },
+      "tp": 0.7,
+      "sl": 1.5,
+      "sharpe": 71248648.584,
+      "win_rate": 0.685,
+      "total_trades": 4875,
+      "windows": 426,
+      "avg_pnl": 0.001
+    },
+    "ETH_6m_WaveTrend": {
+      "coin": "ETH",
+      "tf": 6,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 5.0,
+        "ch": 9.0
+      },
+      "tp": 0.2,
+      "sl": 1.3,
+      "sharpe": 232295773.076,
+      "win_rate": 0.583,
+      "total_trades": 48,
+      "windows": 24,
+      "avg_pnl": 0.003
+    },
+    "ETH_6m_RSI": {
+      "coin": "ETH",
+      "tf": 6,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 20.0
+      },
+      "tp": 1.2,
+      "sl": 1.5,
+      "sharpe": 617436572.42,
+      "win_rate": 0.603,
+      "total_trades": 1101,
+      "windows": 256,
+      "avg_pnl": 0.002
+    },
+    "ETH_6m_MACD": {
+      "coin": "ETH",
+      "tf": 6,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "f": 8.0,
+        "ss": 25.0,
+        "sig": 11.0
+      },
+      "tp": 0.5,
+      "sl": 1.1,
+      "sharpe": 399671318.94,
+      "win_rate": 0.68,
+      "total_trades": 100,
+      "windows": 10,
+      "avg_pnl": 0.004
+    },
+    "ETH_9m_WaveTrend": {
+      "coin": "ETH",
+      "tf": 9,
+      "ind": "WaveTrend",
+      "model": "momentum",
+      "dir": "long",
+      "params": {
+        "ap": 14.0,
+        "ch": 3.0
+      },
+      "tp": 1.5,
+      "sl": 0.5,
+      "sharpe": 123765106.485,
+      "win_rate": 0.383,
+      "total_trades": 133,
+      "windows": 61,
+      "avg_pnl": 0.002
+    },
+    "ETH_9m_RSI": {
+      "coin": "ETH",
+      "tf": 9,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 30.0
+      },
+      "tp": 0.8,
+      "sl": 1.5,
+      "sharpe": 735664742.179,
+      "win_rate": 0.648,
+      "total_trades": 603,
+      "windows": 160,
+      "avg_pnl": 0.001
+    },
+    "ETH_9m_MACD": {
+      "coin": "ETH",
+      "tf": 9,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "f": 8.0,
+        "ss": 20.0,
+        "sig": 11.0
+      },
+      "tp": 0.6,
+      "sl": 0.5,
+      "sharpe": 1731948884.867,
+      "win_rate": 0.9,
+      "total_trades": 44,
+      "windows": 10,
+      "avg_pnl": 0.012
+    },
+    "ETH_18m_WaveTrend": {
+      "coin": "ETH",
+      "tf": 18,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 17.0,
+        "ch": 15.0
+      },
+      "tp": 1.0,
+      "sl": 1.5,
+      "sharpe": 1094407804.856,
+      "win_rate": 0.75,
+      "total_trades": 12,
+      "windows": 4,
+      "avg_pnl": 0.003
+    },
+    "ETH_18m_RSI": {
+      "coin": "ETH",
+      "tf": 18,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 25.0
+      },
+      "tp": 1.3,
+      "sl": 1.5,
+      "sharpe": 994559009.68,
+      "win_rate": 0.635,
+      "total_trades": 487,
+      "windows": 114,
+      "avg_pnl": 0.005
+    },
+    "ETH_18m_MACD": {
+      "coin": "ETH",
+      "tf": 18,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "f": 16.0,
+        "ss": 35.0,
+        "sig": 11.0
+      },
+      "tp": 0.6,
+      "sl": 1.5,
+      "sharpe": 210625492.332,
+      "win_rate": 0.557,
+      "total_trades": 210,
+      "windows": 15,
+      "avg_pnl": 0.003
+    },
+    "SOL_3m_WaveTrend": {
+      "coin": "SOL",
+      "tf": 3,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 11.0,
+        "ch": 12.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 353616485.26,
+      "win_rate": 0.667,
+      "total_trades": 12,
+      "windows": 6,
+      "avg_pnl": 0.004
+    },
+    "SOL_3m_RSI": {
+      "coin": "SOL",
+      "tf": 3,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 30.0
+      },
+      "tp": 1.1,
+      "sl": 1.5,
+      "sharpe": 528020215.798,
+      "win_rate": 0.576,
+      "total_trades": 1082,
+      "windows": 331,
+      "avg_pnl": 0.001
+    },
+    "SOL_3m_MACD": {
+      "coin": "SOL",
+      "tf": 3,
+      "ind": "MACD",
+      "model": "momentum",
+      "dir": "short",
+      "params": {
+        "f": 12.0,
+        "ss": 40.0,
+        "sig": 9.0
+      },
+      "tp": 0.6,
+      "sl": 1.5,
+      "sharpe": 49407369.102,
+      "win_rate": 0.732,
+      "total_trades": 5990,
+      "windows": 426,
+      "avg_pnl": 0.002
+    },
+    "SOL_6m_WaveTrend": {
+      "coin": "SOL",
+      "tf": 6,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 20.0,
+        "ch": 12.0
+      },
+      "tp": 0.3,
+      "sl": 1.2,
+      "sharpe": 391954124.939,
+      "win_rate": 0.742,
+      "total_trades": 72,
+      "windows": 31,
+      "avg_pnl": 0.004
+    },
+    "SOL_6m_RSI": {
+      "coin": "SOL",
+      "tf": 6,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 20.0
+      },
+      "tp": 1.3,
+      "sl": 1.0,
+      "sharpe": 600146365.235,
+      "win_rate": 0.545,
+      "total_trades": 1383,
+      "windows": 257,
+      "avg_pnl": 0.004
+    },
+    "SOL_6m_MACD": {
+      "coin": "SOL",
+      "tf": 6,
+      "ind": "MACD",
+      "model": "momentum",
+      "dir": "short",
+      "params": {
+        "f": 16.0,
+        "ss": 30.0,
+        "sig": 13.0
+      },
+      "tp": 0.6,
+      "sl": 1.4,
+      "sharpe": 15147878.578,
+      "win_rate": 0.713,
+      "total_trades": 5582,
+      "windows": 283,
+      "avg_pnl": 0.0
+    },
+    "SOL_9m_WaveTrend": {
+      "coin": "SOL",
+      "tf": 9,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 5.0,
+        "ch": 9.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 459628353.055,
+      "win_rate": 0.5,
+      "total_trades": 24,
+      "windows": 12,
+      "avg_pnl": 0.006
+    },
+    "SOL_9m_RSI": {
+      "coin": "SOL",
+      "tf": 9,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 20.0
+      },
+      "tp": 1.3,
+      "sl": 1.3,
+      "sharpe": 716553347.479,
+      "win_rate": 0.598,
+      "total_trades": 920,
+      "windows": 231,
+      "avg_pnl": 0.005
+    },
+    "SOL_9m_MACD": {
+      "coin": "SOL",
+      "tf": 9,
+      "ind": "MACD",
+      "model": "momentum",
+      "dir": "short",
+      "params": {
+        "f": 20.0,
+        "ss": 30.0,
+        "sig": 7.0
+      },
+      "tp": 0.7,
+      "sl": 1.3,
+      "sharpe": 52267035.038,
+      "win_rate": 0.664,
+      "total_trades": 4874,
+      "windows": 283,
+      "avg_pnl": -0.0
+    },
+    "SOL_18m_WaveTrend": {
+      "coin": "SOL",
+      "tf": 18,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 5.0,
+        "ch": 9.0
+      },
+      "tp": 0.5,
+      "sl": 1.1,
+      "sharpe": 524946996.898,
+      "win_rate": 0.8,
+      "total_trades": 20,
+      "windows": 10,
+      "avg_pnl": 0.007
+    },
+    "SOL_18m_RSI": {
+      "coin": "SOL",
+      "tf": 18,
+      "ind": "RSI",
+      "model": "momentum",
+      "dir": "long",
+      "params": {
+        "p": 15.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 1059090838.368,
+      "win_rate": 0.405,
+      "total_trades": 419,
+      "windows": 163,
+      "avg_pnl": 0.004
+    },
+    "SOL_18m_MACD": {
+      "coin": "SOL",
+      "tf": 18,
+      "ind": "MACD",
+      "model": "momentum",
+      "dir": "short",
+      "params": {
+        "f": 16.0,
+        "ss": 35.0,
+        "sig": 9.0
+      },
+      "tp": 1.2,
+      "sl": 0.6,
+      "sharpe": 43297425.955,
+      "win_rate": 0.35,
+      "total_trades": 4686,
+      "windows": 175,
+      "avg_pnl": -0.002
+    },
+    "TAO_3m_WaveTrend": {
+      "coin": "TAO",
+      "tf": 3,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 20.0,
+        "ch": 9.0
+      },
+      "tp": 0.3,
+      "sl": 1.4,
+      "sharpe": 223307795.814,
+      "win_rate": 0.657,
+      "total_trades": 411,
+      "windows": 151,
+      "avg_pnl": 0.004
+    },
+    "TAO_3m_RSI": {
+      "coin": "TAO",
+      "tf": 3,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 25.0
+      },
+      "tp": 0.9,
+      "sl": 1.5,
+      "sharpe": 957429714.309,
+      "win_rate": 0.702,
+      "total_trades": 1652,
+      "windows": 378,
+      "avg_pnl": 0.005
+    },
+    "TAO_3m_MACD": {
+      "coin": "TAO",
+      "tf": 3,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "f": 20.0,
+        "ss": 40.0,
+        "sig": 15.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 116738629.272,
+      "win_rate": 0.458,
+      "total_trades": 426,
+      "windows": 426,
+      "avg_pnl": 0.001
+    },
+    "TAO_6m_WaveTrend": {
+      "coin": "TAO",
+      "tf": 6,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 20.0,
+        "ch": 9.0
+      },
+      "tp": 0.2,
+      "sl": 1.5,
+      "sharpe": 245213252.289,
+      "win_rate": 0.897,
+      "total_trades": 512,
+      "windows": 138,
+      "avg_pnl": 0.005
+    },
+    "TAO_6m_RSI": {
+      "coin": "TAO",
+      "tf": 6,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 30.0
+      },
+      "tp": 0.9,
+      "sl": 1.5,
+      "sharpe": 1161141163.488,
+      "win_rate": 0.763,
+      "total_trades": 665,
+      "windows": 173,
+      "avg_pnl": 0.01
+    },
+    "TAO_6m_MACD": {
+      "coin": "TAO",
+      "tf": 6,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "f": 16.0,
+        "ss": 20.0,
+        "sig": 11.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 157548937.62,
+      "win_rate": 0.431,
+      "total_trades": 283,
+      "windows": 283,
+      "avg_pnl": 0.002
+    },
+    "TAO_9m_WaveTrend": {
+      "coin": "TAO",
+      "tf": 9,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 14.0,
+        "ch": 15.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 2172464350.026,
+      "win_rate": 0.667,
+      "total_trades": 12,
+      "windows": 6,
+      "avg_pnl": 0.027
+    },
+    "TAO_9m_RSI": {
+      "coin": "TAO",
+      "tf": 9,
+      "ind": "RSI",
+      "model": "momentum",
+      "dir": "long",
+      "params": {
+        "p": 20.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 1455607211.062,
+      "win_rate": 0.417,
+      "total_trades": 620,
+      "windows": 264,
+      "avg_pnl": 0.009
+    },
+    "TAO_9m_MACD": {
+      "coin": "TAO",
+      "tf": 9,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "f": 8.0,
+        "ss": 40.0,
+        "sig": 7.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 132642060.265,
+      "win_rate": 0.431,
+      "total_trades": 283,
+      "windows": 283,
+      "avg_pnl": 0.002
+    },
+    "TAO_18m_WaveTrend": {
+      "coin": "TAO",
+      "tf": 18,
+      "ind": "WaveTrend",
+      "model": "momentum",
+      "dir": "long",
+      "params": {
+        "ap": 17.0,
+        "ch": 3.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 907344260.732,
+      "win_rate": 0.364,
+      "total_trades": 68,
+      "windows": 33,
+      "avg_pnl": 0.011
+    },
+    "TAO_18m_RSI": {
+      "coin": "TAO",
+      "tf": 18,
+      "ind": "RSI",
+      "model": "momentum",
+      "dir": "long",
+      "params": {
+        "p": 10.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 2187898515.44,
+      "win_rate": 0.439,
+      "total_trades": 531,
+      "windows": 169,
+      "avg_pnl": 0.016
+    },
+    "TAO_18m_MACD": {
+      "coin": "TAO",
+      "tf": 18,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "f": 8.0,
+        "ss": 40.0,
+        "sig": 13.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 585500887.969,
+      "win_rate": 0.446,
+      "total_trades": 175,
+      "windows": 175,
+      "avg_pnl": 0.007
+    }
+  },
+  "flat": [
+    {
+      "coin": "BTC",
+      "tf": 3,
+      "ind": "WaveTrend",
+      "model": "momentum",
+      "dir": "long",
+      "params": {
+        "ap": 17.0,
+        "ch": 6.0
+      },
+      "tp": 0.6,
+      "sl": 0.6,
+      "sharpe": 215160090.303,
+      "win_rate": 0.5,
+      "total_trades": 24,
+      "windows": 12,
+      "avg_pnl": 0.003
+    },
+    {
+      "coin": "BTC",
+      "tf": 3,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 25.0
+      },
+      "tp": 0.4,
+      "sl": 0.8,
+      "sharpe": 263721502.989,
+      "win_rate": 0.661,
+      "total_trades": 1795,
+      "windows": 384,
+      "avg_pnl": -0.0
+    },
+    {
+      "coin": "BTC",
+      "tf": 3,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "f": 16.0,
+        "ss": 20.0,
+        "sig": 15.0
+      },
+      "tp": 1.5,
+      "sl": 0.8,
+      "sharpe": 86770643.561,
+      "win_rate": 0.44,
+      "total_trades": 2392,
+      "windows": 426,
+      "avg_pnl": -0.001
+    },
+    {
+      "coin": "BTC",
+      "tf": 6,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 17.0,
+        "ch": 15.0
+      },
+      "tp": 0.6,
+      "sl": 1.5,
+      "sharpe": 580884917.877,
+      "win_rate": 0.773,
+      "total_trades": 52,
+      "windows": 22,
+      "avg_pnl": 0.009
+    },
+    {
+      "coin": "BTC",
+      "tf": 6,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 20.0
+      },
+      "tp": 0.6,
+      "sl": 1.0,
+      "sharpe": 346239237.166,
+      "win_rate": 0.631,
+      "total_trades": 1242,
+      "windows": 259,
+      "avg_pnl": 0.0
+    },
+    {
+      "coin": "BTC",
+      "tf": 6,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "f": 20.0,
+        "ss": 30.0,
+        "sig": 9.0
+      },
+      "tp": 1.2,
+      "sl": 1.1,
+      "sharpe": 112954529.089,
+      "win_rate": 0.491,
+      "total_trades": 1840,
+      "windows": 283,
+      "avg_pnl": -0.002
+    },
+    {
+      "coin": "BTC",
+      "tf": 9,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 11.0,
+        "ch": 12.0
+      },
+      "tp": 0.5,
+      "sl": 1.5,
+      "sharpe": 892695626.257,
+      "win_rate": 0.818,
+      "total_trades": 50,
+      "windows": 22,
+      "avg_pnl": 0.013
+    },
+    {
+      "coin": "BTC",
+      "tf": 9,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 20.0
+      },
+      "tp": 1.0,
+      "sl": 0.8,
+      "sharpe": 502194710.281,
+      "win_rate": 0.564,
+      "total_trades": 1038,
+      "windows": 234,
+      "avg_pnl": 0.003
+    },
+    {
+      "coin": "BTC",
+      "tf": 9,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "f": 16.0,
+        "ss": 25.0,
+        "sig": 11.0
+      },
+      "tp": 1.4,
+      "sl": 1.1,
+      "sharpe": 189850755.328,
+      "win_rate": 0.489,
+      "total_trades": 1532,
+      "windows": 283,
+      "avg_pnl": -0.001
+    },
+    {
+      "coin": "BTC",
+      "tf": 18,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 17.0,
+        "ch": 15.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 489221598.358,
+      "win_rate": 1.0,
+      "total_trades": 20,
+      "windows": 8,
+      "avg_pnl": 0.01
+    },
+    {
+      "coin": "BTC",
+      "tf": 18,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 30.0
+      },
+      "tp": 1.5,
+      "sl": 1.5,
+      "sharpe": 854274666.163,
+      "win_rate": 0.615,
+      "total_trades": 275,
+      "windows": 90,
+      "avg_pnl": 0.005
+    },
+    {
+      "coin": "BTC",
+      "tf": 18,
+      "ind": "MACD",
+      "model": "momentum",
+      "dir": "long",
+      "params": {
+        "f": 20.0,
+        "ss": 30.0,
+        "sig": 15.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 350687152.1,
+      "win_rate": 0.298,
+      "total_trades": 247,
+      "windows": 119,
+      "avg_pnl": -0.001
+    },
+    {
+      "coin": "ETH",
+      "tf": 3,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 17.0,
+        "ch": 15.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 479182233.934,
+      "win_rate": 0.5,
+      "total_trades": 24,
+      "windows": 12,
+      "avg_pnl": 0.006
+    },
+    {
+      "coin": "ETH",
+      "tf": 3,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 30.0
+      },
+      "tp": 1.4,
+      "sl": 1.3,
+      "sharpe": 583049283.762,
+      "win_rate": 0.58,
+      "total_trades": 1075,
+      "windows": 329,
+      "avg_pnl": 0.003
+    },
+    {
+      "coin": "ETH",
+      "tf": 3,
+      "ind": "MACD",
+      "model": "momentum",
+      "dir": "short",
+      "params": {
+        "f": 12.0,
+        "ss": 20.0,
+        "sig": 7.0
+      },
+      "tp": 0.7,
+      "sl": 1.5,
+      "sharpe": 71248648.584,
+      "win_rate": 0.685,
+      "total_trades": 4875,
+      "windows": 426,
+      "avg_pnl": 0.001
+    },
+    {
+      "coin": "ETH",
+      "tf": 6,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 5.0,
+        "ch": 9.0
+      },
+      "tp": 0.2,
+      "sl": 1.3,
+      "sharpe": 232295773.076,
+      "win_rate": 0.583,
+      "total_trades": 48,
+      "windows": 24,
+      "avg_pnl": 0.003
+    },
+    {
+      "coin": "ETH",
+      "tf": 6,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 20.0
+      },
+      "tp": 1.2,
+      "sl": 1.5,
+      "sharpe": 617436572.42,
+      "win_rate": 0.603,
+      "total_trades": 1101,
+      "windows": 256,
+      "avg_pnl": 0.002
+    },
+    {
+      "coin": "ETH",
+      "tf": 6,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "f": 8.0,
+        "ss": 25.0,
+        "sig": 11.0
+      },
+      "tp": 0.5,
+      "sl": 1.1,
+      "sharpe": 399671318.94,
+      "win_rate": 0.68,
+      "total_trades": 100,
+      "windows": 10,
+      "avg_pnl": 0.004
+    },
+    {
+      "coin": "ETH",
+      "tf": 9,
+      "ind": "WaveTrend",
+      "model": "momentum",
+      "dir": "long",
+      "params": {
+        "ap": 14.0,
+        "ch": 3.0
+      },
+      "tp": 1.5,
+      "sl": 0.5,
+      "sharpe": 123765106.485,
+      "win_rate": 0.383,
+      "total_trades": 133,
+      "windows": 61,
+      "avg_pnl": 0.002
+    },
+    {
+      "coin": "ETH",
+      "tf": 9,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 30.0
+      },
+      "tp": 0.8,
+      "sl": 1.5,
+      "sharpe": 735664742.179,
+      "win_rate": 0.648,
+      "total_trades": 603,
+      "windows": 160,
+      "avg_pnl": 0.001
+    },
+    {
+      "coin": "ETH",
+      "tf": 9,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "f": 8.0,
+        "ss": 20.0,
+        "sig": 11.0
+      },
+      "tp": 0.6,
+      "sl": 0.5,
+      "sharpe": 1731948884.867,
+      "win_rate": 0.9,
+      "total_trades": 44,
+      "windows": 10,
+      "avg_pnl": 0.012
+    },
+    {
+      "coin": "ETH",
+      "tf": 18,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 17.0,
+        "ch": 15.0
+      },
+      "tp": 1.0,
+      "sl": 1.5,
+      "sharpe": 1094407804.856,
+      "win_rate": 0.75,
+      "total_trades": 12,
+      "windows": 4,
+      "avg_pnl": 0.003
+    },
+    {
+      "coin": "ETH",
+      "tf": 18,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 25.0
+      },
+      "tp": 1.3,
+      "sl": 1.5,
+      "sharpe": 994559009.68,
+      "win_rate": 0.635,
+      "total_trades": 487,
+      "windows": 114,
+      "avg_pnl": 0.005
+    },
+    {
+      "coin": "ETH",
+      "tf": 18,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "f": 16.0,
+        "ss": 35.0,
+        "sig": 11.0
+      },
+      "tp": 0.6,
+      "sl": 1.5,
+      "sharpe": 210625492.332,
+      "win_rate": 0.557,
+      "total_trades": 210,
+      "windows": 15,
+      "avg_pnl": 0.003
+    },
+    {
+      "coin": "SOL",
+      "tf": 3,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 11.0,
+        "ch": 12.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 353616485.26,
+      "win_rate": 0.667,
+      "total_trades": 12,
+      "windows": 6,
+      "avg_pnl": 0.004
+    },
+    {
+      "coin": "SOL",
+      "tf": 3,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 30.0
+      },
+      "tp": 1.1,
+      "sl": 1.5,
+      "sharpe": 528020215.798,
+      "win_rate": 0.576,
+      "total_trades": 1082,
+      "windows": 331,
+      "avg_pnl": 0.001
+    },
+    {
+      "coin": "SOL",
+      "tf": 3,
+      "ind": "MACD",
+      "model": "momentum",
+      "dir": "short",
+      "params": {
+        "f": 12.0,
+        "ss": 40.0,
+        "sig": 9.0
+      },
+      "tp": 0.6,
+      "sl": 1.5,
+      "sharpe": 49407369.102,
+      "win_rate": 0.732,
+      "total_trades": 5990,
+      "windows": 426,
+      "avg_pnl": 0.002
+    },
+    {
+      "coin": "SOL",
+      "tf": 6,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 20.0,
+        "ch": 12.0
+      },
+      "tp": 0.3,
+      "sl": 1.2,
+      "sharpe": 391954124.939,
+      "win_rate": 0.742,
+      "total_trades": 72,
+      "windows": 31,
+      "avg_pnl": 0.004
+    },
+    {
+      "coin": "SOL",
+      "tf": 6,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 20.0
+      },
+      "tp": 1.3,
+      "sl": 1.0,
+      "sharpe": 600146365.235,
+      "win_rate": 0.545,
+      "total_trades": 1383,
+      "windows": 257,
+      "avg_pnl": 0.004
+    },
+    {
+      "coin": "SOL",
+      "tf": 6,
+      "ind": "MACD",
+      "model": "momentum",
+      "dir": "short",
+      "params": {
+        "f": 16.0,
+        "ss": 30.0,
+        "sig": 13.0
+      },
+      "tp": 0.6,
+      "sl": 1.4,
+      "sharpe": 15147878.578,
+      "win_rate": 0.713,
+      "total_trades": 5582,
+      "windows": 283,
+      "avg_pnl": 0.0
+    },
+    {
+      "coin": "SOL",
+      "tf": 9,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 5.0,
+        "ch": 9.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 459628353.055,
+      "win_rate": 0.5,
+      "total_trades": 24,
+      "windows": 12,
+      "avg_pnl": 0.006
+    },
+    {
+      "coin": "SOL",
+      "tf": 9,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 20.0
+      },
+      "tp": 1.3,
+      "sl": 1.3,
+      "sharpe": 716553347.479,
+      "win_rate": 0.598,
+      "total_trades": 920,
+      "windows": 231,
+      "avg_pnl": 0.005
+    },
+    {
+      "coin": "SOL",
+      "tf": 9,
+      "ind": "MACD",
+      "model": "momentum",
+      "dir": "short",
+      "params": {
+        "f": 20.0,
+        "ss": 30.0,
+        "sig": 7.0
+      },
+      "tp": 0.7,
+      "sl": 1.3,
+      "sharpe": 52267035.038,
+      "win_rate": 0.664,
+      "total_trades": 4874,
+      "windows": 283,
+      "avg_pnl": -0.0
+    },
+    {
+      "coin": "SOL",
+      "tf": 18,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 5.0,
+        "ch": 9.0
+      },
+      "tp": 0.5,
+      "sl": 1.1,
+      "sharpe": 524946996.898,
+      "win_rate": 0.8,
+      "total_trades": 20,
+      "windows": 10,
+      "avg_pnl": 0.007
+    },
+    {
+      "coin": "SOL",
+      "tf": 18,
+      "ind": "RSI",
+      "model": "momentum",
+      "dir": "long",
+      "params": {
+        "p": 15.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 1059090838.368,
+      "win_rate": 0.405,
+      "total_trades": 419,
+      "windows": 163,
+      "avg_pnl": 0.004
+    },
+    {
+      "coin": "SOL",
+      "tf": 18,
+      "ind": "MACD",
+      "model": "momentum",
+      "dir": "short",
+      "params": {
+        "f": 16.0,
+        "ss": 35.0,
+        "sig": 9.0
+      },
+      "tp": 1.2,
+      "sl": 0.6,
+      "sharpe": 43297425.955,
+      "win_rate": 0.35,
+      "total_trades": 4686,
+      "windows": 175,
+      "avg_pnl": -0.002
+    },
+    {
+      "coin": "TAO",
+      "tf": 3,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 20.0,
+        "ch": 9.0
+      },
+      "tp": 0.3,
+      "sl": 1.4,
+      "sharpe": 223307795.814,
+      "win_rate": 0.657,
+      "total_trades": 411,
+      "windows": 151,
+      "avg_pnl": 0.004
+    },
+    {
+      "coin": "TAO",
+      "tf": 3,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 25.0
+      },
+      "tp": 0.9,
+      "sl": 1.5,
+      "sharpe": 957429714.309,
+      "win_rate": 0.702,
+      "total_trades": 1652,
+      "windows": 378,
+      "avg_pnl": 0.005
+    },
+    {
+      "coin": "TAO",
+      "tf": 3,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "f": 20.0,
+        "ss": 40.0,
+        "sig": 15.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 116738629.272,
+      "win_rate": 0.458,
+      "total_trades": 426,
+      "windows": 426,
+      "avg_pnl": 0.001
+    },
+    {
+      "coin": "TAO",
+      "tf": 6,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 20.0,
+        "ch": 9.0
+      },
+      "tp": 0.2,
+      "sl": 1.5,
+      "sharpe": 245213252.289,
+      "win_rate": 0.897,
+      "total_trades": 512,
+      "windows": 138,
+      "avg_pnl": 0.005
+    },
+    {
+      "coin": "TAO",
+      "tf": 6,
+      "ind": "RSI",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "p": 30.0
+      },
+      "tp": 0.9,
+      "sl": 1.5,
+      "sharpe": 1161141163.488,
+      "win_rate": 0.763,
+      "total_trades": 665,
+      "windows": 173,
+      "avg_pnl": 0.01
+    },
+    {
+      "coin": "TAO",
+      "tf": 6,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "f": 16.0,
+        "ss": 20.0,
+        "sig": 11.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 157548937.62,
+      "win_rate": 0.431,
+      "total_trades": 283,
+      "windows": 283,
+      "avg_pnl": 0.002
+    },
+    {
+      "coin": "TAO",
+      "tf": 9,
+      "ind": "WaveTrend",
+      "model": "meanrev",
+      "dir": "short",
+      "params": {
+        "ap": 14.0,
+        "ch": 15.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 2172464350.026,
+      "win_rate": 0.667,
+      "total_trades": 12,
+      "windows": 6,
+      "avg_pnl": 0.027
+    },
+    {
+      "coin": "TAO",
+      "tf": 9,
+      "ind": "RSI",
+      "model": "momentum",
+      "dir": "long",
+      "params": {
+        "p": 20.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 1455607211.062,
+      "win_rate": 0.417,
+      "total_trades": 620,
+      "windows": 264,
+      "avg_pnl": 0.009
+    },
+    {
+      "coin": "TAO",
+      "tf": 9,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "f": 8.0,
+        "ss": 40.0,
+        "sig": 7.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 132642060.265,
+      "win_rate": 0.431,
+      "total_trades": 283,
+      "windows": 283,
+      "avg_pnl": 0.002
+    },
+    {
+      "coin": "TAO",
+      "tf": 18,
+      "ind": "WaveTrend",
+      "model": "momentum",
+      "dir": "long",
+      "params": {
+        "ap": 17.0,
+        "ch": 3.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 907344260.732,
+      "win_rate": 0.364,
+      "total_trades": 68,
+      "windows": 33,
+      "avg_pnl": 0.011
+    },
+    {
+      "coin": "TAO",
+      "tf": 18,
+      "ind": "RSI",
+      "model": "momentum",
+      "dir": "long",
+      "params": {
+        "p": 10.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 2187898515.44,
+      "win_rate": 0.439,
+      "total_trades": 531,
+      "windows": 169,
+      "avg_pnl": 0.016
+    },
+    {
+      "coin": "TAO",
+      "tf": 18,
+      "ind": "MACD",
+      "model": "meanrev",
+      "dir": "long",
+      "params": {
+        "f": 8.0,
+        "ss": 40.0,
+        "sig": 13.0
+      },
+      "tp": 0.0,
+      "sl": 0.0,
+      "sharpe": 585500887.969,
+      "win_rate": 0.446,
+      "total_trades": 175,
+      "windows": 175,
+      "avg_pnl": 0.007
+    }
+  ]
+}

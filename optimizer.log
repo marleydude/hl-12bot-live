@@ -1,0 +1,235 @@
+
+============================================================
+COIN: BTC
+============================================================
+Data: 25921 5m bars | 2026-01-04 → 2026-04-04
+Buy-hold return: -0.269x = -26.9%
+  [01/60] SMA                no valid results
+  [02/60] EMA                no valid results
+  [03/60] DEMA               no valid results
+  [04/60] HMA                no valid results
+  [05/60] WMA                no valid results
+  [06/60] ZLEMA              no valid results
+  [07/60] SMMA               no valid results
+  [08/60] RSI                short sharpe=-37.076  ret= -0.963x  dd= 96.2%  trades=4177  wr=16.3%
+  [09/60] CCI                short sharpe=-16.826  ret= -0.600x  dd= 60.0%  trades=1409  wr=19.5%
+  [10/60] ROC                no valid results
+  [11/60] Momentum           short sharpe=-16.643  ret= -0.600x  dd= 59.9%  trades=1500  wr=21.3%
+  [12/60] WilliamsR          no valid results
+  [13/60] MACD               short sharpe=  0.671  ret= -0.018x  dd= 22.4%  trades= 405  wr=48.9%
+  [14/60] MACDSignal         short sharpe=  2.346  ret=  0.024x  dd= 22.2%  trades= 272  wr=33.1%
+  [15/60] MACDHist           short sharpe= 73.931  ret=  0.321x  dd=  8.8%  trades=   7  wr=57.1%
+  [16/60] StochK             short sharpe=-24.796  ret= -0.794x  dd= 79.5%  trades=2344  wr=16.8%
+  [17/60] StochD             short sharpe=-19.556  ret= -0.639x  dd= 63.8%  trades=1593  wr=23.0%
+  [18/60] MFI                short sharpe=-30.810  ret= -0.898x  dd= 89.8%  trades=2984  wr=21.2%
+  [19/60] OBV                short sharpe= 20.321  ret=  0.214x  dd=  4.3%  trades=  34  wr=11.8%
+  [20/60] VWAP               no valid results
+  [21/60] ATR                short sharpe=-114.084  ret= -0.209x  dd= 20.9%  trades= 291  wr=8.9%
+  [22/60] StdDev             short sharpe=-48.932  ret= -0.836x  dd= 83.6%  trades=2630  wr=40.0%
+  [23/60] BB_Upper           no valid results
+  [24/60] BB_Middle          no valid results
+  [25/60] BB_Lower           no valid results
+  [26/60] BB_Bandwidth       no valid results
+  [27/60] BB_PctB            no valid results
+  [28/60] KC_Upper           no valid results
+  [29/60] KC_Middle          no valid results
+  [30/60] KC_Lower           no valid results
+  [31/60] DonchianUpper      no valid results
+  [32/60] DonchianMid        no valid results
+  [33/60] DonchianLower      no valid results
+  [34/60] IchimokuTenkan     no valid results
+  [35/60] IchimokuKijun      no valid results
+  [36/60] IchimokuSpanA      no valid results
+  [37/60] IchimokuSpanB      no valid results
+  [38/60] ADX                no valid results
+  [39/60] AroonOsc           short sharpe= -9.542  ret= -0.399x  dd= 40.4%  trades=1046  wr=44.8%
+  [40/60] KST                short sharpe= 80.714  ret=  0.291x  dd=  0.0%  trades=   5  wr=80.0%
+  [41/60] DPO                short sharpe=-19.808  ret= -0.720x  dd= 72.0%  trades=1950  wr=34.4%
+  [42/60] Fisher             no valid results
+  [43/60] Supertrend         no valid results
+  [44/60] ChandelierLong     no valid results
+  [45/60] ChandelierShort    no valid results
+  [46/60] FibRetracement     no valid results
+  [47/60] ParabolicSAR       no valid results
+  [48/60] PivotR1            no valid results
+  [49/60] PivotS1            no valid results
+  [50/60] PivotR2            no valid results
+  [51/60] PivotS2            no valid results
+  [52/60] TTMSqueeze         short sharpe= 42.343  ret=  0.263x  dd=  8.1%  trades=  16  wr=43.8%
+  [53/60] BullishEngulf      no valid results
+  [54/60] BearishEngulf      no valid results
+  [55/60] InsideBar          no valid results
+  [56/60] PctChange          no valid results
+  [57/60] Highest            no valid results
+  [58/60] Lowest             no valid results
+  [59/60] AO                 short sharpe= -5.259  ret= -0.186x  dd= 24.0%  trades= 533  wr=27.0%
+  [60/60] PPO                no valid results
+
+============================================================
+COIN: ETH
+============================================================
+Data: 25921 5m bars | 2026-01-04 → 2026-04-04
+Buy-hold return: -0.350x = -35.0%
+  [01/60] SMA                no valid results
+  [02/60] EMA                no valid results
+  [03/60] DEMA               no valid results
+  [04/60] HMA                no valid results
+  [05/60] WMA                no valid results
+  [06/60] ZLEMA              no valid results
+  [07/60] SMMA               no valid results
+  [08/60] RSI                short sharpe=-24.948  ret= -0.948x  dd= 94.8%  trades=4176  wr=19.3%
+  [09/60] CCI                short sharpe=-10.054  ret= -0.531x  dd= 53.2%  trades=1305  wr=16.9%
+  [10/60] ROC                no valid results
+  [11/60] Momentum           short sharpe= 22.597  ret=  0.312x  dd= 23.9%  trades=  52  wr=44.2%
+  [12/60] WilliamsR          no valid results
+  [13/60] MACD               short sharpe=108.866  ret=  0.401x  dd=  0.0%  trades=   7  wr=85.7%
+  [14/60] MACDSignal         short sharpe=106.371  ret=  0.403x  dd=  0.3%  trades=   7  wr=71.4%
+  [15/60] MACDHist           short sharpe=114.689  ret=  0.402x  dd=  0.1%  trades=   5  wr=80.0%
+  [16/60] StochK             short sharpe=-16.262  ret= -0.750x  dd= 75.0%  trades=2221  wr=17.2%
+  [17/60] StochD             short sharpe=-11.394  ret= -0.573x  dd= 57.5%  trades=1712  wr=25.7%
+  [18/60] MFI                short sharpe=-21.250  ret= -0.872x  dd= 87.2%  trades=2886  wr=25.2%
+  [19/60] OBV                short sharpe= 27.932  ret=  0.206x  dd=  6.9%  trades=  15  wr=20.0%
+  [20/60] VWAP               no valid results
+  [21/60] ATR                short sharpe= 49.190  ret=  0.489x  dd= 16.3%  trades=  26  wr=46.2%
+  [22/60] StdDev             short sharpe= 62.950  ret=  0.398x  dd= 16.0%  trades=  11  wr=54.5%
+  [23/60] BB_Upper           no valid results
+  [24/60] BB_Middle          no valid results
+  [25/60] BB_Lower           no valid results
+  [26/60] BB_Bandwidth       no valid results
+  [27/60] BB_PctB            no valid results
+  [28/60] KC_Upper           no valid results
+  [29/60] KC_Middle          no valid results
+  [30/60] KC_Lower           no valid results
+  [31/60] DonchianUpper      no valid results
+  [32/60] DonchianMid        no valid results
+  [33/60] DonchianLower      no valid results
+  [34/60] IchimokuTenkan     no valid results
+  [35/60] IchimokuKijun      no valid results
+  [36/60] IchimokuSpanA      no valid results
+  [37/60] IchimokuSpanB      no valid results
+  [38/60] ADX                no valid results
+  [39/60] AroonOsc           short sharpe= -5.196  ret= -0.323x  dd= 42.4%  trades=1019  wr=51.5%
+  [40/60] KST                short sharpe=125.905  ret=  0.402x  dd=  0.2%  trades=   5  wr=80.0%
+  [41/60] DPO                short sharpe= 80.709  ret=  0.468x  dd= 11.0%  trades=   7  wr=85.7%
+  [42/60] Fisher             no valid results
+  [43/60] Supertrend         no valid results
+  [44/60] ChandelierLong     no valid results
+  [45/60] ChandelierShort    no valid results
+  [46/60] FibRetracement     no valid results
+  [47/60] ParabolicSAR       no valid results
+  [48/60] PivotR1            no valid results
+  [49/60] PivotS1            no valid results
+  [50/60] PivotR2            no valid results
+  [51/60] PivotS2            no valid results
+  [52/60] TTMSqueeze         short sharpe= 40.598  ret=  0.327x  dd= 16.2%  trades=  16  wr=56.2%
+  [53/60] BullishEngulf      no valid results
+  [54/60] BearishEngulf      no valid results
+  [55/60] InsideBar          no valid results
+  [56/60] PctChange          no valid results
+  [57/60] Highest            no valid results
+  [58/60] Lowest             no valid results
+  [59/60] AO                 short sharpe=101.700  ret=  0.394x  dd=  0.2%  trades=   8  wr=87.5%
+  [60/60] PPO                no valid results
+
+============================================================
+COIN: SOL
+============================================================
+Data: 25921 5m bars | 2026-01-04 → 2026-04-04
+Buy-hold return: -0.403x = -40.3%
+  [01/60] SMA                short sharpe=-32.514  ret= -0.518x  dd= 55.2%  trades= 751  wr=33.4%
+  [02/60] EMA                short sharpe=-31.540  ret= -0.498x  dd= 51.4%  trades= 740  wr=33.4%
+  [03/60] DEMA               short sharpe=-29.691  ret= -0.480x  dd= 50.7%  trades= 798  wr=33.5%
+  [04/60] HMA                short sharpe=-28.521  ret= -0.458x  dd= 48.9%  trades= 746  wr=33.1%
+  [05/60] WMA                short sharpe=-30.079  ret= -0.463x  dd= 50.0%  trades= 766  wr=33.2%
+  [06/60] ZLEMA              short sharpe=  3.724  ret=  0.005x  dd=  3.6%  trades=  18  wr=44.4%
+  [07/60] SMMA               short sharpe=-33.835  ret= -0.497x  dd= 52.8%  trades= 753  wr=29.9%
+  [08/60] RSI                short sharpe=-24.276  ret= -0.961x  dd= 96.1%  trades=4225  wr=19.9%
+  [09/60] CCI                short sharpe=-10.923  ret= -0.619x  dd= 61.8%  trades=1343  wr=17.3%
+  [10/60] ROC                no valid results
+  [11/60] Momentum           no valid results
+  [12/60] WilliamsR          no valid results
+  [13/60] MACD               no valid results
+  [14/60] MACDSignal         no valid results
+  [15/60] MACDHist           no valid results
+  [16/60] StochK             short sharpe=-15.321  ret= -0.782x  dd= 78.2%  trades=2209  wr=17.6%
+  [17/60] StochD             short sharpe=-12.010  ret= -0.663x  dd= 66.2%  trades=1640  wr=24.4%
+  [18/60] MFI                short sharpe=-20.207  ret= -0.900x  dd= 89.9%  trades=3138  wr=25.6%
+  [19/60] OBV                short sharpe= 23.965  ret=  0.312x  dd=  5.6%  trades=  26  wr=19.2%
+  [20/60] VWAP               no valid results
+  [21/60] ATR                no valid results
+  [22/60] StdDev             no valid results
+  [23/60] BB_Upper           short sharpe=-40.126  ret= -0.993x  dd= 99.4%  trades=6869  wr=30.2%
+  [24/60] BB_Middle          short sharpe=-30.114  ret= -0.484x  dd= 52.4%  trades= 750  wr=33.9%
+  [25/60] BB_Lower           short sharpe= -1.773  ret= -0.022x  dd=  3.4%  trades=  20  wr=50.0%
+  [26/60] BB_Bandwidth       no valid results
+  [27/60] BB_PctB            no valid results
+  [28/60] KC_Upper           short sharpe=-30.591  ret= -0.431x  dd= 47.1%  trades= 707  wr=33.7%
+  [29/60] KC_Middle          short sharpe=-31.540  ret= -0.498x  dd= 51.4%  trades= 740  wr=33.4%
+  [30/60] KC_Lower           short sharpe=-27.751  ret= -0.459x  dd= 48.9%  trades= 786  wr=33.5%
+  [31/60] DonchianUpper      short sharpe=-42.059  ret= -0.996x  dd= 99.7%  trades=6985  wr=30.1%
+  [32/60] DonchianMid        short sharpe=-30.876  ret= -0.489x  dd= 52.4%  trades= 720  wr=33.6%
+  [33/60] DonchianLower      short sharpe=-25.795  ret= -0.089x  dd=  7.7%  trades=  22  wr=50.0%
+  [34/60] IchimokuTenkan     short sharpe=-32.726  ret= -0.488x  dd= 51.9%  trades= 735  wr=31.8%
+  [35/60] IchimokuKijun      short sharpe=-30.876  ret= -0.489x  dd= 52.4%  trades= 720  wr=33.6%
+  [36/60] IchimokuSpanA      short sharpe=-30.793  ret= -0.460x  dd= 49.8%  trades= 733  wr=32.9%
+  [37/60] IchimokuSpanB      short sharpe=-41.104  ret= -0.996x  dd= 99.7%  trades=7196  wr=30.3%
+  [38/60] ADX                no valid results
+  [39/60] AroonOsc           short sharpe= -3.160  ret= -0.225x  dd= 35.6%  trades= 971  wr=52.8%
+  [40/60] KST                short sharpe= 82.366  ret=  0.482x  dd=  0.0%  trades=   5  wr=100.0%
+  [41/60] DPO                no valid results
+  [42/60] Fisher             no valid results
+  [43/60] Supertrend         short sharpe=-28.047  ret= -0.410x  dd= 44.1%  trades= 671  wr=34.4%
+  [44/60] ChandelierLong     short sharpe=-29.770  ret= -0.553x  dd= 58.5%  trades=1043  wr=32.6%
+  [45/60] ChandelierShort    short sharpe=-29.943  ret= -0.439x  dd= 47.9%  trades= 749  wr=33.2%
+  [46/60] FibRetracement     no valid results
+  [47/60] ParabolicSAR       no valid results
+  [48/60] PivotR1            short sharpe=-29.774  ret= -0.441x  dd= 49.1%  trades= 713  wr=30.9%
+  [49/60] PivotS1            short sharpe=-30.538  ret= -0.529x  dd= 56.2%  trades= 801  wr=33.2%
+  [50/60] PivotR2            short sharpe=-31.047  ret= -0.467x  dd= 51.6%  trades= 675  wr=33.5%
+  [51/60] PivotS2            short sharpe=-31.833  ret= -0.555x  dd= 58.6%  trades= 843  wr=33.0%
+  [52/60] TTMSqueeze         short sharpe= 41.813  ret=  0.350x  dd= 16.4%  trades=  14  wr=57.1%
+  [53/60] BullishEngulf      no valid results
+  [54/60] BearishEngulf      no valid results
+  [55/60] InsideBar          no valid results
+  [56/60] PctChange          no valid results
+  [57/60] Highest            no valid results
+  [58/60] Lowest             no valid results
+  [59/60] AO                 no valid results
+  [60/60] PPO                no valid results
+
+===============================================================================================
+TOP 30 — by Sharpe Ratio | 90d 5m BTC/ETH/SOL
+#   Coin  Indicator            Dir     Sharpe     Return     DD% Trades    WR%     PF
+-----------------------------------------------------------------------------------------------
+1   ETH   KST                  short  125.905      0.402     0.2      5  80.0%  73.65
+2   ETH   MACDHist             short  114.689      0.402     0.1      5  80.0% 534.90
+3   ETH   MACD                 short  108.866      0.401     0.0      7  85.7% 10163.72
+4   ETH   MACDSignal           short  106.371      0.403     0.3      7  71.4% 124.29
+5   ETH   AO                   short  101.700      0.394     0.2      8  87.5% 230.72
+6   SOL   KST                  short   82.366      0.482     0.0      5 100.0%   0.00
+7   BTC   KST                  short   80.714      0.291     0.0      5  80.0% 141.90
+8   ETH   DPO                  short   80.709      0.468    11.0      7  85.7%   3.03
+9   BTC   MACDHist             short   73.931      0.321     8.8      7  57.1%   3.60
+10  ETH   StdDev               short   62.950      0.398    16.0     11  54.5%   2.52
+11  ETH   ATR                  short   49.190      0.489    16.3     26  46.2%   2.53
+12  BTC   TTMSqueeze           short   42.343      0.263     8.1     16  43.8%   2.73
+13  SOL   TTMSqueeze           short   41.813      0.350    16.4     14  57.1%   2.42
+14  ETH   TTMSqueeze           short   40.598      0.327    16.2     16  56.2%   2.17
+15  ETH   OBV                  short   27.932      0.206     6.9     15  20.0%   3.73
+16  SOL   OBV                  short   23.965      0.312     5.6     26  19.2%   6.32
+17  ETH   Momentum             short   22.597      0.312    23.9     52  44.2%   1.38
+18  BTC   OBV                  short   20.321      0.214     4.3     34  11.8%   4.52
+19  SOL   ZLEMA                short    3.724      0.005     3.6     18  44.4%   1.05
+20  BTC   MACDSignal           short    2.346      0.024    22.2    272  33.1%   1.05
+21  BTC   MACD                 short    0.671     -0.018    22.4    405  48.9%   1.00
+22  SOL   BB_Lower             short   -1.773     -0.022     3.4     20  50.0%   0.96
+23  SOL   AroonOsc             short   -3.160     -0.225    35.6    971  52.8%   0.91
+24  ETH   AroonOsc             short   -5.196     -0.323    42.4   1019  51.5%   0.86
+25  BTC   AO                   short   -5.259     -0.186    24.0    533  27.0%   0.87
+26  BTC   AroonOsc             short   -9.542     -0.399    40.4   1046  44.8%   0.75
+27  ETH   CCI                  short  -10.054     -0.531    53.2   1305  16.9%   0.77
+28  SOL   CCI                  short  -10.923     -0.619    61.8   1343  17.3%   0.73
+29  ETH   StochD               short  -11.394     -0.573    57.5   1712  25.7%   0.75
+30  SOL   StochD               short  -12.010     -0.663    66.2   1640  24.4%   0.70
+
+Saved → optimization_results.json

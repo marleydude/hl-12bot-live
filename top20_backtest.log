@@ -1,0 +1,679 @@
+Starting backtest: 12 coins × 29 indicators × 4 timeframes
+Timeframes: 3m, 6m, 9m, 18m
+Coins: BTC, ETH, SOL, TAO, XRP, ZEC, SUI, WLD, BNB, DOGE, ENA, AVAX
+
+
+=======================================================
+BTC: 129600 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [BTC 3m] 43201 bars | 426 windows
+    MACD           [mean] long  Sharpe= 28.852  WR=90%  n=70  {'f': 16.0, 'ss': 20.0, 'sig': 9.0}
+    ADX            [mean] long  Sharpe= 59.703  WR=100%  n=4  {'p': 23.0}
+    ATR            [mome] long  Sharpe= -7.065  WR=50%  n=6  {'p': 13.0}
+     AO             [mean] long  Sharpe=  0.537  WR=43%  n=371  {'fast': 9.0, 'slow': 40.0}
+    TTMSqueeze     [mome] short Sharpe=  1.983  WR=43%  n=7  {'bb_p': 20.0, 'bb_n': 15.0, 'kc_p': 15.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe= -2.437  WR=44%  n=9  {}
+    WaveTrend      [mean] long  Sharpe= 28.112  WR=100%  n=6  {'ap': 14.0, 'ch': 6.0}
+    QQE            [mome] short Sharpe= -2.703  WR=50%  n=4  {'rsi_p': 17.0, 'sf': 5.0, 'qqe_m': 3.0}
+    AroonOsc       [mome] long  Sharpe=  9.203  WR=56%  n=68  {'p': 35.0}
+
+  ── 6m (21601 bars) ──
+  [BTC 6m] 21601 bars | 283 windows
+    MACD           [mean] long  Sharpe= 35.063  WR=91%  n=54  {'f': 20.0, 'ss': 25.0, 'sig': 15.0}
+    ADX            [mean] long  Sharpe= 16.744  WR=67%  n=3  {'p': 17.0}
+    ATR            [mome] long  Sharpe=  7.985  WR=50%  n=6  {'p': 11.0}
+    AO             [mean] long  Sharpe=  5.629  WR=54%  n=188  {'fast': 9.0, 'slow': 40.0}
+    TTMSqueeze     [mome] short Sharpe= 15.912  WR=100%  n=3  {'bb_p': 15.0, 'bb_n': 20.0, 'kc_p': 20.0, 'kc_n': 10.0}
+    OBV            [mean] long  Sharpe=  5.526  WR=71%  n=7  {}
+    WaveTrend      [mean] long  Sharpe= 22.785  WR=86%  n=7  {'ap': 20.0, 'ch': 6.0}
+    QQE            [mome] long  Sharpe= 10.854  WR=67%  n=3  {'rsi_p': 5.0, 'sf': 3.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=  6.405  WR=75%  n=8  {'p': 40.0}
+
+  ── 9m (14401 bars) ──
+  [BTC 9m] 14401 bars | 283 windows
+    MACD           [mean] long  Sharpe= 34.345  WR=85%  n=34  {'f': 20.0, 'ss': 40.0, 'sig': 5.0}
+    ADX            [mean] long  Sharpe=  1.710  WR=44%  n=18  {'p': 11.0}
+    KST            [mome] short Sharpe= 11.177  WR=75%  n=4  {'r1': 20.0, 'r2': 10.0, 'r3': 25.0, 'r4': 30.0}
+    Momentum       [mean] long  Sharpe= -1.176  WR=43%  n=256  {'p': 29.0}
+    AO             [mean] long  Sharpe= 12.644  WR=62%  n=107  {'fast': 15.0, 'slow': 30.0}
+    TTMSqueeze     [mome] short Sharpe=  6.575  WR=73%  n=11  {'bb_p': 20.0, 'bb_n': 15.0, 'kc_p': 25.0, 'kc_n': 10.0}
+    OBV            [mome] short Sharpe= -0.120  WR=40%  n=10  {}
+    WaveTrend      [mome] short Sharpe= 26.201  WR=100%  n=7  {'ap': 20.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe= 41.313  WR=100%  n=4  {'rsi_p': 20.0, 'sf': 3.0, 'qqe_m': 3.0}
+    AroonOsc       [mome] long  Sharpe= 11.308  WR=50%  n=4  {'p': 40.0}
+    MFI            [mome] long  Sharpe=  3.212  WR=67%  n=3  {'p': 10.0}
+
+  ── 18m (7201 bars) ──
+  [BTC 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sharpe=  1.604  WR=49%  n=165  {'p': 27.0}
+    MACD           [mean] long  Sharpe= 39.450  WR=93%  n=14  {'f': 20.0, 'ss': 25.0, 'sig': 5.0}
+    ADX            [mean] long  Sharpe= -5.592  WR=47%  n=58  {'p': 7.0}
+    KST            [mome] short Sharpe=  7.664  WR=75%  n=4  {'r1': 20.0, 'r2': 25.0, 'r3': 25.0, 'r4': 40.0}
+    Momentum       [mean] long  Sharpe=  2.285  WR=49%  n=138  {'p': 27.0}
+    AO             [mean] long  Sharpe= 23.491  WR=94%  n=16  {'fast': 11.0, 'slow': 40.0}
+    TTMSqueeze     [mome] short Sharpe= 14.040  WR=75%  n=4  {'bb_p': 15.0, 'bb_n': 20.0, 'kc_p': 20.0, 'kc_n': 10.0}
+    OBV            [mome] short Sharpe=  6.288  WR=60%  n=15  {}
+    WaveTrend      [mome] short Sharpe= 43.378  WR=100%  n=8  {'ap': 8.0, 'ch': 15.0}
+    QQE            [mome] short Sharpe= 18.192  WR=100%  n=5  {'rsi_p': 17.0, 'sf': 5.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe= 26.212  WR=67%  n=3  {'p': 25.0}
+    MFI            [mome] long  Sharpe= -1.178  WR=42%  n=33  {'p': 15.0}
+    StochRSI       [mean] long  Sharpe=  3.740  WR=50%  n=123  {'p': 21.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe= -0.533  WR=43%  n=165  {'p1': 14.0, 'p2': 27.0, 'p3': 45.0}
+
+BTC done in 1531s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/top20_results.json
+
+=======================================================
+ETH: 129600 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [ETH 3m] 43201 bars | 426 windows
+    MACD           [mome] short Sharpe= 10.141  WR=100%  n=6  {'f': 12.0, 'ss': 20.0, 'sig': 13.0}
+    ADX            [mome] long  Sharpe= 23.771  WR=100%  n=3  {'p': 7.0}
+    KST            [mome] short Sharpe= 11.806  WR=75%  n=4  {'r1': 10.0, 'r2': 25.0, 'r3': 20.0, 'r4': 40.0}
+    DPO            [mome] short Sharpe=  5.849  WR=67%  n=6  {'p': 35.0}
+    ATR            [mome] short Sharpe=  5.994  WR=55%  n=11  {'p': 5.0}
+    Momentum       [mean] long  Sharpe= 24.724  WR=64%  n=14  {'p': 7.0}
+    AO             [mean] long  Sharpe= 35.270  WR=94%  n=16  {'fast': 9.0, 'slow': 35.0}
+    OBV            [mome] short Sharpe= 11.108  WR=76%  n=17  {}
+    WaveTrend      [mean] long  Sharpe= 24.456  WR=100%  n=4  {'ap': 14.0, 'ch': 6.0}
+    QQE            [mean] long  Sharpe= 12.653  WR=64%  n=11  {'rsi_p': 8.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe=  9.934  WR=63%  n=65  {'p': 35.0}
+    MFI            [mome] long  Sharpe=  1.952  WR=50%  n=4  {'p': 25.0}
+
+  ── 6m (21601 bars) ──
+  [ETH 6m] 21601 bars | 283 windows
+    MACD           [mome] short Sharpe= 11.415  WR=90%  n=10  {'f': 12.0, 'ss': 35.0, 'sig': 9.0}
+    ADX            [mean] short Sharpe= 12.391  WR=100%  n=3  {'p': 21.0}
+    KST            [mome] short Sharpe=  8.571  WR=67%  n=6  {'r1': 10.0, 'r2': 20.0, 'r3': 20.0, 'r4': 35.0}
+    DPO            [mome] short Sharpe=  8.858  WR=64%  n=11  {'p': 25.0}
+    ATR            [mome] short Sharpe=  2.838  WR=50%  n=6  {'p': 5.0}
+    Momentum       [mean] long  Sharpe= 17.231  WR=78%  n=51  {'p': 23.0}
+    AO             [mean] long  Sharpe= 34.423  WR=93%  n=14  {'fast': 11.0, 'slow': 35.0}
+    WaveTrend      [mome] short Sharpe= 25.900  WR=89%  n=9  {'ap': 17.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe=  6.213  WR=80%  n=5  {'rsi_p': 17.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe=  7.565  WR=42%  n=12  {'p': 35.0}
+    MFI            [mome] long  Sharpe= -4.933  WR=45%  n=58  {'p': 25.0}
+    StochRSI       [mean] long  Sharpe= -1.965  WR=40%  n=283  {'p': 19.0, 'smooth': 9.0}
+
+  ── 9m (14401 bars) ──
+  [ETH 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=  0.366  WR=45%  n=268  {'p': 29.0}
+    MACD           [mome] short Sharpe= 12.827  WR=100%  n=4  {'f': 12.0, 'ss': 20.0, 'sig': 5.0}
+    ADX            [mean] long  Sharpe= -3.163  WR=41%  n=27  {'p': 11.0}
+    KST            [mome] short Sharpe= 13.418  WR=75%  n=8  {'r1': 5.0, 'r2': 20.0, 'r3': 25.0, 'r4': 25.0}
+    DPO            [mean] long  Sharpe=  1.675  WR=60%  n=10  {'p': 35.0}
+    ATR            [mome] short Sharpe=  2.715  WR=47%  n=15  {'p': 7.0}
+    Momentum       [mean] long  Sharpe= 25.130  WR=80%  n=55  {'p': 23.0}
+    AO             [mean] long  Sharpe= 42.889  WR=100%  n=13  {'fast': 11.0, 'slow': 40.0}
+    TTMSqueeze     [mome] short Sharpe= -1.226  WR=50%  n=6  {'bb_p': 10.0, 'bb_n': 20.0, 'kc_p': 20.0    WaveTrend       WaveTrend      [mome] short Sharpe= 25.607  WR=93%  n=14  {'ap': 14.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe= 22.407  WR=100%  n=6  {'rsi_p': 20.0, 'sf': 7.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe= 10.127  WR=50%  n=162  {'p': 15.0}
+    StochRSI       [mean] long  Sharpe=  2.217  WR=47%  n=253  {'p': 21.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe= -0.678  WR=42%  n=276  {'p1': 14.0, 'p2': 27.0, 'p3': 40.0}
+
+  ── 18m (7201 bars) ──
+  [ETH 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sharpe=  1.359  WR=50%  n=153  {'p': 29.0}
+    MACD           [mean] long  Sharpe= 30.691  WR=100%  n=4  {'f': 8.0, 'ss': 35.0, 'sig': 11.0}
+    ADX            [mean] long  Sharpe= 11.880  WR=70%  n=10  {'p': 11.0}
+    KST            [mome] short Sharpe=  0.793  WR=60%  n=10  {'r1': 5.0, 'r2': 25.0, 'r3': 25.0, 'r4': 30.0}
+    DPO            [mean] long  Sharpe= 20.121  WR=71%  n=7  {'p': 25.0}
+    ATR            [mome] short Sharpe=  1.119  WR=42%  n=24  {'p': 11.0}
+    Momentum       [mean] long  Sharpe= 29.582  WR=88%  n=40  {'p': 11.0}
+    AO             [mean] long  Sharpe= 86.007  WR=89%  n=9  {'fast': 9.0, 'slow': 30.0}
+    TTMSqueeze     [mome] short Sharpe=  8.919  WR=67%  n=3  {'bb_p': 15.0, 'bb_n': 25.0, 'kc_p': 25.0, 'kc_n': 25.0}
+    WaveTrend      [mome] short Sharpe= 28.295  WR=100%  n=4  {'ap': 14.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe=  4.591  WR=71%  n=17  {'rsi_p': 5.0, 'sf': 3.0, 'qqe_m': 2.0}
+    AroonOsc       [mome] long  Sharpe= 15.116  WR=80%  n=5  {'p': 30.0}
+    MFI            [mome] long  Sharpe=  3.411  WR=60%  n=15  {'p': 20.0}
+    StochRSI       [mean] long  Sharpe=  3.954  WR=58%  n=129  {'p': 21.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe=  0.664  WR=49%  n=162  {'p1': 14.0, 'p2': 18.0, 'p3': 25.0}
+
+ETH done in 1567s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/top20_results.json
+
+=======================================================
+SOL: 129600 raw 1m candles
+
+  ── 3m (43200 bars) ──
+  [SOL 3m] 43200 bars | 426 windows
+    RSI            [mome] long  Sharpe= -6.796  WR=50%  n=4  {'p': 13.0}
+    ADX            [mean] short Sharpe= 29.744  WR=100%  n=3  {'p': 15.0}
+    KST            [mome] short Sharpe= 13.441  WR=75%  n=4  {'r1': 10.0, 'r2': 15.0, 'r3': 25.0    Supertrend    Supertrend     [mome] short Sharpe= 14.354  WR=67%  n=3  {'p': 8.    WaveTrend     WaveTrend      [mome] short Sharpe= 28.186  WR=100%  n=9  {'ap': 17.0, 'ch': 9.0}
+    QQE            [mean] long  Sharpe= 18.167  WR=71%  n=7  {'rsi_p': 8.0, 'sf': 5.0, 'qqe_m': 6.0}
+    AroonOsc       [mean] short Sharpe= 24.753  WR=46%  n=330  {'p': 35.0}
+    MFI            [mome] long  Sharpe= -1.369  WR=43%  n=206  
+  ── 6m
+  ── 6m (21601 bars) ──
+  [SOL 6m] 21601 bars | 283 windows
+    RSI            [mean] long  Sharpe= -0.908  WR=40%  n=282  {'p': 29.0}
+    ADX            [mean] long  Sharpe= 24.550  WR=67%  n=3  {'p': 19.0}
+    KST            [mome] short Sharpe= 13.823  WR=83%  n=6  {'r1': 10.0, 'r2': 20.0, 'r3': 15.0,     OBV         OBV            [mean] long  Sharpe=  9.045  WR=5    WaveTren    WaveTrend      [mome] short Sharpe= 28.029  WR=100%  n=5  {'ap': 20.0, 'ch': 12.0}
+    QQE            [mome] short Sharpe= -0.619  WR=48%  n=64  {'rsi_p': 14.0, 'sf': 7.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe= 25.550  WR=54%  n=94  {'p': 30.0}
+    MFI            [mome] long  Sharpe=  6.418  WR=46%  n=11  {'p': 30.0}
+
+  ── 9m (14400 bars) ──
+  [SOL 9m] 14400 bars | 283 windows
+    RSI            [mean] long  Sharpe=  1.170  WR=45%  n=269  {'p': 29.0}
+    ADX            [mean] long  Sharpe= 29.889  WR=80%  n=5  {'p': 13.0}
+    KST            [mome] short Sharpe= 15.164  WR=100%  n=4  {'r1': 5.0, 'r2': 20.0, 'r3': 20.0, 'r4': 20.0}
+    Supertrend     [mome] short Sharpe= -0.484  WR=46%  n=39  {'p': 20.0, 'm': 25.0}
+    Chandelier     [mome] short Sharpe=  3.490  WR=67%  n=3  {'p': 40.0}
+    OBV            [mean] long  Sharpe=  8.522  WR=100%  n=4  {}
+    WaveTrend      [mome] short Sharpe= 46.824  WR=100%  n=4  {'ap': 20.0, 'ch': 15.0}
+    QQE            [mome] short Sharpe= 11.818  WR=67%  n=6  {'rsi_p': 14.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe= 11.785  WR=62%  n=8  {'p': 25.0}
+    MFI            [mome] long  Sharpe= 10.160  WR=67%  n=3  {'p': 20.0}
+    StochRSI       [mean] long  Sharpe=  0.002  WR=43%  n=265  {'p': 21.0, 'smooth': 7.0}
+    UltimateOsc    [mean] long  Sharpe=  0.856  WR=47%  n=277  {'p1': 14.0, 'p2': 18.0, 'p3': 30.0}
+
+  ── 18m (7201 bars) ──
+  [SOL 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sharpe=  0.814  WR=50%  n=163  {'p': 23.0}
+    ADX            [mean] long  Sharpe= 10.583  WR=68%  n=19  {'p': 9.0}
+    KST            [mome] short Sharpe=  4.643  WR=57%  n=14  {'r1': 20.0, 'r2': 15.0, 'r3': 15.0, 'r4': 25.0}
+    Supertrend     [mome] short Sharpe=  1.429  WR=43%  n=37  {'p': 11.0, 'm': 40.0}
+    Chandelier     [mome] short Sharpe=  1.537  WR=64%  n=25  {'p': 30.0}
+    OBV            [mome] short Sharpe= 14.405  WR=71%  n=7  {}
+    WaveTrend      [mome] short Sharpe= 29.083  WR=86%  n=7  {'ap': 11.0, 'ch': 6.0}
+    QQE            [mome] short Sharpe= 11.645  WR=75%  n=4  {'rsi_p': 20.0, 'sf': 3.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe= 13.617  WR=71%  n=7  {'p': 20.0}
+    MFI            [mome] long  Sharpe= -1.407  WR=48%  n=25  {'p': 10.0}
+    StochRSI       [mean] long  Sharpe=  7.458  WR=49%  n=158  {'p': 19.0, 'smooth': 5.0}
+    UltimateOsc    [mean] long  Sharpe= -0.166  WR=46%  n=160  {'p1': 14.0, 'p2': 18.0, 'p3': 45.0}
+
+SOL done in 1547s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/top20_results.json
+
+=======================================================
+TAO: 129600 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [TAO 3m] 43201 bars | 426 windows
+    RSI            [mean] long  Sharpe= -0.480  WR=41%  n=426  {'p': 29.0}
+    ADX            [mean] long  Sharpe= 14.058  WR=62%  n=16  {'p': 15.0}
+    KST            [mome] short Sharpe=  4.548  WR=71%  n=7  {'r1': 15.0, 'r2': 15.0, 'r3': 15.0, '    AO         AO             [mome] short Sharpe= 10.471  WR=92%  n=12  {'fast': 5.0, 'sl    WaveTre    WaveTrend      [mean] long  Sharpe= 41.303  WR=80%  n=5  {'ap': 14.0, 'ch': 6.0}
+    QQE            [mean] long  Sharpe=  2.166  WR=49%  n=37  {'rsi_p': 11.0, 'sf': 3.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe= 23.426  WR=75%  n=44  {'p': 40.0}
+    MFI            [mome] long  Sharpe=  1.878  WR=45%  n=38  {'p
+  ── 6m (21601 bars) ──
+  [TAO 6m] 21601 bars | 283 windows
+    RSI            [mean] long
+  ── 6m (21601 bars) ──
+  [TAO 6m] 21601 bars | 283 windows
+    RSI            [mean] long  Sharpe=  0.731  WR=48%  n=282  {'p': 29.0}
+    ADX            [mean] long  Sharpe=  1.813  WR=48%  n=110  {'p': 9.0}
+    KST         Momentum       [mome] short Sharpe= 17.207  WR=100%  n=4  {'p': 19.0}
+    AO             [mome    Momentum       [mome] short Sharpe= 17.207  WR=100%  n=4  {'p'    OBV     AO             [mome] short Sharpe= 13.437  WR=88%  n    WaveTrend      [mome] short Sharpe= 71.563  WR=100%  n=4  {'ap': 17.0, 'ch': 9.0}
+    QQE        WaveTrend      [mome] short Sharpe= 31.863  WR=100%  n=6  {'ap': 20.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe= 16.529  WR=75%  n=4  {'rsi_p': 8.0, 'sf': 5.0, 'qqe_m': 3.0}
+    AroonOsc       [mome] long  Sharpe= 30.540  WR=86%  n=7  {'p': 40.0}
+    MFI            [mome] long  Sharpe= -1.768  WR=42%  n=259  {'p':     Ul    StochRSI       [mean] long  Sharpe= -0.843  WR=42%  n=283  {'p': 15.0, 'smooth': 5.0}
+    UltimateOsc    [mean] long  Sharpe= -0.224  WR=46%  n=283  {'p1': 14.0, 'p2': 21.0, 'p3': 45.0}
+
+  ── 9m (14401 bars) ──
+  [TAO 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=  2.710  WR=56%  n=268  {'p': 27.0}
+    ADX            [mean] short Sharpe= 11.058  WR=67%  n=15  {'p': 9.0}
+    KST            [mome] short Sharpe= 15.574  WR=92%  n=12  {'r1': 10.0, 'r2': 15.0, '    AO             [mom    Momentum       [mome] short Sharpe= 25.105  WR=100%  n=4  {'p': 15.0}
+    AO             [mome] short Sharpe= 25.530  WR=100%  n    WaveTrend      [mome] short Sharpe= 33.330  WR=100%  n=4  {'ap': 14.0, 'ch': 12.0}
+    QQE       WaveTrend      [mome] short Sharpe= 33.330  WR=100%  n=4  {'ap': 17.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe=  8.006  WR=88%  n=8  {'rsi_p': 14.0, 'sf': 7.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe= 29.530  WR=88%  n=25  {'p': 20.0}
+    MFI            [mome] long  Sharpe= 69.233  WR=67%  n=3  {'p': 30.0}
+    StochRSI       [mean] long  Sharpe=  2.670  WR=52%  n=266  {'p': 21.0, 'smooth': 7.0}
+    UltimateOsc    [mean] long  Sharpe=  0.751  WR=47%  n=278  {'p1': 11.0, 'p2': 27.0, 'p3': 25.0}
+
+  ── 18m (7201 bars) ──
+  [TAO 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sharpe=  6.576  WR=59%  n=168  {'p': 25.0}
+    ADX            [mean] long  Sharpe= 26.969  WR=75%  n=20  {'p': 9.0}
+    KST            [mome] short Sharpe= 18.945  WR=100%  n=4  {'r1': 10.0, 'r2': 10.0, 'r3': 20.0, 'r4': 30.0}
+    Momentum       [mome] short Sharpe= 22.702  WR=100%  n=5  {'p': 11.0}
+    AO             [mome] short Sharpe= 17.475  WR=100%  n=    WaveTrend      [mean] long     OBV            [mean] long  Sharpe=  0.970  WR=67%  n=3  {}
+    WaveTrend      [mome] short Sharpe= 24.552  WR=100%  n=3  {'ap': 8.0, 'ch': 6.0}
+    QQE            [mome] short Sharpe= 17.034  WR=82%  n=11  {'rsi_p': 17.0, 'sf': 5.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe= 21.322  WR=67%  n=3  {'p': 35.0}
+    MFI            [mean] long  Sharpe= -0.897  WR=45%  n=175  {'p': 25.0}
+    StochRSI       [mean] long  Sharpe=  6.436  WR=62%  n=136  {'p': 21.0, 'smooth': 7.0}
+    UltimateOsc    [mean] long  Sharpe=  3.030  WR=55%  n=168  {'p1': 11.0, 'p2': 27.0, 'p3': 30.0}
+
+TAO done in 1470s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/top20_results.json
+
+=======================================================
+XRP: 129600 raw 1m candles
+
+  ── 3m (43200 bars) ──
+  [XRP 3m] 432    ADX            [mean] long  Sharpe=  8.205  WR=53%  n=15  {'p': 15.0}
+    WaveTrend      [mome] short Sharpe= 19.970  WR=100%  n=3  {'ap': 17.0, 'ch': 15.0}
+    QQE            [mean] long  Sharpe= 10.996  WR=67%  n=6  {'rsi_p': 5.0, 'sf': 7.0, 'qqe_m':    QQE            [mome] short Sharpe= 11.596  WR=67%  n=9  {'rsi_p': 8.0, 'sf': 7.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe= 12.500  WR=56%
+  ── 6m (21601 bars) ──
+  [XRP 6m] 21601 bars | 283 windows
+    ADX            [mean] 
+  ── 6m (21601 bars) ──
+  [XRP 6m] 216    KST            [mo    ADX            [mean] long  Sharpe=  0.331  WR=50%  n=4  {'p': 19.0}
+    KST            WaveTrend      [mome] short Sharpe= 17.541  WR=100%  n=3  {'ap': 14.0, 'ch': 9.0}
+    QQE      WaveTrend      [mome] short Sharpe= 19.225  WR=100%  n=6  {'ap': 11.0, 'ch': 12.0}
+    QQE            [mome] short Sharpe=  1.489  WR=58%  n=12  {'rsi_p': 20.0, 'sf': 7.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe= 20.071  WR=
+  ── 9m (14401 bars) ──
+  [XRP 9m] 14401 bars | 283 windows
+    RSI            [mean] l
+  ── 9m (14401 bars) ──
+  [XRP 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=  2.710  WR=44%  n=269  {'p': 29.0}
+    ADX            [mean] long  Sharpe= 10.756  WR=73%  n=11  {'p': 15.0}
+    KST           OBV            [mean] long  Sharpe= 11.175  WR=70%  n=10  {}
+    WaveTrend      [mome] short Sharpe= 50.578  WR=100%  n=4  {'ap': 20.0, 'ch': 15.0}
+    QQE      WaveTrend      [mome] short Sharpe= 50.578  WR=100%  n=4  {'ap': 17.0, 'ch': 12.0}
+    QQE            [mome] short Sharpe=  1.449  WR=53%  n=32  {'rsi_p': 11.0, 'sf': 7.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe= 12.217  WR=65%  n=43  {'p': 25.0}
+    MFI            [mome] long  Sharpe=  9.538  WR=50%  n=6  {'p':     Ul    StochRSI       [mean] long  Sharpe=  0.326  WR=48%  n=259  {'p': 21.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe= -0.287  WR=45%  n=276  {'p1': 14.0, 'p2': 18.0, 'p3': 50.0}
+
+  ── 18m (7201 bars) ──
+  [XRP 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sharpe=  0.582  WR=46%  n=156  {'p': 27.0}
+    ADX            [mome] short Sharpe= -0.140  WR=50%  n=12  {'p': 29.0}
+    KST           OBV            [mean] long  Sharpe= 43.536  WR=100%  n=4  {}
+    WaveTrend      [mome] short    OBV            [mean] long  Sharpe= 43.536  WR=100    QQE        WaveTrend      [mome] short Sharpe= 30.560  WR=100%  n=4  {'ap': 20.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe= 24.516  WR=100%  n=4  {'rsi_p': 17.0, 'sf': 9.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe= 15.133  WR=67%  n=3  {'p': 35.0}
+    MFI            [mome] long  Sharpe=  2.283  WR=50%  n=10  {'p': 20.0}
+    StochRSI       [mean] long  Sharpe=  3.185  WR=53%  n=146  {'p': 17.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe= -0.016  WR=45%  n=166  {'p1': 11.0, 'p2': 27.0, 'p3': 40.0}
+
+XRP done in 1497s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/top20_results.json
+
+=======================================================    ADX            [mome] long  Sharpe=  8.720  WR=67%  n=3  {'p': 9.0}
+    KST            [mome]    ADX            [mome] long  Sharpe=  8.720  WR=67%  n=3  {'p': 9.0}
+    Momentum       [mome] short Sharpe= 12.395  WR=88%  n=8  {'p': 23.0}
+    AO             [mome] short Sharpe= 14.679  WR=100%  n=4  {'fast': 5.0, 'slow': 35.0}
+    WaveTrend      [mean] long  Sharpe= 28.202  WR=100%  n=4  {'ap': 11.0, 'ch': 6.0}
+    QQE            [mome] short Sharpe=  3.506  WR=56%  n=64  {'rsi_p': 17.0, 'sf': 5.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe= 30.760  WR=61%  n=118  {'p': 30.0}
+    MFI            [mome] long  Sharpe= 12.711  WR=67%  n=3  {'p': 30.0}
+    StochRSI       [mean] long  Sharpe= -1.657  WR=41%  n=426  {'p': 19.0, 'smooth': 9.0}
+    UltimateOsc    [mome] long  Sharpe= -2.808  WR=50%  n=4  {'p1': 11.0, 'p2': 15.0, 'p3': 45.0}
+
+  ── 6m (21601 bars) ──
+  [ZEC 6m] 21601 bars |     ADX            [mean] long  Sharpe= 14.569  WR=50%  n=8  {'p': 21.0}
+    KST           ADX            [mean] long  Sharpe= 14.569  WR=50%  n=8  {'p': 21.0}
+    KST            [mom    Momentum       [mome] short Sharpe= 20.790  WR=100%  n=4  {'p': 21.0}
+    AO             [mome] short Sharpe= 24.297  WR=100%  n=6  {'fast': 3.0, 'slow': 35.       WaveTrend      [mean] long  Sharpe= 25.360  WR=80%  n=5  {'ap': 20.0, 'ch': 6.0}
+      WaveTrend      [mome] short Sharpe= 17.611  WR=78%  n=32  {'ap': 20.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe=  5.781  WR=75%  n=4  {'rsi_p': 20.0, 'sf': 9.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe= 12.146  WR=65%  n=20    StochRSI       [mean] long  Sharpe= -1.615  WR=40%  n=282  {'p': 21.0, 'smooth': 5.       UltimateOsc    [mome] long  Sharpe=-12.433  WR=44%  n=59  {'p1': 5.0, 'p2': 15.0, '
+  ── 9m (14401 bars) ──
+  [ZEC 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=  1.812  WR=46%  n=268  {'p': 29.0}
+    ADX            [mean] long  Sharpe=  7.100  WR=67%  n=3  {'p': 21.0}
+    KST            [mome] short Sharpe= 22.939  WR=100%  n=4  {'r1': 15.0, 'r2': 10.0, 'r3': 30.0, 'r4': 40.0}
+    Momentum       [mome] short Sharpe= 24.527  WR=100%  n=4  {'p': 15.0}
+    AO             [mome] short Sharpe= 17.011  WR=100%  n=6  {'fast': 7.0, 'slow': 30.0}
+    WaveTrend      [mome] short Sharpe= 44.412  WR=100%  n=4  {'ap': 20.0, 'ch': 15.0}
+    QQE            [mome] short Sharpe= 14.071  WR=67%  n=6  {'rsi_p': 20.0, 'sf': 3.0, 'qqe_m': 3.0}
+    AroonOsc       [mome] long  Sharpe= 19.426  WR=75%  n=4  {'p': 40.0}
+    MFI            [mome] long  Sharpe=  5.900  WR=67%  n=3  {'p': 10.0}
+    StochRSI       [mean] long  Sharpe=  1.393  WR=45%  n=270  {'p': 17.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe= -0.411  WR=46%  n=282  {'p1': 11.0, 'p2': 18.0, 'p3': 25.0}
+
+  ── 18m (7201 bars) ──
+  [ZEC 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sharpe=  2.260  WR=51%  n=159  {'p': 25.0}
+    ADX            [mean] short Sharpe=  2.841  WR=75%  n=4  {'p': 9.0}
+    KST            [mome] short Sharpe= 17.885  WR=100%  n=8  {'r1': 20.0, 'r2': 25.0, 'r3': 15.0, 'r4': 40.0}
+    Momentum       [mome] short Sharpe= 25.065  WR=100%  n=7  {'p': 7.0}
+    AO             [mome] short Sharpe= 21.961  WR=100%  n=6  {'fast': 9.0, 'slow': 20.0}
+    WaveTrend      [mome] short Sharpe= 30.631  WR=67%  n=3  {'ap': 8.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe= 10.524  WR=85%  n=13  {'rsi_p': 20.0, 'sf': 7.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe= 21.339  WR=86%  n=7  {'p': 20.0}
+    MFI            [mome] long  Sharpe=  1.321  WR=55%  n=20  {'p': 10.0}
+    StochRSI       [mean] long  Sharpe=  5.360  WR=50%  n=129  {'p': 21.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe=  1.204  WR=46%  n=160  {'p1': 14.0, 'p2': 27.0, 'p3': 30.0}
+
+ZEC done in 1495s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/top20_results.json
+
+=======================================================
+SUI: 129601 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [SUI 3m] 43201 bars | 426 windows
+    ADX            [mome] long  Sharpe= 37.316  WR=100%  n=3  {'p': 9.0}
+    KST      OBV            [mean] long  Sharpe=  0.841  WR=67%  n=6  {}
+    WaveTrend      [mean] long  Sharpe= 24.308  WR=83%  n=12  {'ap': 17.0, 'ch': 6.0}
+    QQE            WaveTrend      [mean] long  Sharpe= 24.308  WR=83%  n=12  {'ap': 17.0, 'ch': 6.0}
+    QQE            [mome] short Sharpe=  0.990  WR=48%  n=91  {'rsi_p': 11.0, 'sf': 5.0, 'qqe_m': 3.0}
+    AroonOsc       [mome] long  Sharpe= 15.132
+  ── 6m (21601 bars) ──
+  [SUI 6m] 21601 bars | 283 windows
+    ADX            [mean] short 
+  ── 6m (21601 bars) ──
+  [SUI 6m] 21601 bars | 283 windows
+    ADX            [mean] short Sharpe=  6.028  WR=67%  n=3  {'p': 13.0}
+    KST       WaveTrend      [mean] long  Sharpe= 29.735  WR=100%  n=3  {'ap': 14.0, 'ch': 6.0}
+    QQE           WaveTrend      [mome] short Sharpe= 62.381  WR=93%  n=14  {'ap': 20.0, 'ch': 9.0}
+    QQE            [mome] long  Sharpe= 20.731  WR=40%  n=5  {'rsi_p': 5.0, 'sf': 3.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe= 46.160  WR=70%  n=10  {'p': 40.0}
+    MFI            [mome] long  Sharpe=  1.443  WR=62%  n=16  {'p    Ultim    StochRSI       [mean] long  Sharpe= -1.239  WR=42%  n=283  {'p': 19.0, 'smooth': 5.0}
+    UltimateOsc    [mean] long  Sharpe= -0.762  WR=41%  n=281  {'p1': 14.0, 'p2': 24.0, 'p3': 25.0}
+
+  ── 9m (14401 bars) ──
+  [SUI 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=  0.735  WR=42%  n=280  {'p': 23.0}
+    ADX            [mean] short Sharpe= 15.371  WR=100%  n=5  {'p': 11.0}
+    KST         OBV            [mean] long  Sharpe= 24.144  WR=100%  n=9  {}
+    WaveTrend      [mome] short Sharpe=108.082  WR=100%  n=4  {'ap': 17.0, 'ch': 12.0}
+    QQE        WaveTrend      [mome] short Sharpe=108.082  WR=100%  n=4  {'ap': 17.0, 'ch': 15.0}
+    QQE            [mome] short Sharpe=  7.195  WR=71%  n=7  {'rsi_p': 17.0, 'sf': 3.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe= 17.203  WR=100%  n=3  {'p': 30.0}
+    MFI            [mome] long  Sharpe= 15.021  WR=100%  n=4  {'p': 20.0}
+    StochRSI       [mean] long  Sharpe=  1.475  WR=50%  n=256  {'p': 21.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe=  0.231  WR=44%  n=279  {'p1': 14.0, 'p2': 21.0, 'p3': 45.0}
+
+  ── 18m (7201 bars) ──
+  [SUI 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sharpe=  2.203  WR=55%  n=161  {'p': 29.0}
+    ADX            [mean] long  Sharpe=177.573  WR=67%  n=3  {'p': 15.0}
+    KST            [mome] short Sharpe= 19.782  WR=100%  n=10  {'r1': 15.0, 'r    WaveTrend      [mome] short Sh    OBV            [mean] long  Sharpe= 21.815  WR=100%  n=5  {}
+    WaveTrend      [mome] short Sharpe= 19.946  WR=100%  n=3  {'ap': 14.0, 'ch': 12.0}
+    QQE            [mome] short Sharpe=  7.233  WR=67%  n=6  {'rsi_p': 11.0, 'sf': 9.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=  8.774  WR=62%  n=13  {'p': 30.0}
+    MFI            [mome] long  Sharpe= -0.490  WR=46%  n=22  {'p': 10.0}
+    StochRSI       [mean] long  Sharpe=  5.704  WR=63%  n=123  {'p': 21.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe=  0.375  WR=43%  n=171  {'p1': 11.0, 'p2': 18.0, 'p3': 30.0}
+
+SUI done in 1469s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/top20_results.json
+
+===================================================    ADX            [mome] long  Sharpe= 12.760  WR=80%  n=15  {'p': 7.0}
+    KST            [mome] sh    ADX            [mome] long  Sharpe= 12.760  WR=80%  n=15  {'p': 7.0}
+    KST      WaveTrend      [mome] short Sharpe= 12.309  WR=82%  n=11  {'ap': 20.0, 'ch': 12.0}
+    QQE           WaveTrend      [mome] short Sharpe= 12.309  WR=82%  n=11  {'ap': 20.0, 'ch': 12.0}
+    QQE            [mome] short Sharpe=  2.696  WR=52%  n=23  {'rsi_p': 8.0, 'sf': 7.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe= 12.661  
+  ── 6m (21601 bars) ──
+  [WLD 6m] 21601 bars | 283 windows
+    RSI            [mean] long 
+  ── 6m (21601 bars) ──
+  [WLD 6m] 21601 bars | 283 windows
+    RSI            [mean] long  Sharpe=  0.001  WR=42%  n=281  {'p': 29.0}
+    ADX            [mean] short Sharpe= 23.653  WR=100%  n=4  {'p': 13.0}
+    KST      WaveTrend      [mome] short Sharpe= 18.004  WR=79%  n=14  {'ap': 20.0, 'ch': 12.0}
+    QQE           WaveTrend      [mome] short Sharpe= 22.015  WR=100%  n=4  {'ap': 20.0, 'ch': 15.0}
+    QQE            [mean] long  Sharpe=  1.324  WR=52%  n=42  {'rsi_p': 5.0, 'sf': 5.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe= 10.306  WR=55%  n=113  {'p': 20.0}
+    MFI            [mome] long  Sharpe= -2.730  WR=42%  n=118  {'p': 15.0}
+    StochRSI       [mean] long  Sharpe= -0.480  WR=44%  n=283  {'p': 21.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe= -0.941  WR=41%  n=283  {'p1': 11.0, 'p2': 27.0, 'p3': 25.0}
+
+  ── 9m (14401 bars) ──
+  [WLD 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=  1.138  WR=47%  n=271  {'p': 27.0}
+    ADX            [mean] long  Sharpe= 14.278  WR=60%  n=5  {'p': 15.0}
+    KST     WaveTrend      [mome] short Sharpe= 34.418  WR=100%  n=6  {'ap': 20.0, 'ch': 12.0}
+    QQE           WaveTrend      [mome] short Sharpe= 34.418  WR=100%  n=6  {'ap': 20.0, 'ch': 12.0}
+    QQE            [mome] short Sharpe= 12.556  WR=70%  n=10  {'rsi_p': 17.0, 'sf': 5.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe= 12.144  WR=64%  n=14  {'p': 25.0}
+    MFI            [mome] long  Sharpe=  5.398  WR=60%  n=5  {'p': 20.0}
+    StochRSI       [mean] long  Sharpe=  6.838  WR=49%  n=253  {'p': 21.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe= -0.153  WR=44%  n=275  {'p1': 14.0, 'p2': 18.0, 'p3': 50.0}
+
+  ── 18m (7201 bars) ──
+  [WLD 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sharpe=  1.876  WR=50%  n=153  {'p': 29.0}
+    ADX            [mean] long  Sharpe= 22.367  WR=75%  n=4  {'p': 13.0}
+    KST            [mome] short Sharpe= 56.390  WR=100%  n=4  {'r1': 20.0, 'r2': 20.0, 'r3': 20.0, 'r4': 35.0}
+    WaveTrend      [mome] short Sharpe= 27.408  WR=100%  n=4  {'ap': 17.0, 'ch': 12.0}
+    QQE            [mome] short Sharpe= 12.870  WR=75%  n=4  {'rsi_p': 11.0, 'sf': 5.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe= 13.328  WR=67%  n=3  {'p': 35.0}
+    StochRSI       [mean] long  Sharpe=  2.568  WR=49%  n=151  {'p': 17.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe=  1.556  WR=49%  n=165  {'p1': 14.0, 'p2': 15.0, 'p3': 25.0}
+
+WLD done in 1465s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/top20_results.json
+
+=======================================================
+BNB: 129601 raw 1m candles
+
+  ── 3m (43201 bars) ──
+  [BNB    Momentum       [mome] short Sharpe=  9.887  WR=82%  n=11  {'p': 23.0}
+    AO             [mome] shor    Momentum       [mome] short Sharpe=  9.887  WR=82%  n=1    OBV            AO             [mome] short Sharpe= 11.243  WR    WaveTrend      [mome] short Sharpe= 47.165  WR=80%  n=10  {'ap': 11.0, 'ch': 9.0}
+    QQE               WaveTrend      [mome] short Sharpe= 47.165  WR=80%  n=10  {'ap': 11.0, 'ch': 9.       QQE            [mean] long  Sharpe= -2.330  WR=41%  n=162  {'rsi_p': 8.0, 'sf': 3.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe= 1
+  ── 6m (21601 bars) ──
+  [BNB 6m] 21601 bars | 283 windows
+    ADX            [mean] long  Sharp
+  ── 6m (21601 bars) ──
+  [B    Momentum       [mome] short Sharpe= 15.151  WR=83%  n=6  {'p': 7.0}
+    AO             [mome] short Sh    Momentum       [mome] short Sharpe= 15.151  WR=83%     WaveTrend      [mean] long  Sharpe= 27.509  WR=100%  n=4  {'ap': 20.0, 'ch': 6.0}
+    QQE            [    WaveTrend      [mean] long  Sharpe= 27.509  WR=100%  n=4  {'ap': 20.0, 'ch': 6.       QQE            [mome] short Sharpe=  0.648  WR=50%  n=4  {'rsi_p': 5.0, 'sf': 9.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe= 11.5
+  ── 9m (14401 bars) ──
+  [BNB 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sha
+  ── 9m (14401 bars) ──
+  [BNB 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe= -0.3    Momentum       [mome] short Sharpe= 18.177  WR=100%  n=4  {'p': 29.0}
+    AO             [mome] shor    Momentum       [mome] short Sharpe= 18.177  WR=100%  n=4    OBV           AO             [mome] short Sharpe= 15.405  WR    WaveTrend      [mome] short Sharpe= 18.531  WR=100%  n=7  {'ap': 8.0, 'ch': 6.0}
+    QQE                WaveTrend      [mome] short Sharpe= 20.111  WR=100%  n=4  {'ap': 11.0, 'ch': 9.0      QQE            [mome] short Sharpe=  4.234  WR=75%  n=4  {'rsi_p': 5.0, 'sf': 9.0, 'qqe_m': 3.0}
+    AroonOsc       [mome] long  Sharpe= 12.6    StochRSI       [mean] long  Sharpe=  0.691  WR=44%  n=269  {'p': 21.0, 'smooth': 7.0}
+
+  ── 18m (7201 bars) ──
+  [BNB 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sh    UltimateOsc    [mean] long  Sharpe= -1.265  WR=40%  n=272  {'p1': 14.0, 'p2': 21.0, 'p3': 35.0}
+
+  ── 18m    Momentum       [mome] short Sharpe= 21.731  WR=83%  n=6  {'p': 19.0}
+    AO             [mome] short Sharpe= 15.955  WR=100%  n=4  {'fast': 3.0, 'slow': 20.0}
+    OBV            [mean] long  Sharpe=  4.663  WR=60%  n=5  {}
+    WaveTrend      [mome] short Sharpe= 23.055  WR=50%  n=4  {'ap': 5.0, 'ch': 6.0}
+    QQE            [mean] long  Sharpe=  7.170  WR=60%  n=5  {'rsi_p': 5.0, 'sf': 5.0, 'qqe_m': 5.0}
+    AroonOsc         WaveTrend      [mome] short Sharpe= 24.128  WR=100%  n=4  {'ap': 20.0, 'ch': 12.0}
+    QQE            [mome] short Sharpe=  9.408  WR=50%  n=4  {'rsi_p': 5.0, 'sf': 7.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long      UltimateOsc    [mean] long  Sharpe=  1.150  WR=43%  n=171  {'p1': 8.0, 'p2': 21.0, 'p3': 50.0}
+
+BNB done in 150    StochRSI       [mean] long  Sharpe=  6.486  WR=56%  n=135  {'p': 21.0, 'smooth': 7.0}
+    UltimateOsc    [mean] long  Sharpe=  0.699  WR=42%  n=171  {'p1': 8.0, 'p2': 21.0, 'p3': 45.0}
+
+BNB done in 1436s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skil    ADX            [mean] long  Sharpe= 10.930  WR=50%  n=4  {'p': 21.0}
+    OBV            [mean] long  Sharpe= 30.901  WR=75%  n=4  {}
+    WaveTrend      [mome] short Sharpe= 29.414  WR=100%  n=3  {'ap': 14.0, 'ch': 12.0}
+    QQE            [mome] short Sharpe=  5.116  WR=75%  n=4  {'rsi_p': 20.0, 'sf': 3.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe=  7.778  WR=56%  n=54  {'p': 40.0}
+    MFI            [mome] long  Sharpe=  6.462  WR=50%  n=4  {'p': 25.0}
+
+  ── 6m (21601 bars) ──
+  [DOGE 6m] 21601 bars | 283 windows
+    ADX            [mean] long  Sharpe= 25.631  WR=100%  n=3  {'p': 29.0}
+    KST            [mome] short Sharpe=  3.966  WR=75%  n=4  {'r1': 20.0, 'r2': 20.0, 'r3': 25.0, 'r4': 25.0}
+    OBV            [mean] long  Sharpe=  9.134  WR=67%  n=3  {}
+    WaveTrend      [mome] short Sharpe= 18.221  WR=91%  n=11  {'ap': 11.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe= -3.546  WR=52%  n=52  {'rsi_p': 14.0, 'sf': 9.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe= 25.099  WR=60%  n=25  {'p': 35.0}
+    MFI            [mome] long  Sharpe= 15.788  WR=80%  n=5  {'p': 20.0}
+    StochRSI       [mean] long  Sharpe= -0.649  WR=46%  n=282  {'p': 21.0, 'smooth': 9.0}
+
+  ── 9m (14401 bars) ──
+  [DOGE 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=  1.144  WR=47%  n=269  {'p': 25.0}
+    ADX            [mean] long  Sharpe= 50.426  WR=71%  n=7  {'p': 13.0}
+    KST            [mome] short Sharpe= 21.209  WR=100%  n=6  {'r1': 15.0, 'r2': 15.0, 'r3': 30.0, 'r4': 20.0}
+    OBV            [mean] long  Sharpe= 25.111  WR=100%  n=3  {}
+    WaveTrend      [mome] short Sharpe= 46.782  WR=81%  n=21  {'ap': 17.0, 'ch': 12.0}
+    QQE            [mome] short Sharpe= 17.281  WR=100%  n=4  {'rsi_p': 17.0, 'sf': 7.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe= 17.434  WR=100%  n=4  {'p': 30.0}
+    MFI            [mome] long  Sharpe= 19.146  WR=60%  n=5  {'p': 10.0}
+    StochRSI       [mean] long  Sharpe=  4.469  WR=51%  n=259  {'p': 21.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe= -1.075  WR=43%  n=279  {'p1': 14.0, 'p2': 18.0, 'p3': 50.0}
+
+  ── 18m (7201 bars) ──
+  [DOGE 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sh    UltimateOsc    [mean] long  Sharpe= -    ADX            [mean] long  Sharpe= 14.450  WR=67%  n=3  {'p': 15.0}
+    KST            [mome] short Sharpe= 13.277  WR=100%  n=8  {'r1': 10.0, 'r2': 15.0, 'r3': 15.0, 'r4': 40.0}
+    WaveTrend      [mome] short Sharpe= 21.151  WR=100%  n=4  {'ap': 20.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe= 18.544  WR=83%  n=6  {'rsi_p': 20.0, 'sf': 5.0, 'qqe_m': 4.0}
+    AroonOsc       WaveTrend      [mome] short Sharpe= 21.151  WR=100%  n=4  {'ap': 20.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe= 26.637  WR=70%  n=10  {'rsi_p': 14.0, 'sf': 3.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sh    UltimateOsc    [mean] long  Sharpe= -0.074  WR=50%  n=168  {'p1': 11.0, 'p2': 24.0, 'p3': 40.0}
+
+DOGE done in 1491s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/s    UltimateOsc    [mean] long  Sharpe= -0.204  WR=47%  n=168  {'p1': 11.0, 'p2': 21.0, 'p3': 30.0}
+
+DOGE done in 1487s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/ski    ADX            [mean] short Sharpe= 13.158  WR=100%  n=3  {'p': 19.0}
+    KST            [mome] short Sharpe=  6.416  WR=50%  n=4  {'r1': 15.0, 'r2': 10.0, 'r3': 25.0, 'r4': 35.0}
+    WaveTrend      [mome] short Sharpe= 36.222  WR=100%  n=3  {'ap': 17.0, 'ch': 15.0}
+    QQE            [mean] short Sharpe=  8.456  WR=100%  n=4  {'rsi_p': 5.0, 'sf': 3.0, 'qqe_m': 3.0}
+    AroonOsc       [mome] long  Sharpe= 12.899  WR=49%  n=289  {'p': 20.0}
+    MFI            [mome] long  Sharpe= -3.555  WR=41%  n=313  {'p': 20.0}
+    StochRSI       [mean] long  Sharpe= -1.725  WR=42%  n=425  {'p': 21.0, 'smooth': 9.0}
+
+  ── 6m (21601 bars) ──
+  [ENA 6m] 21601 bars | 283 windows
+    RSI            [mean] long  Sharpe= -0.870  WR=42%  n=283  {'p': 29.0}
+    ADX            [mome] long  Sharpe=  2.210  WR=43%  n=7  {'p': 7.0}
+    KST            [mome] short Sharpe=  0.558  WR=60%  n=10  {'r1': 5.0, 'r2': 20.0, 'r3': 20.0, 'r4': 30.0}
+    WaveTrend      [mome] short Sharpe= 32.432  WR=100%  n=6  {'ap': 11.0, 'ch': 12.0}
+    QQE            [mome] short Sharpe= 19.152  WR=75%  n=12  {'rsi_p': 17.0, 'sf': 3.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe= 16.881  WR=67%  n=15  {'p': 35.0}
+    MFI            [mome] long  Sharpe= -0.096  WR=42%  n=103  {'p': 15.0}
+    StochRSI       [mean] long  Sharpe= -1.029  WR=42%  n=283  {'p': 19.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe= -0.293  WR=41%  n=278  {'p1': 14.0, 'p2': 21.0, 'p3': 35.0}
+
+  ── 9m (14401 bars) ──
+  [ENA 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=  1.837  WR=51%  n=261  {'p': 29.0}
+    ADX            [mome] long  Sharpe=  4.215  WR=40%  n=5  {'p': 7.0}
+    KST            [mome] short Sharpe=  7.793  WR=71%  n=14  {'r1': 20.0, 'r2': 15.0, 'r3': 15.0, 'r4': 25.0}
+    WaveTrend      [mome] short Sharpe= 21.709  WR=71%  n=17  {'ap': 8.0, 'ch': 6.0}
+    QQE            [mome] short Sharpe=102.078  WR=67%  n=3  {'rsi_p': 11.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe= 12.190  WR=69%  n=26  {'p': 20.0}
+    MFI            [mome] long  Sharpe= -6.574  WR=44%  n=146  {'p': 15.0}
+    StochRSI       [mean] long  Sharpe=  1.495  WR=49%  n=260  {'p': 21.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe=  0.959  WR=44%  n=274  {'p1': 14.0, 'p2': 27.0, 'p3': 45.0}
+
+  ── 18m (7201 bars) ──
+  [ENA 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sh    UltimateOsc    [mean] long  Sharpe=      ADX            [mean] short Sharpe=  8.469  WR=67%  n=3  {'p': 13.0}
+    KST            [mome] short Sharpe= 11.508  WR=75%  n=4  {'r1': 10.0, 'r2': 10.0, 'r3': 20.0, 'r4': 20.0}
+    WaveTrend      [mean] long  Sharpe= 18.537  WR=65%  n=23  {'ap': 20.0, 'ch': 3.0}
+    QQE            [mome] short Sharpe= 19.960  WR=67%  n=6  {'rsi_p': 11.0, 'sf': 5.0, 'qqe_m': 3.0}
+    AroonOsc       [mome] long  Sharpe= 20.765  WR=83%  n=6  {'p': 20.0}
+    MFI            [mome] l    QQE            [mome] short Sharpe=  0.417     StochRSI       [mean] long  Sharpe=  2.596  WR=50%  n=141  {'p': 19.0, 'smooth': 7.0}
+    UltimateOsc    [mean] long  Sharpe=  1.252  WR=42%  n=154  {'p1': 14.0, 'p2': 27.0, 'p3': 35.0}
+
+ENA done in 1477s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading    UltimateOsc    [mean] long  Sharpe=  1.101  WR=43%  n=153  {'p1': 14.0, 'p2': 27.0, 'p3': 30.0}
+
+ENA done in 1469s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/h    ADX            [mean] short Sharpe= 11.899  WR=71%  n=7  {'p': 17.0}
+    KST            [mome] short Sharpe=  8.897  WR=50%  n=4  {'r1': 10.0, 'r2': 15.0, 'r3': 15.0, 'r4': 35.0}
+    OBV            [mean] long  Sharpe= 13.620  WR=100%  n=4  {}
+    WaveTrend      [mome] short Sharpe= 33.675  WR=100%  n=4  {'ap': 17.0, 'ch': 12.0}
+    QQE            [mome] short Sharpe=  4.932  WR=58%  n=12  {'rsi_p': 5.0, 'sf': 7.0, 'qqe_m': 4.0}
+    AroonOsc       [mome] long  Sharpe= 31.496  WR=51%  n=160  {'p': 40.0}
+    MFI            [mo    QQE            [mome] short Sharpe=  3.990  WR=
+  ── 6m (21601 bars) ──
+  [AVAX 6m] 21601 bars | 283 windows
+    RSI            [mome] long  Sharpe=-15.903  WR=50%  n=4  {'p': 19.0}
+    ADX            [mome] long  Sharpe= 15.387  WR=50%  n
+  ── 6m (2    KST            [mome] short Sharpe=  6.785  WR=75%     RSI            [mome] long  Sharpe=-15.903  WR=50%     OBV            [mean] long  Sharpe=  5.938  WR=75%  n=4  {}
+    WaveTrend      [mome] short Sharpe= 26.675  WR=100%  n=6  {'ap': 17.0, 'ch': 9.0}
+    QQE            [mean] long  Sharpe=  7.836  WR=56%  n=9  {'rsi_p': 5.0, 'sf': 3.0, 'qqe_m': 3.0}
+    AroonOsc     WaveTrend      [mome] short Sharpe= 26.675  WR=100%  n=6  {'ap': 17.0, 'ch': 9.0}
+    QQE            [mome] short Sharpe= 14.319  WR=83%  n=6  {'rsi_p': 8.0, 'sf': 7.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe
+  ── 9m (14401 bars) ──
+  [AVAX 9m] 14401 bars | 283 windows
+    RSI            [mean] long  Sharpe=  0.542  WR=46%  n=268  {'p': 29.0}
+    KST            [mome] short Sharpe= 16.444  WR=100%
+  ── 9m (14401 bars) ──
+  [AVAX 9m] 14401 bars     WaveTrend      [mome] short Sharpe= 31.847  WR=100%  n=4  {'ap': 17.0, 'ch': 9.0}
+    QQE            [mean] short Sharpe= 10.520  WR=67%  n=3  {'rsi_p': 5.0, 'sf': 5.0, 'qqe_m': 5.0}
+    AroonOsc     WaveTrend      [mome] short Sharpe= 62.507  WR=100%  n=4  {'ap': 17.0, 'ch': 15.0}
+    QQE            [mome] short Sharpe= 13.620  WR=100%  n=4  {'rsi_p': 20.0, 'sf': 5.0, 'qqe_m': 6.0}
+    AroonOsc       [mome] long  Sharpe= 17.778  WR=78%  n=9  {'p': 25.0}
+    MFI            [mome] long  Sharpe=  4.525  WR=71%  n=7  {'p': 15.0}
+    StochRSI       [mean] long  Sharpe=  5.947  WR=48%  n=254  {'p': 21.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe=  0.005  WR=45%  n=270  {'p1': 14.0, 'p2': 24.0, 'p3': 30.0}
+
+  ── 18m (7201 bars) ──
+  [AVAX 18m] 7201 bars | 175 windows
+    RSI            [mean] long  Sharpe=  2.975  WR=52%      WaveTrend      [mean] long  Sharpe= 24.972  WR=65%  n=17  {'ap': 20.0, 'ch': 3.0}
+    QQE            [mome] short Sharpe= 16.909  WR=75%  n=12  {'rsi_p': 11.0, 'sf': 7.0, 'qqe_m': 4.0}
+    AroonOsc      WaveTrend      [mome] short Sharpe= 19.470  WR=88%  n=8  {'ap': 17.0, 'ch': 12.0}
+    QQE            [mome] short Sharpe= 15.208  WR=70%  n=10  {'rsi_p': 8.0, 'sf': 7.0, 'qqe_m': 5.0}
+    AroonOsc       [mome] long  Sharpe= 33.768  WR=100%  n=4  {'p': 30.0}
+    MFI            [mome] long  Sharpe= -2.367  WR=40%  n=20  {'p': 10.0}
+    StochRSI       [mean] long  Sharpe=  2.754  WR=54%  n=128  {'p': 19.0, 'smooth': 9.0}
+    UltimateOsc    [mean] long  Sharpe=  1.023  WR=46%  n=163  {'p1': 14.0, 'p2': 27.0, 'p3': 40.0}
+
+AVAX done in 1588s
+Saved checkpoint → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/top20_results.json
+
+
+================================================================================
+TOP 20 PERPS — 3m+6m+9m+18m | 29 Indicators
+================================================================================
+#     Timeframe     Indicator       Model     Dir      Sharpe     Std    WR%  Wins  Params
+--------------------------------------------------------------------------------
+1     SUI_18m       ADX             meanrev   long    177.573  257.941  67%     3  {'p': 15.0}
+2     SUI_9m        WaveTrend       momentum  short   108.082  110.007  100%     4  {'ap': 17.0, 'ch': 15.0}
+3     ETH_18m       AO              meanrev   long     86.007  133.298  89%     9  {'fast': 9.0, 'slow': 30.0}
+4     TAO_9m        MFI             momentum  long     69.233  72.382  67%     3  {'p': 30.0}
+5     AVAX_9m       WaveTrend       momentum  short    62.507  42.190  100%     4  {'ap': 17.0, 'ch': 15.0}
+6     SUI_6m        WaveTrend       momentum  short    62.381  171.246  93%    14  {'ap': 20.0, 'ch': 9.0}
+7     BTC_3m        ADX             meanrev   long     59.703  36.567  100%     4  {'p': 23.0}
+8     AVAX_6m       AroonOsc        momentum  long     59.230  812.921  43%   223  {'p': 20.0}
+9     WLD_18m       KST             momentum  short    56.390  45.697  100%     4  {'r1': 20.0, 'r2': 20.0, 'r3': 20.0, 'r4': 35.0}
+10    XRP_9m        WaveTrend       momentum  short    50.578  35.765  100%     4  {'ap': 17.0, 'ch': 12.0}
+11    DOGE_9m       ADX             meanrev   long     50.426  145.767  71%     7  {'p': 13.0}
+12    BNB_3m        WaveTrend       momentum  short    47.165  93.386  80%    10  {'ap': 11.0, 'ch': 9.0}
+13    SOL_9m        WaveTrend       momentum  short    46.824  28.642  100%     4  {'ap': 20.0, 'ch': 15.0}
+14    SUI_6m        AroonOsc        momentum  long     46.160  96.286  70%    10  {'p': 40.0}
+15    ZEC_9m        WaveTrend       momentum  short    44.412  37.439  100%     4  {'ap': 20.0, 'ch': 15.0}
+16    XRP_18m       OBV             meanrev   long     43.536  46.900  100%     4  {}
+17    BTC_18m       WaveTrend       momentum  short    43.378  38.926  100%     8  {'ap': 8.0, 'ch': 15.0}
+18    ETH_9m        AO              meanrev   long     42.889  21.492  100%    13  {'fast': 11.0, 'slow': 40.0}
+19    DOGE_9m       WaveTrend       momentum  short    42.588  133.226  78%    27  {'ap': 17.0, 'ch': 9.0}
+20    BTC_9m        QQE             momentum  short    41.313   8.612  100%     4  {'rsi_p': 20.0, 'sf': 3.0, 'qqe_m': 3.0}
+21    TAO_3m        WaveTrend       meanrev   long     41.303  77.440  80%     5  {'ap': 14.0, 'ch': 6.0}
+22    BTC_18m       MACD            meanrev   long     39.450  22.466  93%    14  {'f': 20.0, 'ss': 25.0, 'sig': 5.0}
+23    AVAX_3m       WaveTrend       meanrev   long     37.629  37.675  88%     8  {'ap': 14.0, 'ch': 6.0}
+24    SUI_3m        ADX             momentum  long     37.316  32.337  100%     3  {'p': 9.0}
+25    ENA_3m        WaveTrend       momentum  short    36.222  20.355  100%     3  {'ap': 17.0, 'ch': 15.0}
+26    ETH_3m        AO              meanrev   long     35.270  25.649  94%    16  {'fast': 9.0, 'slow': 35.0}
+27    BTC_6m        MACD            meanrev   long     35.063  37.380  91%    54  {'f': 20.0, 'ss': 25.0, 'sig': 15.0}
+28    ETH_6m        AO              meanrev   long     34.423  18.868  93%    14  {'fast': 11.0, 'slow': 35.0}
+29    WLD_9m        WaveTrend       momentum  short    34.418  10.878  100%     6  {'ap': 20.0, 'ch': 12.0}
+30    BTC_9m        MACD            meanrev   long     34.345  36.864  85%    34  {'f': 20.0, 'ss': 40.0, 'sig': 5.0}
+31    AVAX_18m      AroonOsc        momentum  long     33.768  13.953  100%     4  {'p': 30.0}
+32    TAO_9m        WaveTrend       momentum  short    33.330  22.421  100%     4  {'ap': 17.0, 'ch': 9.0}
+33    BTC_3m        MACD            meanrev   long     32.926  39.729  88%    58  {'f': 20.0, 'ss': 25.0, 'sig': 15.0}
+34    TAO_6m        WaveTrend       momentum  short    31.863   9.250  100%     6  {'ap': 20.0, 'ch': 9.0}
+35    AVAX_3m       AroonOsc        momentum  long     31.496  375.615  51%   160  {'p': 40.0}
+36    DOGE_3m       OBV             meanrev   long     30.901  39.495  75%     4  {}
+37    ZEC_3m        AroonOsc        momentum  long     30.760  231.686  61%   118  {'p': 30.0}
+38    ETH_18m       MACD            meanrev   long     30.691   2.738  100%     4  {'f': 8.0, 'ss': 35.0, 'sig': 11.0}
+39    ZEC_18m       WaveTrend       momentum  short    30.631  33.620  67%     3  {'ap': 8.0, 'ch': 9.0}
+40    XRP_18m       WaveTrend       momentum  short    30.560  16.907  100%     4  {'ap': 20.0, 'ch': 9.0}
+41    TAO_6m        AroonOsc        momentum  long     30.540  39.438  86%     7  {'p': 40.0}
+42    SOL_9m        ADX             meanrev   long     29.889  44.685  80%     5  {'p': 13.0}
+43    SOL_3m        ADX             meanrev   short    29.744  11.154  100%     3  {'p': 15.0}
+44    BNB_6m        ADX             meanrev   long     29.671   8.125  100%     4  {'p': 19.0}
+45    ETH_18m       Momentum        meanrev   long     29.582  34.417  88%    40  {'p': 11.0}
+46    TAO_9m        AroonOsc        momentum  long     29.530  42.452  88%    25  {'p': 20.0}
+47    SOL_18m       WaveTrend       momentum  short    29.083  33.990  86%     7  {'ap': 11.0, 'ch': 6.0}
+48    ETH_18m       WaveTrend       momentum  short    28.295  10.096  100%     4  {'ap': 14.0, 'ch': 9.0}
+49    ZEC_3m        WaveTrend       meanrev   long     28.202   9.356  100%     4  {'ap': 11.0, 'ch': 6.0}
+50    SOL_3m        WaveTrend       momentum  short    28.186  12.121  100%     9  {'ap': 17.0, 'ch': 9.0}
+
+Saved → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/top20_results.json  |  Total time: 18023s

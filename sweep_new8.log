@@ -1,0 +1,41 @@
+Starting sweep of 8 new coins at 16:45:10
+
+=== LTC ===
+Traceback (most recent call last):
+  File "/home/fucktard/.local/lib/python3.12/site-packages/pandas/core/generic.py", line 523, in _get_axis_number
+    return cls._AXIS_TO_AXIS_NUMBER[axis]
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/sweep_new8.py", line 180, in <module>
+    res = run_backtest(closes, high, low, ind_name, params, direction, tp/100, sl/100)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/sweep_new8.py", line 104, in run_backtest
+    ind_vals = calc_ind(closes, ind, params, high, low)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/sweep_new8.py", line 92, in calc_ind
+    if ind=='ADX': return _adx(high, low, closes, int(params['p']))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/sweep_new8.py", line 69, in _adx
+    tr=pd.concat([h.diff().abs(),l.diff().abs(),(h-l).abs()]).max(axis=1)
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fucktard/.local/lib/python3.12/site-packages/pandas/util/_decorators.py", line 336, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fucktard/.local/lib/python3.12/site-packages/pandas/core/series.py", line 7873, in max
+    return NDFrame.max(
+           ^^^^^^^^^^^^
+  File "/home/fucktard/.local/lib/python3.12/site-packages/pandas/core/generic.py", line 11814, in max
+    return self._stat_function(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/fucktard/.local/lib/python3.12/site-packages/pandas/core/generic.py", line 11785, in _stat_function
+    return self._reduce(
+           ^^^^^^^^^^^^^
+  File "/home/fucktard/.local/lib/python3.12/site-packages/pandas/core/series.py", line 7476, in _reduce
+    self._get_axis_number(axis)
+  File "/home/fucktard/.local/lib/python3.12/site-packages/pandas/core/generic.py", line 525, in _get_axis_number
+    raise ValueError(
+ValueError: No axis named 1 for object type Series

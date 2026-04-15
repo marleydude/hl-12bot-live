@@ -1,0 +1,1238 @@
+TP/SL Analysis: 12 coins × 29 indicators × 3 TFs × 197 TP/SL configs
+TP range: 0.2% — 1.5%, step 0.1%
+SL range: 0.2% — 1.5%, step 0.1%
+Trade size: $10 × 3x | Commission: 0.04%
+
+
+============================================================
+BTC
+
+  ── 3m (43201 bars, 426 windows) ──
+    RSI          mean long  | Sharpe=378706733.446 WR=62% | Trades=  977 Wins= 608 | TP0.7/SL1.4   | {'p': 30.0}
+    MACD         mean long  | Sharpe=86770643.561 WR=44% | Trades= 2392 Wins=1052 | TP1.5/SL0.8   | {'f': 16.0, 'ss': 20.0, 'sig': 13.0}
+    ADX          mome long  | Sharpe=1001848112.684 WR=69% | Trades=   39 Wins=  27 | TP1.5/SL1.2   | {'p': 12.0}
+    KST          mome short | Sharpe=79459596.933 WR=64% | Trades= 2350 Wins=1513 | TP0.9/SL1.5   | {'r1': 5.0, 'r2': 15.0, 'r3': 15.0, 'r4': 40.0}
+    DPO          mome short | Sharpe=  2.600 WR=58% | Trades=29049 Wins=16790 | TP0.2/SL1.5   | {'p': 15.0}
+    Fisher       mome short | Sharpe=79459596.933 WR=64% | Trades= 2350 Wins=1513 | TP0.9/SL1.5   | {'p': 20.0}
+    Supertrend   mean short | Sharpe=79459596.933 WR=64% | Trades= 2350 Wins=1513 | TP0.9/SL1.5   | {'p': 19.0, 'm': 10.0}
+    Chandelier   mean short | Sharpe=79459596.933 WR=64% | Trades= 2350 Wins=1513 | TP0.9/SL1.5   | {'p': 30.0}
+    ATR          mome long  | Sharpe=69204069.876 WR=35% | Trades= 4758 Wins=1661 | TP1.5/SL0.4   | {'p': 30.0}
+    Momentum     mome short | Sharpe=  7.898 WR=72% | Trades=17485 Wins=12502 | TP0.2/SL1.5   | {'p': 25.0}
+    WilliamsR    mome short | Sharpe=79459596.933 WR=64% | Trades= 2350 Wins=1513 | TP0.9/SL1.5   | {'p': 5.0}
+    AO           mean short | Sharpe=7650517.447 WR=26% | Trades= 9671 Wins=2466 | TP0.8/SL1.5   | {'fast': 9.0, 'slow': 40.0}
+    BB_PctB      mome short | Sharpe=79459596.933 WR=64% | Trades= 2350 Wins=1513 | TP0.9/SL1.5   | {'p': 45.0, 'n': 1.0}
+    VWAP         mean short | Sharpe=79459596.933 WR=64% | Trades= 2350 Wins=1513 | TP0.9/SL1.5   | {'p': 26.0}
+    DonchianBO   mome short | Sharpe=79459596.933 WR=64% | Trades= 2350 Wins=1513 | TP0.9/SL1.5   | {'p': 30.0}
+    TTMSqueeze   mome long  | Sharpe=464216150.313 WR=46% | Trades=   40 Wins=  19 | TP0.7/SL0.9   | {'bb_p': 30.0, 'bb_n': 20.0, 'kc_p': 25.0, 'kc_n': 20.0}
+    ParabolicSAR mean short | Sharpe=79459596.933 WR=64% | Trades= 2350 Wins=1513 | TP0.9/SL1.5   | {'p': 2.0}
+    OBV          mean short | Sharpe=144510518.362 WR=74% | Trades=  652 Wins= 484 | TP0.4/SL1.5   | {}
+    WaveTrend    mome short | Sharpe=79459597.158 WR=65% | Trades= 2356 Wins=1522 | TP0.9/SL1.5   | {'ap': 8.0, 'ch': 12.0}
+    QQE          mean short | Sharpe=193892649.574 WR=75% | Trades=   16 Wins=  12 | TP0.2/SL0.2   | {'rsi_p': 20.0, 'sf': 3.0, 'qqe_m': 3.0}
+    AroonOsc     mean long  | Sharpe=141503001.368 WR=36% | Trades= 2155 Wins= 778 | No TP/SL      | {'p': 30.0}
+    MFI          mean long  | Sharpe=187583778.394 WR=56% | Trades= 1064 Wins= 601 | TP0.5/SL1.5   | {'p': 25.0}
+    CMF          mome short | Sharpe=79459596.933 WR=64% | Trades= 2350 Wins=1513 | TP0.9/SL1.5   | {'p': 40.0}
+    Vortex       mome short | Sharpe=79459596.933 WR=64% | Trades= 2350 Wins=1513 | TP0.9/SL1.5   | {'p': 35.0}
+    StochRSI     mean long  | Sharpe=9379268.113 WR=59% | Trades= 5778 Wins=3403 | TP0.2/SL1.3   | {'p': 11.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=79459596.933 WR=64% | Trades= 2350 Wins=1513 | TP0.9/SL1.5   | {'r1': 16.0, 'r2': 10.0, 'ema': 8.0}
+    TRIX         mome short | Sharpe=79459596.933 WR=64% | Trades= 2350 Wins=1513 | TP0.9/SL1.5   | {'p': 25.0, 'sig': 13.0}
+    UltimateOsc  mean long  | Sharpe=112121059.233 WR=63% | Trades= 2091 Wins=1319 | TP0.3/SL1.3   | {'p1': 5.0, 'p2': 18.0, 'p3': 50.0}
+    PPO          mome short | Sharpe=79459596.933 WR=64% | Trades= 2350 Wins=1513 | TP0.9/SL1.5   | {'f': 16.0, 'ss': 30.0, 'sig': 9.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=474779872.655 WR=66% | Trades= 1246 Wins= 824 | TP0.6/SL1.1   | {'p': 30.0}
+    MACD         mome long  | Sharpe=172823869.769 WR=29% | Trades=  903 Wins= 262 | No TP/SL      | {'f': 12.0, 'ss': 40.0, 'sig': 11.0}
+    ADX          mome long  | Sharpe=1139506178.356 WR=65% | Trades=   55 Wins=  36 | TP1.2/SL1.5   | {'p': 12.0}
+    KST          mome short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'r1': 20.0, 'r2': 15.0, 'r3': 15.0, 'r4': 20.0}
+    DPO          mome short | Sharpe=  5.410 WR=69% | Trades=13318 Wins=9229 | TP0.2/SL1.5   | {'p': 35.0}
+    Fisher       mome short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'p': 30.0}
+    Supertrend   mean short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'p': 16.0, 'm': 15.0}
+    Chandelier   mean short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'p': 40.0}
+    ATR          mean short | Sharpe=46770386.706 WR=48% | Trades= 4595 Wins=2187 | TP1.2/SL1.5   | {'p': 15.0}
+    Momentum     mean long  | Sharpe=3698405.423 WR=54% | Trades= 6231 Wins=3346 | TP0.3/SL1.3   | {'p': 15.0}
+    WilliamsR    mome short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'p': 10.0}
+    AO           mean long  | Sharpe=19859832.580 WR=38% | Trades= 4627 Wins=1749 | TP1.2/SL0.4   | {'fast': 15.0, 'slow': 25.0}
+    BB_PctB      mome short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'p': 10.0, 'n': 1.0}
+    VWAP         mean short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'p': 26.0}
+    DonchianBO   mome short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'p': 50.0}
+    TTMSqueeze   mome short | Sharpe=318038919.921 WR=41% | Trades= 1815 Wins= 739 | No TP/SL      | {'bb_p': 25.0, 'bb_n': 25.0, 'kc_p': 10.0, 'kc_n': 25.0}
+    ParabolicSAR mean short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'p': 4.0}
+    OBV          mome short | Sharpe=113929261.900 WR=74% | Trades= 2740 Wins=2039 | TP0.6/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=597734330.558 WR=75% | Trades=   36 Wins=  27 | TP0.6/SL0.8   | {'ap': 14.0, 'ch': 12.0}
+    QQE          mome short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'rsi_p': 10.0, 'sf': 5.0, 'qqe_m': 2.0}
+    AroonOsc     mean long  | Sharpe=376520093.645 WR=38% | Trades=  990 Wins= 371 | No TP/SL      | {'p': 35.0}
+    MFI          mome long  | Sharpe=222685670.871 WR=57% | Trades=  401 Wins= 228 | TP0.7/SL1.4   | {'p': 20.0}
+    CMF          mome short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'p': 20.0}
+    Vortex       mome short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'p': 30.0}
+    StochRSI     mean long  | Sharpe=42355875.378 WR=68% | Trades= 3236 Wins=2184 | TP0.2/SL1.5   | {'p': 15.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'r1': 8.0, 'r2': 13.0, 'ema': 14.0}
+    TRIX         mome short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'p': 10.0, 'sig': 5.0}
+    UltimateOsc  mean long  | Sharpe=119787098.807 WR=61% | Trades= 1639 Wins=1005 | TP0.3/SL0.5   | {'p1': 8.0, 'p2': 15.0, 'p3': 25.0}
+    PPO          mome short | Sharpe=74246880.836 WR=73% | Trades= 3044 Wins=2213 | TP0.6/SL1.5   | {'f': 12.0, 'ss': 20.0, 'sig': 9.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=560022401.144 WR=54% | Trades=  889 Wins= 477 | TP1.5/SL0.9   | {'p': 30.0}
+    MACD         mean long  | Sharpe=173382835.473 WR=53% | Trades= 1495 Wins= 789 | TP1.4/SL1.1   | {'f': 16.0, 'ss': 35.0, 'sig': 11.0}
+    ADX          mome long  | Sharpe=2453546121.152 WR=50% | Trades=   10 Wins=   5 | No TP/SL      | {'p': 12.0}
+    KST          mome short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'r1': 20.0, 'r2': 15.0, 'r3': 15.0, 'r4': 40.0}
+    DPO          mean long  | Sharpe=3140593.124 WR=38% | Trades= 6313 Wins=2418 | TP0.6/SL1.2   | {'p': 20.0}
+    Fisher       mome short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'p': 15.0}
+    Supertrend   mean short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'p': 12.0, 'm': 30.0}
+    Chandelier   mean short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'p': 30.0}
+    ATR          mean short | Sharpe=90860903.165 WR=66% | Trades= 4051 Wins=2666 | TP0.7/SL1.3   | {'p': 30.0}
+    Momentum     mome long  | Sharpe=71763783.133 WR=30% | Trades= 2517 Wins= 753 | No TP/SL      | {'p': 25.0}
+    WilliamsR    mome short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'p': 5.0}
+    AO           mome long  | Sharpe=126074799.783 WR=31% | Trades= 1364 Wins= 423 | No TP/SL      | {'fast': 3.0, 'slow': 35.0}
+    BB_PctB      mome short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'p': 50.0, 'n': 4.0}
+    VWAP         mean short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'p': 6.0}
+    DonchianBO   mome short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'p': 50.0}
+    TTMSqueeze   mome long  | Sharpe=112466337.049 WR=50% | Trades= 1105 Wins= 555 | TP0.6/SL0.7   | {'bb_p': 20.0, 'bb_n': 20.0, 'kc_p': 15.0, 'kc_n': 25.0}
+    ParabolicSAR mean short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'p': 1.0}
+    OBV          mean short | Sharpe=203714480.791 WR=67% | Trades=  301 Wins= 203 | TP0.7/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=188308032.292 WR=56% | Trades=  140 Wins=  78 | TP0.4/SL1.5   | {'ap': 17.0, 'ch': 9.0}
+    QQE          mome short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'rsi_p': 5.0, 'sf': 5.0, 'qqe_m': 1.0}
+    AroonOsc     mean long  | Sharpe=505325661.406 WR=41% | Trades=  740 Wins= 303 | No TP/SL      | {'p': 40.0}
+    MFI          mean long  | Sharpe=840532367.869 WR=65% | Trades=   66 Wins=  43 | TP1.5/SL1.4   | {'p': 30.0}
+    CMF          mome short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'p': 15.0}
+    Vortex       mome short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'p': 25.0}
+    StochRSI     mome long  | Sharpe=328537470.019 WR=40% | Trades= 1084 Wins= 439 | No TP/SL      | {'p': 21.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'r1': 12.0, 'r2': 13.0, 'ema': 14.0}
+    TRIX         mome short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'p': 20.0, 'sig': 13.0}
+    UltimateOsc  mome long  | Sharpe=1335198112.998 WR=43% | Trades=   21 Wins=   9 | No TP/SL      | {'p1': 11.0, 'p2': 24.0, 'p3': 50.0}
+    PPO          mome short | Sharpe=103951693.900 WR=72% | Trades= 2547 Wins=1821 | TP0.7/SL1.5   | {'f': 20.0, 'ss': 20.0, 'sig': 9.0}
+
+BTC done in 20674s
+
+============================================================
+ETH
+
+  ── 3m (43201 bars, 426 windows) ──
+    RSI          mean long  | Sharpe=583049283.762 WR=58% | Trades= 1075 Wins= 624 | TP1.4/SL1.3   | {'p': 30.0}
+    MACD         mean short | Sharpe=399671931.488 WR=77% | Trades=  104 Wins=  80 | TP0.5/SL1.4   | {'f': 8.0, 'ss': 25.0, 'sig': 5.0}
+    ADX          mome long  | Sharpe=743582014.102 WR=50% | Trades=   19 Wins=  10 | TP0.7/SL0.5   | {'p': 17.0}
+    KST          mome short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'r1': 5.0, 'r2': 15.0, 'r3': 20.0, 'r4': 35.0}
+    DPO          mean short | Sharpe=419646342.126 WR=77% | Trades=   68 Wins=  53 | TP0.2/SL1.2   | {'p': 20.0}
+    Fisher       mome short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'p': 25.0}
+    Supertrend   mean short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'p': 19.0, 'm': 30.0}
+    Chandelier   mean short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'p': 20.0}
+    ATR          mean short | Sharpe=761251359.570 WR=100% | Trades=   20 Wins=  20 | TP0.4/SL1.2   | {'p': 10.0}
+    Momentum     mome long  | Sharpe=2053397278.020 WR=67% | Trades=   24 Wins=  16 | No TP/SL      | {'p': 5.0}
+    WilliamsR    mome short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'p': 20.0}
+    AO           mome long  | Sharpe=989683819.196 WR=78% | Trades=   52 Wins=  41 | TP0.6/SL1.5   | {'fast': 3.0, 'slow': 40.0}
+    BB_PctB      mome short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'p': 10.0, 'n': 2.0}
+    VWAP         mean short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'p': 11.0}
+    DonchianBO   mome short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'p': 10.0}
+    TTMSqueeze   mome short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'bb_p': 10.0, 'bb_n': 20.0, 'kc_p': 10.0, 'kc_n': 20.0}
+    ParabolicSAR mean short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'p': 1.0}
+    OBV          mean short | Sharpe=198793985.375 WR=64% | Trades=  648 Wins= 416 | TP0.7/SL1.5   | {}
+    WaveTrend    mome long  | Sharpe=1367453193.165 WR=100% | Trades=   12 Wins=  12 | TP1.5/SL0.6   | {'ap': 20.0, 'ch': 9.0}
+    QQE          mome short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'rsi_p': 15.0, 'sf': 5.0, 'qqe_m': 3.0}
+    AroonOsc     mean long  | Sharpe=448845617.083 WR=40% | Trades= 1728 Wins= 695 | No TP/SL      | {'p': 40.0}
+    MFI          mean long  | Sharpe=109495208.762 WR=49% | Trades=  256 Wins= 126 | No TP/SL      | {'p': 30.0}
+    CMF          mome short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'p': 10.0}
+    Vortex       mome short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'p': 10.0}
+    StochRSI     mean long  | Sharpe=19655377.109 WR=59% | Trades= 5101 Wins=3004 | TP0.3/SL1.3   | {'p': 21.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'r1': 12.0, 'r2': 13.0, 'ema': 11.0}
+    TRIX         mome short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'p': 10.0, 'sig': 13.0}
+    UltimateOsc  mean long  | Sharpe=307719269.379 WR=59% | Trades=  179 Wins= 105 | TP0.9/SL0.7   | {'p1': 14.0, 'p2': 21.0, 'p3': 45.0}
+    PPO          mome short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'f': 8.0, 'ss': 30.0, 'sig': 7.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=646609294.170 WR=60% | Trades=  686 Wins= 412 | TP1.1/SL1.5   | {'p': 30.0}
+    MACD         mean short | Sharpe=927830231.140 WR=69% | Trades=   36 Wins=  25 | TP0.6/SL0.6   | {'f': 12.0, 'ss': 25.0, 'sig': 13.0}
+    ADX          mome long  | Sharpe=3140524272.426 WR=100% | Trades=   12 Wins=  12 | TP1.4/SL1.0   | {'p': 22.0}
+    KST          mome short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'r1': 20.0, 'r2': 25.0, 'r3': 30.0, 'r4': 30.0}
+    DPO          mean short | Sharpe=883329351.499 WR=58% | Trades=   32 Wins=  19 | TP1.5/SL0.8   | {'p': 10.0}
+    Fisher       mome short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'p': 30.0}
+    Supertrend   mean short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'p': 8.0, 'm': 40.0}
+    Chandelier   mean short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'p': 15.0}
+    ATR          mean short | Sharpe=390972819.144 WR=33% | Trades=   52 Wins=  17 | TP1.0/SL1.1   | {'p': 10.0}
+    Momentum     mome long  | Sharpe=879938836.412 WR=50% | Trades=   68 Wins=  34 | TP1.5/SL0.2   | {'p': 5.0}
+    WilliamsR    mome short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'p': 10.0}
+    AO           mome long  | Sharpe=228318453.235 WR=67% | Trades=   52 Wins=  35 | TP0.2/SL1.1   | {'fast': 9.0, 'slow': 40.0}
+    BB_PctB      mome short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'p': 15.0, 'n': 1.0}
+    VWAP         mean short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'p': 26.0}
+    DonchianBO   mome short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'p': 10.0}
+    TTMSqueeze   mome short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'bb_p': 30.0, 'bb_n': 20.0, 'kc_p': 25.0, 'kc_n': 25.0}
+    ParabolicSAR mean short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'p': 2.0}
+    OBV          mean short | Sharpe=158495510.774 WR=88% | Trades=  809 Wins= 709 | TP0.3/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=816463783.618 WR=82% | Trades=   24 Wins=  20 | No TP/SL      | {'ap': 8.0, 'ch': 12.0}
+    QQE          mome short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'rsi_p': 15.0, 'sf': 7.0, 'qqe_m': 4.0}
+    AroonOsc     mean long  | Sharpe=257677797.962 WR=38% | Trades= 1370 Wins= 527 | No TP/SL      | {'p': 25.0}
+    MFI          mome long  | Sharpe=315500969.590 WR=51% | Trades=  365 Wins= 186 | No TP/SL      | {'p': 30.0}
+    CMF          mome short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'p': 40.0}
+    Vortex       mome short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'p': 20.0}
+    StochRSI     mean long  | Sharpe=64558412.112 WR=62% | Trades= 2785 Wins=1724 | TP0.4/SL1.5   | {'p': 19.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'r1': 14.0, 'r2': 19.0, 'ema': 8.0}
+    TRIX         mome short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'p': 25.0, 'sig': 7.0}
+    UltimateOsc  mean long  | Sharpe=1264289448.651 WR=60% | Trades=   42 Wins=  25 | No TP/SL      | {'p1': 14.0, 'p2': 18.0, 'p3': 45.0}
+    PPO          mome short | Sharpe=54890487.325 WR=64% | Trades= 3781 Wins=2408 | TP0.9/SL1.4   | {'f': 16.0, 'ss': 35.0, 'sig': 5.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=820270502.178 WR=61% | Trades=  671 Wins= 407 | TP1.1/SL1.4   | {'p': 25.0}
+    MACD         mean short | Sharpe=149265152.530 WR=73% | Trades=  805 Wins= 588 | TP0.4/SL1.5   | {'f': 8.0, 'ss': 40.0, 'sig': 5.0}
+    ADX          mome long  | Sharpe=3875013218.308 WR=100% | Trades=   10 Wins=  10 | No TP/SL      | {'p': 17.0}
+    KST          mean long  | Sharpe=59398282.672 WR=42% | Trades= 3130 Wins=1330 | TP1.5/SL1.0   | {'r1': 15.0, 'r2': 10.0, 'r3': 20.0, 'r4': 25.0}
+    DPO          mome long  | Sharpe=2180182958.315 WR=70% | Trades=   11 Wins=   8 | No TP/SL      | {'p': 40.0}
+    Fisher       mean long  | Sharpe=59398282.661 WR=42% | Trades= 3142 Wins=1332 | TP1.5/SL1.0   | {'p': 30.0}
+    Supertrend   mome long  | Sharpe=59398282.661 WR=42% | Trades= 3142 Wins=1332 | TP1.5/SL1.0   | {'p': 18.0, 'm': 40.0}
+    Chandelier   mome long  | Sharpe=59398282.661 WR=42% | Trades= 3142 Wins=1332 | TP1.5/SL1.0   | {'p': 35.0}
+    ATR          mean short | Sharpe=475724330.270 WR=78% | Trades=  160 Wins= 124 | TP0.8/SL1.4   | {'p': 5.0}
+    Momentum     mome long  | Sharpe=661611422.804 WR=54% | Trades=   76 Wins=  41 | No TP/SL      | {'p': 10.0}
+    WilliamsR    mean long  | Sharpe=59398282.661 WR=42% | Trades= 3142 Wins=1332 | TP1.5/SL1.0   | {'p': 10.0}
+    AO           mome long  | Sharpe=784987307.382 WR=100% | Trades=   12 Wins=  12 | TP0.3/SL0.2   | {'fast': 12.0, 'slow': 30.0}
+    BB_PctB      mean long  | Sharpe=59398282.661 WR=42% | Trades= 3142 Wins=1332 | TP1.5/SL1.0   | {'p': 20.0, 'n': 2.0}
+    VWAP         mome long  | Sharpe=59398282.661 WR=42% | Trades= 3142 Wins=1332 | TP1.5/SL1.0   | {'p': 26.0}
+    DonchianBO   mean long  | Sharpe=59398282.661 WR=42% | Trades= 3142 Wins=1332 | TP1.5/SL1.0   | {'p': 20.0}
+    TTMSqueeze   mean long  | Sharpe=59398282.661 WR=42% | Trades= 3142 Wins=1332 | TP1.5/SL1.0   | {'bb_p': 30.0, 'bb_n': 15.0, 'kc_p': 10.0, 'kc_n': 20.0}
+    ParabolicSAR mome long  | Sharpe=59398282.661 WR=42% | Trades= 3142 Wins=1332 | TP1.5/SL1.0   | {'p': 5.0}
+    OBV          mean short | Sharpe=368310079.588 WR=65% | Trades=  145 Wins=  94 | TP1.2/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=1163541646.085 WR=100% | Trades=   12 Wins=  12 | TP0.6/SL0.7   | {'ap': 11.0, 'ch': 15.0}
+    QQE          mean short | Sharpe=352714980.613 WR=56% | Trades=   50 Wins=  28 | TP1.0/SL1.3   | {'rsi_p': 5.0, 'sf': 3.0, 'qqe_m': 2.0}
+    AroonOsc     mean long  | Sharpe=862418221.706 WR=41% | Trades=  930 Wins= 379 | No TP/SL      | {'p': 25.0}
+    MFI          mome long  | Sharpe=289536246.848 WR=56% | Trades=  371 Wins= 209 | TP1.0/SL1.5   | {'p': 30.0}
+    CMF          mean long  | Sharpe=59398282.661 WR=42% | Trades= 3142 Wins=1332 | TP1.5/SL1.0   | {'p': 35.0}
+    Vortex       mean long  | Sharpe=59398282.661 WR=42% | Trades= 3142 Wins=1332 | TP1.5/SL1.0   | {'p': 40.0}
+    StochRSI     mean long  | Sharpe=208217399.710 WR=69% | Trades= 2377 Wins=1643 | TP0.3/SL1.4   | {'p': 7.0, 'smooth': 9.0}
+    Coppock      mean long  | Sharpe=59398282.661 WR=42% | Trades= 3142 Wins=1332 | TP1.5/SL1.0   | {'r1': 14.0, 'r2': 16.0, 'ema': 8.0}
+    TRIX         mean long  | Sharpe=59398282.661 WR=42% | Trades= 3142 Wins=1332 | TP1.5/SL1.0   | {'p': 10.0, 'sig': 9.0}
+    UltimateOsc  mean long  | Sharpe=1654034587.469 WR=85% | Trades=   37 Wins=  32 | TP1.2/SL1.5   | {'p1': 11.0, 'p2': 24.0, 'p3': 45.0}
+    PPO          mean long  | Sharpe=59398282.661 WR=42% | Trades= 3142 Wins=1332 | TP1.5/SL1.0   | {'f': 16.0, 'ss': 20.0, 'sig': 11.0}
+
+ETH done in 20614s
+
+============================================================
+SOL
+
+  ── 3m (43200 bars, 426 windows) ──
+    RSI          mean long  | Sharpe=528020215.798 WR=58% | Trades= 1082 Wins= 623 | TP1.1/SL1.5   | {'p': 30.0}
+    MACD         mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'f': 16.0, 'ss': 20.0, 'sig': 11.0}
+    ADX          mome long  | Sharpe=933362609.563 WR=67% | Trades=   56 Wins=  38 | TP1.1/SL0.9   | {'p': 12.0}
+    KST          mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'r1': 5.0, 'r2': 10.0, 'r3': 30.0, 'r4': 35.0}
+    DPO          mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'p': 40.0}
+    Fisher       mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'p': 30.0}
+    Supertrend   mean short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'p': 19.0, 'm': 35.0}
+    Chandelier   mome short | Sharpe=414681992.910 WR=83% | Trades=   48 Wins=  40 | No TP/SL      | {'p': 30.0}
+    ATR          mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'p': 30.0}
+    Momentum     mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'p': 10.0}
+    WilliamsR    mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'p': 10.0}
+    AO           mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'fast': 3.0, 'slow': 25.0}
+    BB_PctB      mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'p': 35.0, 'n': 2.0}
+    VWAP         mean short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'p': 11.0}
+    DonchianBO   mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'p': 20.0}
+    TTMSqueeze   mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'bb_p': 15.0, 'bb_n': 30.0, 'kc_p': 15.0, 'kc_n': 20.0}
+    ParabolicSAR mean short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'p': 1.0}
+    OBV          mean short | Sharpe=165068397.769 WR=70% | Trades=  450 Wins= 317 | TP0.7/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=73674567.072 WR=38% | Trades=   92 Wins=  35 | TP0.2/SL1.4   | {'ap': 5.0, 'ch': 9.0}
+    QQE          mean short | Sharpe=125144861.677 WR=68% | Trades=  556 Wins= 377 | TP0.2/SL1.4   | {'rsi_p': 15.0, 'sf': 3.0, 'qqe_m': 5.0}
+    AroonOsc     mean long  | Sharpe=404574524.346 WR=36% | Trades= 1990 Wins= 726 | No TP/SL      | {'p': 35.0}
+    MFI          mome long  | Sharpe=226238788.934 WR=54% | Trades=  896 Wins= 482 | TP1.2/SL1.5   | {'p': 20.0}
+    CMF          mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'p': 30.0}
+    Vortex       mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'p': 25.0}
+    StochRSI     mean long  | Sharpe=27026143.907 WR=63% | Trades= 5685 Wins=3570 | TP0.3/SL1.5   | {'p': 21.0, 'smooth': 7.0}
+    Coppock      mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'r1': 10.0, 'r2': 13.0, 'ema': 11.0}
+    TRIX         mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'p': 15.0, 'sig': 15.0}
+    UltimateOsc  mean long  | Sharpe=282559973.733 WR=72% | Trades=  345 Wins= 247 | TP0.4/SL0.6   | {'p1': 11.0, 'p2': 21.0, 'p3': 45.0}
+    PPO          mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'f': 8.0, 'ss': 40.0, 'sig': 15.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=679566801.245 WR=57% | Trades= 1086 Wins= 616 | TP1.3/SL1.5   | {'p': 30.0}
+    MACD         mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'f': 16.0, 'ss': 20.0, 'sig': 7.0}
+    ADX          mean short | Sharpe=59663133.646 WR=40% | Trades= 5117 Wins=2031 | No TP/SL      | {'p': 27.0}
+    KST          mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'r1': 10.0, 'r2': 20.0, 'r3': 20.0, 'r4': 35.0}
+    DPO          mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'p': 30.0}
+    Fisher       mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'p': 30.0}
+    Supertrend   mean short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'p': 7.0, 'm': 15.0}
+    Chandelier   mean short | Sharpe=15147878.587 WR=71% | Trades= 5586 Wins=3983 | TP0.6/SL1.4   | {'p': 25.0}
+    ATR          mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'p': 15.0}
+    Momentum     mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'p': 30.0}
+    WilliamsR    mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'p': 15.0}
+    AO           mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'fast': 6.0, 'slow': 40.0}
+    BB_PctB      mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'p': 30.0, 'n': 1.0}
+    VWAP         mean short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'p': 11.0}
+    DonchianBO   mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'p': 60.0}
+    TTMSqueeze   mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'bb_p': 15.0, 'bb_n': 25.0, 'kc_p': 20.0, 'kc_n': 10.0}
+    ParabolicSAR mome long  | Sharpe=18648002.914 WR=33% | Trades= 5219 Wins=1738 | TP1.5/SL0.6   | {'p': 4.0}
+    OBV          mean short | Sharpe=700425882.066 WR=47% | Trades=  110 Wins=  51 | No TP/SL      | {}
+    WaveTrend    mean short | Sharpe=537552565.072 WR=88% | Trades=   15 Wins=  13 | TP0.4/SL1.0   | {'ap': 14.0, 'ch': 15.0}
+    QQE          mean short | Sharpe=463114727.032 WR=51% | Trades=   76 Wins=  39 | TP0.8/SL0.9   | {'rsi_p': 10.0, 'sf': 7.0, 'qqe_m': 5.0}
+    AroonOsc     mean long  | Sharpe=982292458.838 WR=44% | Trades=  836 Wins= 366 | No TP/SL      | {'p': 40.0}
+    MFI          mome long  | Sharpe=343940319.448 WR=51% | Trades=  114 Wins=  58 | No TP/SL      | {'p': 30.0}
+    CMF          mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'p': 40.0}
+    Vortex       mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'p': 25.0}
+    StochRSI     mean long  | Sharpe=121047056.846 WR=64% | Trades= 3008 Wins=1928 | TP0.4/SL1.5   | {'p': 19.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'r1': 10.0, 'r2': 10.0, 'ema': 14.0}
+    TRIX         mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'p': 15.0, 'sig': 11.0}
+    UltimateOsc  mome long  | Sharpe=2502911997.558 WR=83% | Trades=   24 Wins=  20 | TP1.5/SL1.0   | {'p1': 14.0, 'p2': 27.0, 'p3': 35.0}
+    PPO          mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'f': 16.0, 'ss': 30.0, 'sig': 13.0}
+
+  ── 9m (14400 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=762846851.604 WR=58% | Trades= 1216 Wins= 703 | TP1.3/SL1.2   | {'p': 25.0}
+    MACD         mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'f': 16.0, 'ss': 30.0, 'sig': 11.0}
+    ADX          mome long  | Sharpe=1689225719.581 WR=80% | Trades=   24 Wins=  19 | TP1.5/SL1.1   | {'p': 17.0}
+    KST          mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'r1': 5.0, 'r2': 10.0, 'r3': 20.0, 'r4': 20.0}
+    DPO          mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'p': 20.0}
+    Fisher       mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'p': 25.0}
+    Supertrend   mean short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'p': 20.0, 'm': 35.0}
+    Chandelier   mean short | Sharpe=52267035.044 WR=66% | Trades= 4894 Wins=3255 | TP0.7/SL1.3   | {'p': 40.0}
+    ATR          mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'p': 30.0}
+    Momentum     mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'p': 15.0}
+    WilliamsR    mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'p': 25.0}
+    AO           mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'fast': 15.0, 'slow': 25.0}
+    BB_PctB      mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'p': 30.0, 'n': 2.0}
+    VWAP         mean short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'p': 1.0}
+    DonchianBO   mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'p': 30.0}
+    TTMSqueeze   mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'bb_p': 15.0, 'bb_n': 15.0, 'kc_p': 15.0, 'kc_n': 20.0}
+    ParabolicSAR mean short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'p': 3.0}
+    OBV          mean short | Sharpe=833176355.679 WR=47% | Trades=  106 Wins=  50 | No TP/SL      | {}
+    WaveTrend    mean short | Sharpe=74021921.309 WR=55% | Trades= 1243 Wins= 677 | TP0.3/SL0.9   | {'ap': 11.0, 'ch': 6.0}
+    QQE          mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'rsi_p': 15.0, 'sf': 7.0, 'qqe_m': 5.0}
+    AroonOsc     mean long  | Sharpe=887166123.584 WR=42% | Trades=  893 Wins= 375 | No TP/SL      | {'p': 25.0}
+    MFI          mome long  | Sharpe=339230051.014 WR=60% | Trades= 1229 Wins= 732 | TP0.6/SL1.4   | {'p': 15.0}
+    CMF          mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'p': 20.0}
+    Vortex       mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'p': 25.0}
+    StochRSI     mome long  | Sharpe=197952888.479 WR=39% | Trades= 1267 Wins= 499 | No TP/SL      | {'p': 19.0, 'smooth': 7.0}
+    Coppock      mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'r1': 12.0, 'r2': 16.0, 'ema': 11.0}
+    TRIX         mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'p': 20.0, 'sig': 15.0}
+    UltimateOsc  mome long  | Sharpe=3997000206.825 WR=100% | Trades=   12 Wins=  12 | TP1.2/SL1.0   | {'p1': 14.0, 'p2': 27.0, 'p3': 45.0}
+    PPO          mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'f': 20.0, 'ss': 40.0, 'sig': 5.0}
+
+SOL done in 20617s
+
+============================================================
+TAO
+
+  ── 3m (43201 bars, 426 windows) ──
+    RSI          mean long  | Sharpe=957429714.309 WR=70% | Trades= 1652 Wins=1160 | TP0.9/SL1.5   | {'p': 25.0}
+    MACD         mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'f': 8.0, 'ss': 35.0, 'sig': 9.0}
+    ADX          mome long  | Sharpe=400142262.130 WR=50% | Trades=  360 Wins= 179 | No TP/SL      | {'p': 7.0}
+    KST          mome short | Sharpe=147225336.617 WR=46% | Trades=  438 Wins= 201 | No TP/SL      | {'r1': 15.0, 'r2': 15.0, 'r3': 20.0, 'r4': 25.0}
+    DPO          mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'p': 10.0}
+    Fisher       mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'p': 20.0}
+    Supertrend   mean short | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'p': 18.0, 'm': 30.0}
+    Chandelier   mean short | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'p': 20.0}
+    ATR          mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'p': 15.0}
+    Momentum     mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'p': 25.0}
+    WilliamsR    mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'p': 30.0}
+    AO           mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'fast': 3.0, 'slow': 30.0}
+    BB_PctB      mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'p': 40.0, 'n': 1.0}
+    VWAP         mean short | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'p': 26.0}
+    DonchianBO   mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'p': 10.0}
+    TTMSqueeze   mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'bb_p': 15.0, 'bb_n': 15.0, 'kc_p': 10.0, 'kc_n': 25.0}
+    ParabolicSAR mean short | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'p': 5.0}
+    OBV          mean long  | Sharpe=178362457.970 WR=48% | Trades=  473 Wins= 227 | No TP/SL      | {}
+    WaveTrend    mean short | Sharpe=958436126.822 WR=80% | Trades=   20 Wins=  16 | TP1.0/SL1.4   | {'ap': 8.0, 'ch': 12.0}
+    QQE          mome short | Sharpe=118597167.303 WR=47% | Trades=  794 Wins= 373 | No TP/SL      | {'rsi_p': 15.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc     mean long  | Sharpe=929438932.584 WR=42% | Trades= 1677 Wins= 711 | No TP/SL      | {'p': 40.0}
+    MFI          mome long  | Sharpe=511592329.152 WR=48% | Trades=  869 Wins= 416 | No TP/SL      | {'p': 25.0}
+    CMF          mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'p': 20.0}
+    Vortex       mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'p': 20.0}
+    StochRSI     mean long  | Sharpe=46681525.121 WR=71% | Trades= 7635 Wins=5451 | TP0.3/SL1.5   | {'p': 15.0, 'smooth': 9.0}
+    Coppock      mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'r1': 14.0, 'r2': 19.0, 'ema': 11.0}
+    TRIX         mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'p': 20.0, 'sig': 5.0}
+    UltimateOsc  mome long  | Sharpe=1561829175.066 WR=55% | Trades=  105 Wins=  58 | No TP/SL      | {'p1': 14.0, 'p2': 18.0, 'p3': 45.0}
+    PPO          mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'f': 8.0, 'ss': 20.0, 'sig': 15.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=1148944616.168 WR=77% | Trades= 1013 Wins= 782 | TP0.8/SL1.5   | {'p': 25.0}
+    MACD         mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'f': 8.0, 'ss': 40.0, 'sig': 13.0}
+    ADX          mome long  | Sharpe=1094407819.544 WR=81% | Trades=   31 Wins=  25 | TP1.0/SL1.1   | {'p': 12.0}
+    KST          mome short | Sharpe=172042013.345 WR=43% | Trades=  291 Wins= 125 | No TP/SL      | {'r1': 15.0, 'r2': 25.0, 'r3': 30.0, 'r4': 35.0}
+    DPO          mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 15.0}
+    Fisher       mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 30.0}
+    Supertrend   mean short | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 19.0, 'm': 15.0}
+    Chandelier   mean short | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 30.0}
+    ATR          mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 15.0}
+    Momentum     mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 15.0}
+    WilliamsR    mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 25.0}
+    AO           mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'fast': 12.0, 'slow': 35.0}
+    BB_PctB      mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 20.0, 'n': 3.0}
+    VWAP         mean short | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 11.0}
+    DonchianBO   mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 60.0}
+    TTMSqueeze   mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'bb_p': 15.0, 'bb_n': 25.0, 'kc_p': 10.0, 'kc_n': 25.0}
+    ParabolicSAR mean short | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 2.0}
+    OBV          mean long  | Sharpe=222189080.299 WR=45% | Trades=  364 Wins= 163 | No TP/SL      | {}
+    WaveTrend    mean short | Sharpe=388574061.010 WR=38% | Trades=   56 Wins=  21 | TP1.5/SL1.2   | {'ap': 20.0, 'ch': 12.0}
+    QQE          mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'rsi_p': 10.0, 'sf': 7.0, 'qqe_m': 2.0}
+    AroonOsc     mean long  | Sharpe=1914782239.581 WR=42% | Trades=  878 Wins= 365 | No TP/SL      | {'p': 40.0}
+    MFI          mome long  | Sharpe=753394529.774 WR=54% | Trades=  153 Wins=  83 | No TP/SL      | {'p': 25.0}
+    CMF          mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 20.0}
+    Vortex       mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 40.0}
+    StochRSI     mean long  | Sharpe=55148591.292 WR=58% | Trades= 3668 Wins=2124 | TP0.9/SL1.5   | {'p': 21.0, 'smooth': 5.0}
+    Coppock      mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'r1': 10.0, 'r2': 19.0, 'ema': 8.0}
+    TRIX         mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 10.0, 'sig': 13.0}
+    UltimateOsc  mean long  | Sharpe=2897889241.623 WR=61% | Trades=   56 Wins=  34 | No TP/SL      | {'p1': 11.0, 'p2': 24.0, 'p3': 30.0}
+    PPO          mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'f': 8.0, 'ss': 40.0, 'sig': 9.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=1480002678.870 WR=66% | Trades= 1010 Wins= 671 | TP1.5/SL1.4   | {'p': 30.0}
+    MACD         mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'f': 20.0, 'ss': 30.0, 'sig': 11.0}
+    ADX          mome long  | Sharpe=184861381.690 WR=37% | Trades=  221 Wins=  82 | TP1.5/SL0.2   | {'p': 7.0}
+    KST          mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'r1': 10.0, 'r2': 25.0, 'r3': 20.0, 'r4': 25.0}
+    DPO          mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 15.0}
+    Fisher       mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 20.0}
+    Supertrend   mean short | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 18.0, 'm': 35.0}
+    Chandelier   mean short | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 20.0}
+    ATR          mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 20.0}
+    Momentum     mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 10.0}
+    WilliamsR    mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 25.0}
+    AO           mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'fast': 6.0, 'slow': 20.0}
+    BB_PctB      mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 25.0, 'n': 3.0}
+    VWAP         mean short | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 21.0}
+    DonchianBO   mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 50.0}
+    TTMSqueeze   mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'bb_p': 15.0, 'bb_n': 20.0, 'kc_p': 10.0, 'kc_n': 20.0}
+    ParabolicSAR mean short | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 3.0}
+    OBV          mean short | Sharpe=366365464.244 WR=84% | Trades=  711 Wins= 595 | TP0.5/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=2172464350.026 WR=67% | Trades=   12 Wins=   8 | No TP/SL      | {'ap': 14.0, 'ch': 15.0}
+    QQE          mean short | Sharpe=771108154.852 WR=86% | Trades=   28 Wins=  24 | TP0.5/SL0.9   | {'rsi_p': 5.0, 'sf': 7.0, 'qqe_m': 4.0}
+    AroonOsc     mean long  | Sharpe=1955183168.216 WR=42% | Trades=  738 Wins= 308 | No TP/SL      | {'p': 35.0}
+    MFI          mean long  | Sharpe=1555403339.322 WR=53% | Trades=   67 Wins=  35 | No TP/SL      | {'p': 25.0}
+    CMF          mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 35.0}
+    Vortex       mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 35.0}
+    StochRSI     mean long  | Sharpe=275389867.512 WR=61% | Trades= 2458 Wins=1504 | TP0.7/SL1.5   | {'p': 7.0, 'smooth': 9.0}
+    Coppock      mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'r1': 10.0, 'r2': 16.0, 'ema': 5.0}
+    TRIX         mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'p': 25.0, 'sig': 7.0}
+    UltimateOsc  mome long  | Sharpe=2225028479.214 WR=62% | Trades=   38 Wins=  23 | No TP/SL      | {'p1': 14.0, 'p2': 15.0, 'p3': 30.0}
+    PPO          mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'f': 16.0, 'ss': 25.0, 'sig': 11.0}
+
+TAO done in 20727s
+
+============================================================
+XRP
+
+  ── 3m (43200 bars, 426 windows) ──
+    RSI          mean long  | Sharpe=382958764.065 WR=60% | Trades= 1148 Wins= 695 | TP0.8/SL1.1   | {'p': 30.0}
+    MACD         mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'f': 8.0, 'ss': 25.0, 'sig': 13.0}
+    ADX          mome long  | Sharpe=2159811027.120 WR=67% | Trades=   11 Wins=   7 | No TP/SL      | {'p': 17.0}
+    KST          mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'r1': 10.0, 'r2': 10.0, 'r3': 25.0, 'r4': 30.0}
+    DPO          mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'p': 10.0}
+    Fisher       mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'p': 25.0}
+    Supertrend   mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'p': 7.0, 'm': 10.0}
+    Chandelier   mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'p': 35.0}
+    ATR          mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'p': 10.0}
+    Momentum     mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'p': 20.0}
+    WilliamsR    mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'p': 15.0}
+    AO           mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'fast': 3.0, 'slow': 20.0}
+    BB_PctB      mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'p': 15.0, 'n': 1.0}
+    VWAP         mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'p': 26.0}
+    DonchianBO   mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'p': 50.0}
+    TTMSqueeze   mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'bb_p': 30.0, 'bb_n': 25.0, 'kc_p': 25.0, 'kc_n': 25.0}
+    ParabolicSAR mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'p': 5.0}
+    OBV          mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {}
+    WaveTrend    mome long  | Sharpe=120143593.205 WR=38% | Trades=  277 Wins= 105 | TP1.4/SL1.1   | {'ap': 20.0, 'ch': 3.0}
+    QQE          mean short | Sharpe=450812619.412 WR=67% | Trades=   28 Wins=  19 | TP0.4/SL0.2   | {'rsi_p': 20.0, 'sf': 5.0, 'qqe_m': 6.0}
+    AroonOsc     mean long  | Sharpe=195158141.334 WR=35% | Trades= 2567 Wins= 888 | No TP/SL      | {'p': 30.0}
+    MFI          mean long  | Sharpe=170505449.451 WR=67% | Trades= 1735 Wins=1156 | TP0.3/SL1.5   | {'p': 20.0}
+    CMF          mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'p': 40.0}
+    Vortex       mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'p': 35.0}
+    StochRSI     mean long  | Sharpe=1339891.981 WR=65% | Trades= 7403 Wins=4790 | TP0.2/SL1.5   | {'p': 19.0, 'smooth': 5.0}
+    Coppock      mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'r1': 10.0, 'r2': 16.0, 'ema': 11.0}
+    TRIX         mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'p': 25.0, 'sig': 9.0}
+    UltimateOsc  mean long  | Sharpe=187049315.237 WR=69% | Trades= 2153 Wins=1477 | TP0.3/SL1.5   | {'p1': 8.0, 'p2': 24.0, 'p3': 50.0}
+    PPO          mome short | Sharpe=39278615.024 WR=80% | Trades= 7441 Wins=5923 | TP0.4/SL1.5   | {'f': 8.0, 'ss': 35.0, 'sig': 11.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=560916965.085 WR=60% | Trades=  715 Wins= 430 | TP0.9/SL1.2   | {'p': 30.0}
+    MACD         mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'f': 12.0, 'ss': 40.0, 'sig': 5.0}
+    ADX          mome long  | Sharpe=1347558988.585 WR=48% | Trades=   41 Wins=  20 | No TP/SL      | {'p': 12.0}
+    KST          mome short | Sharpe=25317897.403 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'r1': 20.0, 'r2': 20.0, 'r3': 25.0, 'r4': 25.0}
+    DPO          mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'p': 40.0}
+    Fisher       mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'p': 15.0}
+    Supertrend   mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'p': 9.0, 'm': 15.0}
+    Chandelier   mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'p': 30.0}
+    ATR          mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'p': 25.0}
+    Momentum     mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'p': 25.0}
+    WilliamsR    mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'p': 5.0}
+    AO           mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'fast': 3.0, 'slow': 30.0}
+    BB_PctB      mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'p': 20.0, 'n': 1.0}
+    VWAP         mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'p': 16.0}
+    DonchianBO   mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'p': 10.0}
+    TTMSqueeze   mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'bb_p': 15.0, 'bb_n': 20.0, 'kc_p': 20.0, 'kc_n': 20.0}
+    ParabolicSAR mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'p': 4.0}
+    OBV          mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=1437889391.613 WR=100% | Trades=   12 Wins=  12 | TP0.9/SL0.9   | {'ap': 17.0, 'ch': 15.0}
+    QQE          mean short | Sharpe=70640801.434 WR=40% | Trades=  108 Wins=  43 | TP0.6/SL0.4   | {'rsi_p': 10.0, 'sf': 7.0, 'qqe_m': 6.0}
+    AroonOsc     mean long  | Sharpe=421032588.430 WR=36% | Trades= 1084 Wins= 396 | No TP/SL      | {'p': 35.0}
+    MFI          mean long  | Sharpe=363097558.630 WR=67% | Trades=  390 Wins= 260 | TP0.6/SL1.0   | {'p': 20.0}
+    CMF          mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'p': 25.0}
+    Vortex       mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'p': 10.0}
+    StochRSI     mean long  | Sharpe=74279262.969 WR=61% | Trades= 2931 Wins=1794 | TP0.4/SL1.5   | {'p': 17.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'r1': 8.0, 'r2': 19.0, 'ema': 8.0}
+    TRIX         mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'p': 20.0, 'sig': 15.0}
+    UltimateOsc  mome long  | Sharpe=616487792.935 WR=65% | Trades=   87 Wins=  56 | TP0.9/SL1.5   | {'p1': 11.0, 'p2': 27.0, 'p3': 35.0}
+    PPO          mome short | Sharpe=25317897.399 WR=80% | Trades= 6582 Wins=5246 | TP0.4/SL1.5   | {'f': 8.0, 'ss': 30.0, 'sig': 11.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=875988258.207 WR=60% | Trades=  444 Wins= 266 | TP1.3/SL1.5   | {'p': 30.0}
+    MACD         mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'f': 16.0, 'ss': 30.0, 'sig': 11.0}
+    ADX          mome long  | Sharpe=251932329.485 WR=53% | Trades=  193 Wins= 103 | TP0.7/SL1.5   | {'p': 7.0}
+    KST          mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'r1': 5.0, 'r2': 20.0, 'r3': 20.0, 'r4': 30.0}
+    DPO          mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'p': 25.0}
+    Fisher       mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'p': 25.0}
+    Supertrend   mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'p': 18.0, 'm': 15.0}
+    Chandelier   mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'p': 35.0}
+    ATR          mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'p': 15.0}
+    Momentum     mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'p': 10.0}
+    WilliamsR    mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'p': 30.0}
+    AO           mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'fast': 15.0, 'slow': 15.0}
+    BB_PctB      mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'p': 35.0, 'n': 1.0}
+    VWAP         mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'p': 16.0}
+    DonchianBO   mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'p': 30.0}
+    TTMSqueeze   mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'bb_p': 20.0, 'bb_n': 20.0, 'kc_p': 10.0, 'kc_n': 10.0}
+    ParabolicSAR mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'p': 1.0}
+    OBV          mean short | Sharpe=285486223.267 WR=56% | Trades=  181 Wins= 100 | TP0.6/SL1.4   | {}
+    WaveTrend    mean short | Sharpe=1003320111.443 WR=75% | Trades=   16 Wins=  12 | TP0.9/SL1.2   | {'ap': 14.0, 'ch': 15.0}
+    QQE          mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'rsi_p': 10.0, 'sf': 7.0, 'qqe_m': 2.0}
+    AroonOsc     mean long  | Sharpe=744272951.699 WR=39% | Trades=  741 Wins= 289 | No TP/SL      | {'p': 35.0}
+    MFI          mome long  | Sharpe=565245453.161 WR=61% | Trades=  250 Wins= 152 | TP1.3/SL1.5   | {'p': 25.0}
+    CMF          mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'p': 30.0}
+    Vortex       mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'p': 10.0}
+    StochRSI     mean long  | Sharpe=119933970.727 WR=64% | Trades= 2559 Wins=1648 | TP0.4/SL1.5   | {'p': 17.0, 'smooth': 7.0}
+    Coppock      mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'r1': 14.0, 'r2': 19.0, 'ema': 11.0}
+    TRIX         mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'p': 10.0, 'sig': 7.0}
+    UltimateOsc  mean long  | Sharpe=928670905.025 WR=71% | Trades=   31 Wins=  22 | TP1.4/SL1.0   | {'p1': 11.0, 'p2': 24.0, 'p3': 45.0}
+    PPO          mome short | Sharpe=35698870.654 WR=68% | Trades= 3946 Wins=2687 | TP0.7/SL1.5   | {'f': 20.0, 'ss': 25.0, 'sig': 13.0}
+
+XRP done in 20604s
+
+============================================================
+ZEC
+
+  ── 3m (43201 bars, 426 windows) ──
+    RSI          mome long  | Sharpe=917043566.558 WR=38% | Trades= 1247 Wins= 469 | No TP/SL      | {'p': 25.0}
+    MACD         mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'f': 16.0, 'ss': 20.0, 'sig': 11.0}
+    ADX          mome long  | Sharpe=3483108514.395 WR=89% | Trades=   68 Wins=  60 | TP1.3/SL1.5   | {'p': 17.0}
+    KST          mean short | Sharpe=1046647920.048 WR=50% | Trades=   16 Wins=   8 | TP0.8/SL0.2   | {'r1': 5.0, 'r2': 20.0, 'r3': 15.0, 'r4': 20.0}
+    DPO          mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'p': 40.0}
+    Fisher       mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'p': 10.0}
+    Supertrend   mean short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'p': 13.0, 'm': 30.0}
+    Chandelier   mean short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'p': 35.0}
+    ATR          mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'p': 10.0}
+    Momentum     mome short | Sharpe=33572834.060 WR=53% | Trades= 5965 Wins=3173 | TP1.4/SL1.5   | {'p': 30.0}
+    WilliamsR    mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'p': 25.0}
+    AO           mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'fast': 6.0, 'slow': 40.0}
+    BB_PctB      mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'p': 35.0, 'n': 4.0}
+    VWAP         mean short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'p': 21.0}
+    DonchianBO   mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'p': 50.0}
+    TTMSqueeze   mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'bb_p': 25.0, 'bb_n': 30.0, 'kc_p': 15.0, 'kc_n': 20.0}
+    ParabolicSAR mean short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'p': 5.0}
+    OBV          mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=294728923.487 WR=68% | Trades=   76 Wins=  51 | TP0.4/SL1.5   | {'ap': 5.0, 'ch': 9.0}
+    QQE          mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'rsi_p': 5.0, 'sf': 7.0, 'qqe_m': 2.0}
+    AroonOsc     mean long  | Sharpe=955802667.877 WR=39% | Trades= 1762 Wins= 689 | No TP/SL      | {'p': 40.0}
+    MFI          mome long  | Sharpe=291066103.532 WR=55% | Trades= 1477 Wins= 808 | TP0.9/SL1.5   | {'p': 25.0}
+    CMF          mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'p': 20.0}
+    Vortex       mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'p': 40.0}
+    StochRSI     mean long  | Sharpe=21438321.658 WR=76% | Trades=10222 Wins=7810 | TP0.2/SL1.5   | {'p': 15.0, 'smooth': 7.0}
+    Coppock      mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'r1': 14.0, 'r2': 10.0, 'ema': 14.0}
+    TRIX         mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'p': 15.0, 'sig': 13.0}
+    UltimateOsc  mean long  | Sharpe=2097513903.225 WR=58% | Trades=   52 Wins=  30 | No TP/SL      | {'p1': 14.0, 'p2': 24.0, 'p3': 45.0}
+    PPO          mome short | Sharpe=33572834.044 WR=53% | Trades= 5949 Wins=3165 | TP1.4/SL1.5   | {'f': 8.0, 'ss': 20.0, 'sig': 9.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    RSI          mome long  | Sharpe=1238100404.581 WR=39% | Trades=  513 Wins= 200 | No TP/SL      | {'p': 20.0}
+    MACD         mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'f': 20.0, 'ss': 35.0, 'sig': 11.0}
+    ADX          mome long  | Sharpe=6167091864.446 WR=67% | Trades=   10 Wins=   7 | No TP/SL      | {'p': 17.0}
+    KST          mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'r1': 10.0, 'r2': 25.0, 'r3': 15.0, 'r4': 20.0}
+    DPO          mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'p': 35.0}
+    Fisher       mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'p': 15.0}
+    Supertrend   mome long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'p': 13.0, 'm': 10.0}
+    Chandelier   mome long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'p': 25.0}
+    ATR          mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'p': 25.0}
+    Momentum     mean short | Sharpe=1570259356.544 WR=60% | Trades=  108 Wins=  65 | TP1.4/SL1.4   | {'p': 30.0}
+    WilliamsR    mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'p': 25.0}
+    AO           mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'fast': 6.0, 'slow': 30.0}
+    BB_PctB      mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'p': 15.0, 'n': 1.0}
+    VWAP         mome long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'p': 11.0}
+    DonchianBO   mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'p': 60.0}
+    TTMSqueeze   mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'bb_p': 30.0, 'bb_n': 15.0, 'kc_p': 10.0, 'kc_n': 15.0}
+    ParabolicSAR mome long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'p': 2.0}
+    OBV          mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {}
+    WaveTrend    mean short | Sharpe=879705318.157 WR=59% | Trades=   64 Wins=  38 | TP1.4/SL1.0   | {'ap': 20.0, 'ch': 12.0}
+    QQE          mean short | Sharpe=349304391.227 WR=70% | Trades=  228 Wins= 161 | TP0.3/SL1.4   | {'rsi_p': 5.0, 'sf': 9.0, 'qqe_m': 5.0}
+    AroonOsc     mean long  | Sharpe=1329739404.977 WR=40% | Trades= 1044 Wins= 420 | No TP/SL      | {'p': 35.0}
+    MFI          mean long  | Sharpe=403187669.608 WR=59% | Trades= 1750 Wins=1031 | TP0.7/SL1.5   | {'p': 15.0}
+    CMF          mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'p': 35.0}
+    Vortex       mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'p': 35.0}
+    StochRSI     mean long  | Sharpe=109115031.314 WR=62% | Trades= 3789 Wins=2338 | TP0.6/SL1.5   | {'p': 17.0, 'smooth': 9.0}
+    Coppock      mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'r1': 16.0, 'r2': 19.0, 'ema': 8.0}
+    TRIX         mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'p': 15.0, 'sig': 13.0}
+    UltimateOsc  mean long  | Sharpe=2238691614.654 WR=61% | Trades=   49 Wins=  30 | No TP/SL      | {'p1': 11.0, 'p2': 18.0, 'p3': 50.0}
+    PPO          mean long  | Sharpe=30937293.273 WR=51% | Trades= 8436 Wins=4277 | TP1.0/SL1.2   | {'f': 8.0, 'ss': 30.0, 'sig': 11.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=1315313086.917 WR=71% | Trades=  894 Wins= 637 | TP1.1/SL1.5   | {'p': 25.0}
+    MACD         mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'f': 20.0, 'ss': 20.0, 'sig': 5.0}
+    ADX          mome long  | Sharpe=1305670802.601 WR=55% | Trades=   33 Wins=  18 | No TP/SL      | {'p': 12.0}
+    KST          mean short | Sharpe=1570262133.756 WR=75% | Trades=   12 Wins=   9 | TP1.4/SL0.6   | {'r1': 5.0, 'r2': 15.0, 'r3': 30.0, 'r4': 20.0}
+    DPO          mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'p': 10.0}
+    Fisher       mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'p': 10.0}
+    Supertrend   mean short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'p': 19.0, 'm': 20.0}
+    Chandelier   mean short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'p': 20.0}
+    ATR          mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'p': 10.0}
+    Momentum     mean short | Sharpe=844612856.622 WR=51% | Trades=   72 Wins=  37 | TP1.5/SL0.6   | {'p': 20.0}
+    WilliamsR    mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'p': 15.0}
+    AO           mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'fast': 3.0, 'slow': 15.0}
+    BB_PctB      mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'p': 35.0, 'n': 1.0}
+    VWAP         mean short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'p': 16.0}
+    DonchianBO   mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'p': 10.0}
+    TTMSqueeze   mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'bb_p': 25.0, 'bb_n': 25.0, 'kc_p': 10.0, 'kc_n': 15.0}
+    ParabolicSAR mean short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'p': 2.0}
+    OBV          mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {}
+    WaveTrend    mean short | Sharpe=966291073.684 WR=77% | Trades=   52 Wins=  40 | TP0.9/SL1.5   | {'ap': 11.0, 'ch': 12.0}
+    QQE          mean short | Sharpe=379460367.867 WR=100% | Trades=   28 Wins=  28 | TP0.3/SL1.4   | {'rsi_p': 20.0, 'sf': 5.0, 'qqe_m': 6.0}
+    AroonOsc     mean long  | Sharpe=1450814617.470 WR=42% | Trades=  771 Wins= 325 | No TP/SL      | {'p': 30.0}
+    MFI          mome long  | Sharpe=272967827.683 WR=70% | Trades= 1648 Wins=1147 | TP0.4/SL1.5   | {'p': 10.0}
+    CMF          mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'p': 10.0}
+    Vortex       mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'p': 20.0}
+    StochRSI     mome long  | Sharpe=524206950.768 WR=41% | Trades= 1181 Wins= 488 | No TP/SL      | {'p': 21.0, 'smooth': 7.0}
+    Coppock      mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'r1': 8.0, 'r2': 13.0, 'ema': 11.0}
+    TRIX         mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'p': 10.0, 'sig': 7.0}
+    UltimateOsc  mome long  | Sharpe=863085819.173 WR=45% | Trades=  473 Wins= 213 | No TP/SL      | {'p1': 5.0, 'p2': 24.0, 'p3': 35.0}
+    PPO          mome short | Sharpe=51450317.400 WR=58% | Trades= 6457 Wins=3745 | TP1.1/SL1.4   | {'f': 12.0, 'ss': 30.0, 'sig': 5.0}
+
+ZEC done in 20499s
+
+============================================================
+SUI
+
+  ── 3m (43201 bars, 426 windows) ──
+    RSI          mean long  | Sharpe=717353876.329 WR=56% | Trades= 1102 Wins= 622 | TP1.5/SL1.4   | {'p': 30.0}
+    MACD         mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'f': 16.0, 'ss': 35.0, 'sig': 7.0}
+    ADX          mome long  | Sharpe=847253182.131 WR=76% | Trades=   71 Wins=  54 | TP1.1/SL1.5   | {'p': 12.0}
+    KST          mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'r1': 20.0, 'r2': 20.0, 'r3': 25.0, 'r4': 25.0}
+    DPO          mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'p': 30.0}
+    Fisher       mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'p': 30.0}
+    Supertrend   mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'p': 20.0, 'm': 15.0}
+    Chandelier   mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'p': 35.0}
+    ATR          mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'p': 30.0}
+    Momentum     mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'p': 5.0}
+    WilliamsR    mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'p': 25.0}
+    AO           mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'fast': 3.0, 'slow': 25.0}
+    BB_PctB      mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'p': 15.0, 'n': 1.0}
+    VWAP         mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'p': 6.0}
+    DonchianBO   mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'p': 40.0}
+    TTMSqueeze   mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'bb_p': 10.0, 'bb_n': 20.0, 'kc_p': 10.0, 'kc_n': 10.0}
+    ParabolicSAR mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'p': 1.0}
+    OBV          mean short | Sharpe=224258351.932 WR=50% | Trades=  665 Wins= 330 | TP1.0/SL1.0   | {}
+    WaveTrend    mome long  | Sharpe=1048450087.594 WR=75% | Trades=   23 Wins=  17 | TP1.5/SL0.4   | {'ap': 20.0, 'ch': 6.0}
+    QQE          mean short | Sharpe=297588457.201 WR=50% | Trades=   20 Wins=  10 | TP0.4/SL0.3   | {'rsi_p': 20.0, 'sf': 7.0, 'qqe_m': 6.0}
+    AroonOsc     mean long  | Sharpe=473592452.823 WR=34% | Trades= 2001 Wins= 680 | No TP/SL      | {'p': 35.0}
+    MFI          mome long  | Sharpe=286851016.588 WR=50% | Trades=  257 Wins= 130 | No TP/SL      | {'p': 30.0}
+    CMF          mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'p': 25.0}
+    Vortex       mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'p': 15.0}
+    StochRSI     mean long  | Sharpe=28137806.215 WR=72% | Trades= 7147 Wins=5117 | TP0.2/SL1.4   | {'p': 19.0, 'smooth': 9.0}
+    Coppock      mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'r1': 16.0, 'r2': 10.0, 'ema': 14.0}
+    TRIX         mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'p': 15.0, 'sig': 13.0}
+    UltimateOsc  mean long  | Sharpe=371923477.482 WR=76% | Trades= 1181 Wins= 896 | TP0.4/SL1.5   | {'p1': 14.0, 'p2': 18.0, 'p3': 40.0}
+    PPO          mean long  | Sharpe=20765922.674 WR=34% | Trades= 8294 Wins=2861 | TP1.3/SL0.6   | {'f': 8.0, 'ss': 20.0, 'sig': 11.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=797552299.843 WR=66% | Trades= 1283 Wins= 845 | TP1.0/SL1.5   | {'p': 20.0}
+    MACD         mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'f': 12.0, 'ss': 30.0, 'sig': 13.0}
+    ADX          mome long  | Sharpe=2497619281.150 WR=86% | Trades=   21 Wins=  18 | TP1.3/SL1.4   | {'p': 17.0}
+    KST          mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'r1': 20.0, 'r2': 10.0, 'r3': 20.0, 'r4': 25.0}
+    DPO          mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'p': 30.0}
+    Fisher       mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'p': 15.0}
+    Supertrend   mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'p': 17.0, 'm': 35.0}
+    Chandelier   mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'p': 20.0}
+    ATR          mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'p': 25.0}
+    Momentum     mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'p': 30.0}
+    WilliamsR    mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'p': 15.0}
+    AO           mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'fast': 3.0, 'slow': 40.0}
+    BB_PctB      mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'p': 20.0, 'n': 2.0}
+    VWAP         mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'p': 11.0}
+    DonchianBO   mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'p': 20.0}
+    TTMSqueeze   mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'bb_p': 25.0, 'bb_n': 25.0, 'kc_p': 20.0, 'kc_n': 10.0}
+    ParabolicSAR mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'p': 1.0}
+    OBV          mean short | Sharpe=251927340.765 WR=62% | Trades=  427 Wins= 266 | TP1.0/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=1089629767.626 WR=100% | Trades=   16 Wins=  16 | TP0.5/SL1.0   | {'ap': 20.0, 'ch': 15.0}
+    QQE          mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'rsi_p': 20.0, 'sf': 9.0, 'qqe_m': 1.0}
+    AroonOsc     mean long  | Sharpe=827147792.293 WR=38% | Trades=  928 Wins= 352 | No TP/SL      | {'p': 40.0}
+    MFI          mome long  | Sharpe=807695114.498 WR=55% | Trades=  139 Wins=  76 | No TP/SL      | {'p': 30.0}
+    CMF          mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'p': 40.0}
+    Vortex       mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'p': 30.0}
+    StochRSI     mean long  | Sharpe=102389263.352 WR=63% | Trades= 3050 Wins=1912 | TP0.5/SL1.5   | {'p': 21.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'r1': 8.0, 'r2': 13.0, 'ema': 5.0}
+    TRIX         mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'p': 25.0, 'sig': 9.0}
+    UltimateOsc  mean long  | Sharpe=2632066304.440 WR=72% | Trades=   25 Wins=  18 | No TP/SL      | {'p1': 14.0, 'p2': 21.0, 'p3': 25.0}
+    PPO          mome short | Sharpe=31057115.280 WR=69% | Trades= 7802 Wins=5376 | TP0.6/SL1.2   | {'f': 8.0, 'ss': 30.0, 'sig': 9.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=944621068.257 WR=59% | Trades=  745 Wins= 437 | TP1.5/SL1.3   | {'p': 25.0}
+    MACD         mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'f': 16.0, 'ss': 25.0, 'sig': 9.0}
+    ADX          mome long  | Sharpe=404978816.268 WR=46% | Trades=  120 Wins=  55 | No TP/SL      | {'p': 7.0}
+    KST          mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'r1': 15.0, 'r2': 15.0, 'r3': 15.0, 'r4': 35.0}
+    DPO          mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'p': 40.0}
+    Fisher       mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'p': 25.0}
+    Supertrend   mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'p': 7.0, 'm': 25.0}
+    Chandelier   mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'p': 20.0}
+    ATR          mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'p': 30.0}
+    Momentum     mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'p': 15.0}
+    WilliamsR    mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'p': 5.0}
+    AO           mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'fast': 6.0, 'slow': 30.0}
+    BB_PctB      mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'p': 25.0, 'n': 1.0}
+    VWAP         mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'p': 6.0}
+    DonchianBO   mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'p': 60.0}
+    TTMSqueeze   mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'bb_p': 15.0, 'bb_n': 30.0, 'kc_p': 15.0, 'kc_n': 25.0}
+    ParabolicSAR mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'p': 2.0}
+    OBV          mean short | Sharpe=290259710.788 WR=55% | Trades=  111 Wins=  61 | TP1.3/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=762595509.743 WR=20% | Trades=   20 Wins=   4 | No TP/SL      | {'ap': 14.0, 'ch': 15.0}
+    QQE          mean short | Sharpe=523325490.423 WR=100% | Trades=   12 Wins=  12 | TP0.3/SL1.0   | {'rsi_p': 15.0, 'sf': 7.0, 'qqe_m': 6.0}
+    AroonOsc     mean long  | Sharpe=807628697.308 WR=41% | Trades=  724 Wins= 297 | No TP/SL      | {'p': 40.0}
+    MFI          mome long  | Sharpe=721271111.516 WR=75% | Trades=  328 Wins= 245 | TP0.9/SL1.5   | {'p': 20.0}
+    CMF          mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'p': 10.0}
+    Vortex       mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'p': 20.0}
+    StochRSI     mean long  | Sharpe=101632510.496 WR=67% | Trades= 3477 Wins=2333 | TP0.4/SL1.5   | {'p': 21.0, 'smooth': 3.0}
+    Coppock      mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'r1': 16.0, 'r2': 13.0, 'ema': 11.0}
+    TRIX         mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'p': 15.0, 'sig': 5.0}
+    UltimateOsc  mean long  | Sharpe=1082468602.933 WR=92% | Trades=   40 Wins=  37 | TP0.6/SL1.0   | {'p1': 11.0, 'p2': 21.0, 'p3': 45.0}
+    PPO          mome short | Sharpe=31188263.989 WR=54% | Trades= 4532 Wins=2465 | TP1.1/SL1.2   | {'f': 16.0, 'ss': 20.0, 'sig': 7.0}
+
+SUI done in 20497s
+
+============================================================
+WLD
+
+  ── 3m (43201 bars, 426 windows) ──
+    RSI          mean long  | Sharpe=855542804.402 WR=66% | Trades= 1255 Wins= 835 | TP0.9/SL1.5   | {'p': 30.0}
+    MACD         mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'f': 16.0, 'ss': 20.0, 'sig': 9.0}
+    ADX          mome long  | Sharpe=550184930.926 WR=83% | Trades=   27 Wins=  23 | TP0.7/SL1.0   | {'p': 17.0}
+    KST          mean short | Sharpe=618553480.353 WR=56% | Trades=   40 Wins=  22 | TP0.6/SL0.3   | {'r1': 5.0, 'r2': 10.0, 'r3': 20.0, 'r4': 40.0}
+    DPO          mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'p': 40.0}
+    Fisher       mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'p': 20.0}
+    Supertrend   mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'p': 19.0, 'm': 35.0}
+    Chandelier   mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'p': 20.0}
+    ATR          mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'p': 10.0}
+    Momentum     mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'p': 15.0}
+    WilliamsR    mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'p': 20.0}
+    AO           mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'fast': 12.0, 'slow': 25.0}
+    BB_PctB      mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'p': 30.0, 'n': 4.0}
+    VWAP         mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'p': 26.0}
+    DonchianBO   mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'p': 60.0}
+    TTMSqueeze   mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'bb_p': 30.0, 'bb_n': 15.0, 'kc_p': 25.0, 'kc_n': 25.0}
+    ParabolicSAR mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'p': 2.0}
+    OBV          mean short | Sharpe=2252297355.477 WR=71% | Trades=   65 Wins=  46 | TP1.5/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=193844461.223 WR=77% | Trades=  235 Wins= 180 | TP0.2/SL1.3   | {'ap': 11.0, 'ch': 9.0}
+    QQE          mean short | Sharpe=103441336.957 WR=73% | Trades=   51 Wins=  37 | TP0.2/SL0.6   | {'rsi_p': 10.0, 'sf': 5.0, 'qqe_m': 4.0}
+    AroonOsc     mean long  | Sharpe=535764642.072 WR=37% | Trades= 1742 Wins= 645 | No TP/SL      | {'p': 40.0}
+    MFI          mean long  | Sharpe=411153087.029 WR=57% | Trades= 1898 Wins=1078 | TP0.7/SL1.4   | {'p': 20.0}
+    CMF          mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'p': 35.0}
+    Vortex       mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'p': 20.0}
+    StochRSI     mean long  | Sharpe=22778219.243 WR=71% | Trades= 7141 Wins=5070 | TP0.2/SL1.5   | {'p': 7.0, 'smooth': 9.0}
+    Coppock      mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'r1': 16.0, 'r2': 19.0, 'ema': 14.0}
+    TRIX         mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'p': 20.0, 'sig': 15.0}
+    UltimateOsc  mean long  | Sharpe=1398770272.904 WR=57% | Trades=  164 Wins=  94 | No TP/SL      | {'p1': 11.0, 'p2': 24.0, 'p3': 45.0}
+    PPO          mean long  | Sharpe=13431304.023 WR=34% | Trades= 7417 Wins=2507 | TP1.5/SL0.7   | {'f': 16.0, 'ss': 35.0, 'sig': 5.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    RSI          mome long  | Sharpe=653623452.146 WR=35% | Trades=  877 Wins= 307 | No TP/SL      | {'p': 15.0}
+    MACD         mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'f': 16.0, 'ss': 35.0, 'sig': 15.0}
+    ADX          mome long  | Sharpe=4150716080.807 WR=67% | Trades=   11 Wins=   7 | No TP/SL      | {'p': 17.0}
+    KST          mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'r1': 5.0, 'r2': 20.0, 'r3': 15.0, 'r4': 35.0}
+    DPO          mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'p': 30.0}
+    Fisher       mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'p': 25.0}
+    Supertrend   mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'p': 10.0, 'm': 30.0}
+    Chandelier   mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'p': 20.0}
+    ATR          mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'p': 20.0}
+    Momentum     mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'p': 20.0}
+    WilliamsR    mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'p': 5.0}
+    AO           mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'fast': 12.0, 'slow': 35.0}
+    BB_PctB      mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'p': 25.0, 'n': 4.0}
+    VWAP         mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'p': 6.0}
+    DonchianBO   mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'p': 30.0}
+    TTMSqueeze   mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'bb_p': 10.0, 'bb_n': 20.0, 'kc_p': 25.0, 'kc_n': 15.0}
+    ParabolicSAR mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'p': 3.0}
+    OBV          mome short | Sharpe=27574358.440 WR=65% | Trades= 5430 Wins=3540 | TP0.9/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=1074121140.398 WR=57% | Trades=   28 Wins=  16 | TP1.4/SL0.6   | {'ap': 8.0, 'ch': 9.0}
+    QQE          mean short | Sharpe=117019519.539 WR=61% | Trades=  850 Wins= 517 | TP0.3/SL1.1   | {'rsi_p': 10.0, 'sf': 5.0, 'qqe_m': 6.0}
+    AroonOsc     mean long  | Sharpe=1274685043.230 WR=37% | Trades= 1105 Wins= 412 | No TP/SL      | {'p': 35.0}
+    MFI          mean long  | Sharpe=573094696.828 WR=48% | Trades=  157 Wins=  76 | No TP/SL      | {'p': 25.0}
+    CMF          mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'p': 20.0}
+    Vortex       mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'p': 40.0}
+    StochRSI     mean long  | Sharpe=86077865.458 WR=68% | Trades= 3644 Wins=2478 | TP0.4/SL1.5   | {'p': 17.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'r1': 12.0, 'r2': 16.0, 'ema': 8.0}
+    TRIX         mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'p': 20.0, 'sig': 15.0}
+    UltimateOsc  mean long  | Sharpe=508335704.474 WR=71% | Trades=  925 Wins= 654 | TP0.6/SL1.1   | {'p1': 11.0, 'p2': 15.0, 'p3': 30.0}
+    PPO          mome short | Sharpe=27574358.446 WR=65% | Trades= 5438 Wins=3551 | TP0.9/SL1.5   | {'f': 16.0, 'ss': 20.0, 'sig': 11.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=929867328.156 WR=60% | Trades= 1301 Wins= 781 | TP1.2/SL1.4   | {'p': 25.0}
+    MACD         mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'f': 8.0, 'ss': 20.0, 'sig': 7.0}
+    ADX          mome long  | Sharpe=3812124888.427 WR=46% | Trades=   18 Wins=   8 | No TP/SL      | {'p': 12.0}
+    KST          mean short | Sharpe=523325488.576 WR=72% | Trades=   44 Wins=  32 | TP0.3/SL0.2   | {'r1': 15.0, 'r2': 20.0, 'r3': 20.0, 'r4': 30.0}
+    DPO          mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'p': 15.0}
+    Fisher       mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'p': 20.0}
+    Supertrend   mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'p': 20.0, 'm': 15.0}
+    Chandelier   mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'p': 20.0}
+    ATR          mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'p': 5.0}
+    Momentum     mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'p': 15.0}
+    WilliamsR    mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'p': 20.0}
+    AO           mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'fast': 15.0, 'slow': 35.0}
+    BB_PctB      mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'p': 20.0, 'n': 2.0}
+    VWAP         mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'p': 6.0}
+    DonchianBO   mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'p': 30.0}
+    TTMSqueeze   mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'bb_p': 10.0, 'bb_n': 25.0, 'kc_p': 25.0, 'kc_n': 15.0}
+    ParabolicSAR mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'p': 5.0}
+    OBV          mome short | Sharpe=41361524.156 WR=65% | Trades= 4974 Wins=3228 | TP0.9/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=55026550.387 WR=72% | Trades= 2809 Wins=2014 | TP0.3/SL1.5   | {'ap': 8.0, 'ch': 3.0}
+    QQE          mean short | Sharpe=1081188250.625 WR=83% | Trades=   28 Wins=  23 | TP0.6/SL1.4   | {'rsi_p': 10.0, 'sf': 7.0, 'qqe_m': 6.0}
+    AroonOsc     mean long  | Sharpe=1178031034.181 WR=36% | Trades=  967 Wins= 348 | No TP/SL      | {'p': 25.0}
+    MFI          mean long  | Sharpe=365860884.226 WR=58% | Trades= 1432 Wins= 831 | TP0.6/SL1.5   | {'p': 10.0}
+    CMF          mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'p': 15.0}
+    Vortex       mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'p': 20.0}
+    StochRSI     mome long  | Sharpe=515394245.043 WR=38% | Trades= 1197 Wins= 455 | No TP/SL      | {'p': 15.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'r1': 8.0, 'r2': 13.0, 'ema': 5.0}
+    TRIX         mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'p': 10.0, 'sig': 5.0}
+    UltimateOsc  mean long  | Sharpe=1653476518.072 WR=56% | Trades=   23 Wins=  13 | TP1.5/SL1.4   | {'p1': 14.0, 'p2': 24.0, 'p3': 50.0}
+    PPO          mome short | Sharpe=41361524.172 WR=65% | Trades= 5026 Wins=3267 | TP0.9/SL1.5   | {'f': 16.0, 'ss': 30.0, 'sig': 11.0}
+
+WLD done in 20560s
+
+============================================================
+BNB
+
+  ── 3m (43201 bars, 426 windows) ──
+    RSI          mean long  | Sharpe=239721847.909 WR=62% | Trades= 1801 Wins=1118 | TP0.4/SL0.8   | {'p': 25.0}
+    MACD         mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'f': 8.0, 'ss': 30.0, 'sig': 5.0}
+    ADX          mome long  | Sharpe=2452391409.673 WR=100% | Trades=   12 Wins=  12 | TP1.3/SL0.7   | {'p': 17.0}
+    KST          mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'r1': 10.0, 'r2': 15.0, 'r3': 30.0, 'r4': 35.0}
+    DPO          mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'p': 30.0}
+    Fisher       mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'p': 10.0}
+    Supertrend   mean short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'p': 13.0, 'm': 30.0}
+    Chandelier   mean short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'p': 35.0}
+    ATR          mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'p': 25.0}
+    Momentum     mome short | Sharpe=115642644.015 WR=74% | Trades= 3184 Wins=2343 | TP0.6/SL1.5   | {'p': 15.0}
+    WilliamsR    mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'p': 5.0}
+    AO           mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'fast': 9.0, 'slow': 25.0}
+    BB_PctB      mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'p': 45.0, 'n': 2.0}
+    VWAP         mean short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'p': 1.0}
+    DonchianBO   mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'p': 50.0}
+    TTMSqueeze   mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'bb_p': 30.0, 'bb_n': 25.0, 'kc_p': 25.0, 'kc_n': 20.0}
+    ParabolicSAR mean short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'p': 4.0}
+    OBV          mean short | Sharpe=147958535.770 WR=70% | Trades=  433 Wins= 304 | TP0.4/SL1.5   | {}
+    WaveTrend    mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'ap': 5.0, 'ch': 15.0}
+    QQE          mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'rsi_p': 15.0, 'sf': 3.0, 'qqe_m': 2.0}
+    AroonOsc     mean long  | Sharpe=256201862.972 WR=38% | Trades= 2055 Wins= 775 | No TP/SL      | {'p': 30.0}
+    MFI          mean long  | Sharpe=121552581.619 WR=61% | Trades= 1836 Wins=1122 | TP0.3/SL1.5   | {'p': 20.0}
+    CMF          mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'p': 30.0}
+    Vortex       mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'p': 30.0}
+    StochRSI     mean long  | Sharpe=4913845.794 WR=53% | Trades= 5655 Wins=2986 | TP0.3/SL1.1   | {'p': 15.0, 'smooth': 7.0}
+    Coppock      mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'r1': 12.0, 'r2': 10.0, 'ema': 8.0}
+    TRIX         mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'p': 20.0, 'sig': 15.0}
+    UltimateOsc  mean long  | Sharpe=89071324.939 WR=61% | Trades= 1788 Wins=1098 | TP0.3/SL0.5   | {'p1': 14.0, 'p2': 15.0, 'p3': 50.0}
+    PPO          mome short | Sharpe=115642644.010 WR=74% | Trades= 3172 Wins=2335 | TP0.6/SL1.5   | {'f': 16.0, 'ss': 40.0, 'sig': 11.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=551200730.549 WR=64% | Trades=  846 Wins= 541 | TP0.7/SL1.2   | {'p': 25.0}
+    MACD         mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'f': 8.0, 'ss': 25.0, 'sig': 9.0}
+    ADX          mome long  | Sharpe=1217228380.993 WR=64% | Trades=   71 Wins=  46 | TP1.4/SL0.9   | {'p': 12.0}
+    KST          mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'r1': 15.0, 'r2': 10.0, 'r3': 30.0, 'r4': 35.0}
+    DPO          mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'p': 20.0}
+    Fisher       mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'p': 20.0}
+    Supertrend   mean short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'p': 14.0, 'm': 40.0}
+    Chandelier   mean short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'p': 40.0}
+    ATR          mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'p': 20.0}
+    Momentum     mean short | Sharpe=212741415.437 WR=67% | Trades=   16 Wins=  11 | TP0.6/SL0.5   | {'p': 25.0}
+    WilliamsR    mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'p': 5.0}
+    AO           mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'fast': 9.0, 'slow': 35.0}
+    BB_PctB      mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'p': 45.0, 'n': 3.0}
+    VWAP         mean short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'p': 6.0}
+    DonchianBO   mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'p': 50.0}
+    TTMSqueeze   mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'bb_p': 25.0, 'bb_n': 15.0, 'kc_p': 20.0, 'kc_n': 25.0}
+    ParabolicSAR mean short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'p': 4.0}
+    OBV          mean short | Sharpe=563227295.007 WR=74% | Trades=  168 Wins= 124 | TP0.9/SL1.5   | {}
+    WaveTrend    mome short | Sharpe=139174263.043 WR=66% | Trades= 1812 Wins=1187 | TP1.0/SL1.5   | {'ap': 11.0, 'ch': 15.0}
+    QQE          mean short | Sharpe=212053195.190 WR=52% | Trades=   48 Wins=  25 | TP0.5/SL0.9   | {'rsi_p': 15.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc     mome long  | Sharpe=88781543.487 WR=57% | Trades= 2255 Wins=1276 | TP0.4/SL0.9   | {'p': 20.0}
+    MFI          mean long  | Sharpe=127543022.697 WR=64% | Trades=  974 Wins= 619 | TP0.3/SL1.0   | {'p': 20.0}
+    CMF          mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'p': 15.0}
+    Vortex       mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'p': 35.0}
+    StochRSI     mean long  | Sharpe=48406686.071 WR=68% | Trades= 3222 Wins=2181 | TP0.2/SL1.5   | {'p': 13.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'r1': 12.0, 'r2': 13.0, 'ema': 8.0}
+    TRIX         mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'p': 10.0, 'sig': 15.0}
+    UltimateOsc  mean long  | Sharpe=339431666.997 WR=50% | Trades=  127 Wins=  64 | TP1.5/SL1.2   | {'p1': 14.0, 'p2': 21.0, 'p3': 25.0}
+    PPO          mome short | Sharpe=139174262.975 WR=65% | Trades= 1812 Wins=1181 | TP1.0/SL1.5   | {'f': 8.0, 'ss': 30.0, 'sig': 11.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=727211679.540 WR=64% | Trades=  509 Wins= 325 | TP0.9/SL1.3   | {'p': 30.0}
+    MACD         mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'f': 8.0, 'ss': 35.0, 'sig': 15.0}
+    ADX          mome long  | Sharpe=1229822331.305 WR=40% | Trades=   29 Wins=  12 | TP1.5/SL1.5   | {'p': 12.0}
+    KST          mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'r1': 15.0, 'r2': 15.0, 'r3': 25.0, 'r4': 20.0}
+    DPO          mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'p': 25.0}
+    Fisher       mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'p': 30.0}
+    Supertrend   mean short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'p': 19.0, 'm': 30.0}
+    Chandelier   mean short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'p': 30.0}
+    ATR          mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'p': 25.0}
+    Momentum     mean short | Sharpe=1400311060.275 WR=83% | Trades=   24 Wins=  20 | TP0.9/SL0.8   | {'p': 30.0}
+    WilliamsR    mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'p': 25.0}
+    AO           mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'fast': 12.0, 'slow': 40.0}
+    BB_PctB      mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'p': 20.0, 'n': 3.0}
+    VWAP         mean short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'p': 1.0}
+    DonchianBO   mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'p': 60.0}
+    TTMSqueeze   mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'bb_p': 25.0, 'bb_n': 30.0, 'kc_p': 25.0, 'kc_n': 10.0}
+    ParabolicSAR mean short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'p': 1.0}
+    OBV          mean short | Sharpe=583695536.059 WR=61% | Trades=   91 Wins=  55 | TP1.3/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=785895642.388 WR=100% | Trades=   16 Wins=  16 | TP0.3/SL1.3   | {'ap': 8.0, 'ch': 9.0}
+    QQE          mean short | Sharpe=453603717.707 WR=57% | Trades=   28 Wins=  16 | TP0.7/SL0.7   | {'rsi_p': 15.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc     mean long  | Sharpe=505099867.039 WR=44% | Trades=  925 Wins= 402 | No TP/SL      | {'p': 25.0}
+    MFI          mean long  | Sharpe=121909682.123 WR=62% | Trades= 1171 Wins= 723 | TP0.3/SL1.4   | {'p': 15.0}
+    CMF          mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'p': 40.0}
+    Vortex       mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'p': 15.0}
+    StochRSI     mome long  | Sharpe=205710207.379 WR=42% | Trades= 1096 Wins= 459 | No TP/SL      | {'p': 19.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'r1': 12.0, 'r2': 19.0, 'ema': 8.0}
+    TRIX         mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'p': 15.0, 'sig': 7.0}
+    UltimateOsc  mean long  | Sharpe=381458190.088 WR=47% | Trades=   81 Wins=  38 | TP1.4/SL0.2   | {'p1': 14.0, 'p2': 24.0, 'p3': 35.0}
+    PPO          mome short | Sharpe=147537048.810 WR=64% | Trades= 1740 Wins=1117 | TP1.0/SL1.5   | {'f': 8.0, 'ss': 25.0, 'sig': 11.0}
+
+BNB done in 20419s
+
+============================================================
+DOGE
+
+  ── 3m (43201 bars, 426 windows) ──
+    RSI          mean long  | Sharpe=456400497.224 WR=64% | Trades= 2014 Wins=1279 | TP0.7/SL1.3   | {'p': 30.0}
+    MACD         mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'f': 20.0, 'ss': 25.0, 'sig': 7.0}
+    ADX          mome long  | Sharpe=2326284002.071 WR=100% | Trades=   15 Wins=  15 | TP1.5/SL1.4   | {'p': 17.0}
+    KST          mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'r1': 20.0, 'r2': 20.0, 'r3': 15.0, 'r4': 40.0}
+    DPO          mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'p': 40.0}
+    Fisher       mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'p': 25.0}
+    Supertrend   mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'p': 13.0, 'm': 35.0}
+    Chandelier   mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'p': 40.0}
+    ATR          mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'p': 25.0}
+    Momentum     mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'p': 30.0}
+    WilliamsR    mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'p': 30.0}
+    AO           mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'fast': 6.0, 'slow': 20.0}
+    BB_PctB      mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'p': 30.0, 'n': 3.0}
+    VWAP         mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'p': 21.0}
+    DonchianBO   mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'p': 20.0}
+    TTMSqueeze   mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'bb_p': 20.0, 'bb_n': 15.0, 'kc_p': 25.0, 'kc_n': 10.0}
+    ParabolicSAR mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'p': 5.0}
+    OBV          mean short | Sharpe=1126150473.386 WR=62% | Trades=   44 Wins=  28 | TP1.5/SL1.4   | {}
+    WaveTrend    mome long  | Sharpe=1103148715.859 WR=50% | Trades=   15 Wins=   8 | No TP/SL      | {'ap': 17.0, 'ch': 6.0}
+    QQE          mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'rsi_p': 10.0, 'sf': 5.0, 'qqe_m': 1.0}
+    AroonOsc     mean long  | Sharpe=402751257.583 WR=36% | Trades= 2236 Wins= 816 | No TP/SL      | {'p': 30.0}
+    MFI          mome long  | Sharpe=218956846.948 WR=55% | Trades= 2025 Wins=1120 | TP0.5/SL1.5   | {'p': 20.0}
+    CMF          mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'p': 40.0}
+    Vortex       mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'p': 10.0}
+    StochRSI     mean long  | Sharpe=16084114.101 WR=51% | Trades= 5334 Wins=2731 | TP0.8/SL1.1   | {'p': 21.0, 'smooth': 5.0}
+    Coppock      mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'r1': 16.0, 'r2': 16.0, 'ema': 8.0}
+    TRIX         mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'p': 15.0, 'sig': 7.0}
+    UltimateOsc  mean long  | Sharpe=400617114.960 WR=45% | Trades=   82 Wins=  37 | No TP/SL      | {'p1': 11.0, 'p2': 27.0, 'p3': 35.0}
+    PPO          mome short | Sharpe=28242904.073 WR=66% | Trades= 4174 Wins=2746 | TP0.9/SL1.5   | {'f': 12.0, 'ss': 35.0, 'sig': 9.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    RSI          mome long  | Sharpe=942483100.923 WR=39% | Trades=  569 Wins= 222 | No TP/SL      | {'p': 25.0}
+    MACD         mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'f': 8.0, 'ss': 30.0, 'sig': 7.0}
+    ADX          mome long  | Sharpe=1213371397.340 WR=90% | Trades=   24 Wins=  22 | TP1.1/SL1.4   | {'p': 22.0}
+    KST          mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'r1': 20.0, 'r2': 25.0, 'r3': 15.0, 'r4': 40.0}
+    DPO          mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'p': 10.0}
+    Fisher       mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'p': 15.0}
+    Supertrend   mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'p': 19.0, 'm': 35.0}
+    Chandelier   mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'p': 20.0}
+    ATR          mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'p': 25.0}
+    Momentum     mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'p': 25.0}
+    WilliamsR    mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'p': 15.0}
+    AO           mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'fast': 12.0, 'slow': 35.0}
+    BB_PctB      mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'p': 40.0, 'n': 2.0}
+    VWAP         mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'p': 1.0}
+    DonchianBO   mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'p': 50.0}
+    TTMSqueeze   mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'bb_p': 25.0, 'bb_n': 20.0, 'kc_p': 25.0, 'kc_n': 10.0}
+    ParabolicSAR mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'p': 2.0}
+    OBV          mean short | Sharpe=666119885.252 WR=85% | Trades=   40 Wins=  34 | TP0.5/SL0.9   | {}
+    WaveTrend    mean short | Sharpe=329795995.526 WR=76% | Trades=   82 Wins=  62 | TP0.4/SL1.0   | {'ap': 17.0, 'ch': 15.0}
+    QQE          mome short | Sharpe=22443271.007 WR=67% | Trades= 4450 Wins=2977 | TP0.8/SL1.4   | {'rsi_p': 20.0, 'sf': 7.0, 'qqe_m': 6.0}
+    AroonOsc     mean long  | Sharpe=887593908.644 WR=39% | Trades= 1062 Wins= 411 | No TP/SL      | {'p': 35.0}
+    MFI          mome long  | Sharpe=509446543.376 WR=52% | Trades=  193 Wins=  99 | No TP/SL      | {'p': 30.0}
+    CMF          mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'p': 30.0}
+    Vortex       mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'p': 30.0}
+    StochRSI     mean long  | Sharpe=75318116.306 WR=65% | Trades= 3312 Wins=2153 | TP0.4/SL1.5   | {'p': 19.0, 'smooth': 7.0}
+    Coppock      mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'r1': 16.0, 'r2': 10.0, 'ema': 5.0}
+    TRIX         mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'p': 15.0, 'sig': 15.0}
+    UltimateOsc  mean long  | Sharpe=686629488.305 WR=52% | Trades=   51 Wins=  27 | TP1.1/SL1.5   | {'p1': 14.0, 'p2': 21.0, 'p3': 25.0}
+    PPO          mome short | Sharpe=22443271.007 WR=67% | Trades= 4446 Wins=2979 | TP0.8/SL1.4   | {'f': 12.0, 'ss': 25.0, 'sig': 7.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=915187193.914 WR=63% | Trades=  563 Wins= 355 | TP1.1/SL1.2   | {'p': 30.0}
+    MACD         mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'f': 20.0, 'ss': 30.0, 'sig': 15.0}
+    ADX          mome long  | Sharpe=2947362886.673 WR=83% | Trades=   27 Wins=  22 | TP1.5/SL1.5   | {'p': 17.0}
+    KST          mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'r1': 5.0, 'r2': 15.0, 'r3': 30.0, 'r4': 25.0}
+    DPO          mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'p': 20.0}
+    Fisher       mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'p': 20.0}
+    Supertrend   mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'p': 9.0, 'm': 30.0}
+    Chandelier   mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'p': 30.0}
+    ATR          mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'p': 5.0}
+    Momentum     mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'p': 10.0}
+    WilliamsR    mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'p': 30.0}
+    AO           mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'fast': 15.0, 'slow': 30.0}
+    BB_PctB      mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'p': 25.0, 'n': 4.0}
+    VWAP         mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'p': 26.0}
+    DonchianBO   mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'p': 20.0}
+    TTMSqueeze   mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'bb_p': 30.0, 'bb_n': 15.0, 'kc_p': 25.0, 'kc_n': 15.0}
+    ParabolicSAR mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'p': 3.0}
+    OBV          mean short | Sharpe=989683410.127 WR=80% | Trades=   63 Wins=  50 | TP0.6/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=761252652.423 WR=100% | Trades=   12 Wins=  12 | TP0.4/SL0.3   | {'ap': 20.0, 'ch': 15.0}
+    QQE          mome long  | Sharpe=436804959.349 WR=33% | Trades=   11 Wins=   4 | TP1.1/SL0.4   | {'rsi_p': 5.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc     mean long  | Sharpe=1248943913.638 WR=45% | Trades=  712 Wins= 318 | No TP/SL      | {'p': 35.0}
+    MFI          mome long  | Sharpe=561738772.917 WR=60% | Trades=  564 Wins= 336 | TP1.0/SL1.4   | {'p': 25.0}
+    CMF          mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'p': 30.0}
+    Vortex       mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'p': 15.0}
+    StochRSI     mome long  | Sharpe=346992239.240 WR=39% | Trades= 1148 Wins= 444 | No TP/SL      | {'p': 21.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'r1': 10.0, 'r2': 10.0, 'ema': 8.0}
+    TRIX         mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'p': 10.0, 'sig': 15.0}
+    UltimateOsc  mean long  | Sharpe=1751052499.440 WR=90% | Trades=   24 Wins=  22 | TP1.0/SL0.9   | {'p1': 14.0, 'p2': 27.0, 'p3': 30.0}
+    PPO          mome short | Sharpe=55277967.322 WR=71% | Trades= 4337 Wins=3084 | TP0.7/SL1.5   | {'f': 20.0, 'ss': 25.0, 'sig': 11.0}
+
+DOGE done in 20580s
+
+============================================================
+ENA
+
+  ── 3m (43201 bars, 426 windows) ──
+    RSI          mean long  | Sharpe=754863121.282 WR=67% | Trades= 1373 Wins= 916 | TP0.8/SL1.5   | {'p': 30.0}
+    MACD         mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'f': 12.0, 'ss': 20.0, 'sig': 11.0}
+    ADX          mome long  | Sharpe=84865229.132 WR=51% | Trades= 1025 Wins= 525 | TP0.7/SL1.5   | {'p': 7.0}
+    KST          mean short | Sharpe=523324561.216 WR=75% | Trades=   24 Wins=  18 | TP0.3/SL0.2   | {'r1': 15.0, 'r2': 10.0, 'r3': 20.0, 'r4': 20.0}
+    DPO          mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'p': 20.0}
+    Fisher       mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'p': 15.0}
+    Supertrend   mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'p': 9.0, 'm': 25.0}
+    Chandelier   mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'p': 20.0}
+    ATR          mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'p': 10.0}
+    Momentum     mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'p': 25.0}
+    WilliamsR    mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'p': 25.0}
+    AO           mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'fast': 9.0, 'slow': 20.0}
+    BB_PctB      mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'p': 15.0, 'n': 3.0}
+    VWAP         mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'p': 16.0}
+    DonchianBO   mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'p': 10.0}
+    TTMSqueeze   mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'bb_p': 15.0, 'bb_n': 30.0, 'kc_p': 20.0, 'kc_n': 20.0}
+    ParabolicSAR mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'p': 2.0}
+    OBV          mean short | Sharpe=1237106977.612 WR=96% | Trades=   24 Wins=  23 | TP0.6/SL1.5   | {}
+    WaveTrend    mean short | Sharpe=198304768.071 WR=88% | Trades=   82 Wins=  72 | TP0.2/SL1.0   | {'ap': 17.0, 'ch': 12.0}
+    QQE          mean short | Sharpe=407550977.064 WR=100% | Trades=   20 Wins=  20 | TP0.4/SL0.9   | {'rsi_p': 20.0, 'sf': 7.0, 'qqe_m': 6.0}
+    AroonOsc     mean long  | Sharpe=386355861.836 WR=38% | Trades= 2039 Wins= 777 | No TP/SL      | {'p': 35.0}
+    MFI          mean long  | Sharpe=198997982.708 WR=54% | Trades= 1646 Wins= 887 | TP0.6/SL1.5   | {'p': 20.0}
+    CMF          mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'p': 35.0}
+    Vortex       mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'p': 25.0}
+    StochRSI     mean long  | Sharpe=22112301.848 WR=66% | Trades= 7260 Wins=4813 | TP0.3/SL1.5   | {'p': 17.0, 'smooth': 7.0}
+    Coppock      mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'r1': 12.0, 'r2': 13.0, 'ema': 11.0}
+    TRIX         mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'p': 20.0, 'sig': 13.0}
+    UltimateOsc  mean long  | Sharpe=277977181.703 WR=66% | Trades= 1278 Wins= 837 | TP0.6/SL1.2   | {'p1': 8.0, 'p2': 15.0, 'p3': 35.0}
+    PPO          mome short | Sharpe=22943644.039 WR=66% | Trades= 7329 Wins=4859 | TP0.8/SL1.4   | {'f': 20.0, 'ss': 35.0, 'sig': 13.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=895833689.284 WR=58% | Trades=  843 Wins= 489 | TP1.4/SL1.4   | {'p': 30.0}
+    MACD         mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'f': 16.0, 'ss': 25.0, 'sig': 7.0}
+    ADX          mome long  | Sharpe=2359348043.664 WR=83% | Trades=   32 Wins=  27 | TP1.0/SL1.3   | {'p': 12.0}
+    KST          mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'r1': 20.0, 'r2': 10.0, 'r3': 30.0, 'r4': 35.0}
+    DPO          mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'p': 10.0}
+    Fisher       mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'p': 30.0}
+    Supertrend   mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'p': 16.0, 'm': 20.0}
+    Chandelier   mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'p': 25.0}
+    ATR          mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'p': 10.0}
+    Momentum     mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'p': 15.0}
+    WilliamsR    mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'p': 30.0}
+    AO           mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'fast': 9.0, 'slow': 35.0}
+    BB_PctB      mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'p': 35.0, 'n': 2.0}
+    VWAP         mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'p': 16.0}
+    DonchianBO   mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'p': 50.0}
+    TTMSqueeze   mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'bb_p': 20.0, 'bb_n': 15.0, 'kc_p': 25.0, 'kc_n': 10.0}
+    ParabolicSAR mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'p': 5.0}
+    OBV          mome short | Sharpe=45051903.887 WR=54% | Trades= 4144 Wins=2234 | TP1.4/SL1.4   | {}
+    WaveTrend    mean short | Sharpe=739280576.913 WR=100% | Trades=   16 Wins=  16 | TP0.3/SL1.2   | {'ap': 8.0, 'ch': 12.0}
+    QQE          mean short | Sharpe=118556926.291 WR=75% | Trades= 1501 Wins=1127 | TP0.3/SL1.5   | {'rsi_p': 5.0, 'sf': 5.0, 'qqe_m': 4.0}
+    AroonOsc     mean long  | Sharpe=751202800.838 WR=36% | Trades= 1063 Wins= 381 | No TP/SL      | {'p': 35.0}
+    MFI          mean long  | Sharpe=192676818.537 WR=56% | Trades= 2019 Wins=1135 | TP0.5/SL1.2   | {'p': 10.0}
+    CMF          mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'p': 15.0}
+    Vortex       mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'p': 30.0}
+    StochRSI     mean long  | Sharpe=129116818.693 WR=67% | Trades= 3679 Wins=2469 | TP0.4/SL1.5   | {'p': 17.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'r1': 10.0, 'r2': 10.0, 'ema': 5.0}
+    TRIX         mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'p': 20.0, 'sig': 5.0}
+    UltimateOsc  mean long  | Sharpe=776604575.491 WR=63% | Trades=  134 Wins=  84 | TP1.5/SL1.4   | {'p1': 11.0, 'p2': 24.0, 'p3': 50.0}
+    PPO          mome short | Sharpe=45051903.940 WR=54% | Trades= 4184 Wins=2255 | TP1.4/SL1.4   | {'f': 20.0, 'ss': 25.0, 'sig': 15.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=869102091.101 WR=55% | Trades= 1022 Wins= 565 | TP1.5/SL1.5   | {'p': 20.0}
+    MACD         mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'f': 8.0, 'ss': 20.0, 'sig': 13.0}
+    ADX          mome long  | Sharpe=2212551207.636 WR=100% | Trades=   12 Wins=  12 | TP0.7/SL0.9   | {'p': 17.0}
+    KST          mean short | Sharpe=769082494.193 WR=33% | Trades=   16 Wins=   5 | TP1.2/SL0.3   | {'r1': 20.0, 'r2': 10.0, 'r3': 15.0, 'r4': 20.0}
+    DPO          mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'p': 30.0}
+    Fisher       mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'p': 10.0}
+    Supertrend   mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'p': 10.0, 'm': 30.0}
+    Chandelier   mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'p': 25.0}
+    ATR          mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'p': 20.0}
+    Momentum     mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'p': 25.0}
+    WilliamsR    mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'p': 20.0}
+    AO           mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'fast': 3.0, 'slow': 15.0}
+    BB_PctB      mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'p': 45.0, 'n': 2.0}
+    VWAP         mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'p': 26.0}
+    DonchianBO   mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'p': 50.0}
+    TTMSqueeze   mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'bb_p': 30.0, 'bb_n': 30.0, 'kc_p': 15.0, 'kc_n': 25.0}
+    ParabolicSAR mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'p': 2.0}
+    OBV          mean short | Sharpe=1462344062.393 WR=48% | Trades=   23 Wins=  11 | No TP/SL      | {}
+    WaveTrend    mome long  | Sharpe=1698466604.555 WR=67% | Trades=   12 Wins=   8 | No TP/SL      | {'ap': 20.0, 'ch': 6.0}
+    QQE          mean short | Sharpe=52816498.877 WR=72% | Trades= 2562 Wins=1847 | TP0.3/SL1.0   | {'rsi_p': 10.0, 'sf': 3.0, 'qqe_m': 6.0}
+    AroonOsc     mean long  | Sharpe=1207583587.937 WR=40% | Trades=  734 Wins= 293 | No TP/SL      | {'p': 40.0}
+    MFI          mean long  | Sharpe=730848926.077 WR=59% | Trades=  104 Wins=  62 | TP1.4/SL1.5   | {'p': 30.0}
+    CMF          mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'p': 25.0}
+    Vortex       mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'p': 25.0}
+    StochRSI     mome long  | Sharpe=336259982.874 WR=40% | Trades= 1123 Wins= 446 | No TP/SL      | {'p': 17.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'r1': 10.0, 'r2': 13.0, 'ema': 8.0}
+    TRIX         mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'p': 10.0, 'sig': 15.0}
+    UltimateOsc  mean long  | Sharpe=372205937.431 WR=72% | Trades= 1699 Wins=1218 | TP0.4/SL1.5   | {'p1': 5.0, 'p2': 18.0, 'p3': 30.0}
+    PPO          mome short | Sharpe=29582767.617 WR=55% | Trades= 3763 Wins=2066 | TP1.4/SL1.5   | {'f': 8.0, 'ss': 25.0, 'sig': 11.0}
+
+ENA done in 20716s
+
+============================================================
+AVAX
+
+  ── 3m (43201 bars, 426 windows) ──
+    RSI          mean long  | Sharpe=510441301.396 WR=57% | Trades= 1195 Wins= 685 | TP1.0/SL1.0   | {'p': 30.0}
+    MACD         mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'f': 20.0, 'ss': 25.0, 'sig': 13.0}
+    ADX          mome long  | Sharpe=2470210749.216 WR=67% | Trades=   11 Wins=   7 | No TP/SL      | {'p': 22.0}
+    KST          mome short | Sharpe=57472495.694 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'r1': 15.0, 'r2': 10.0, 'r3': 15.0, 'r4': 20.0}
+    DPO          mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'p': 30.0}
+    Fisher       mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'p': 20.0}
+    Supertrend   mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'p': 9.0, 'm': 35.0}
+    Chandelier   mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'p': 20.0}
+    ATR          mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'p': 25.0}
+    Momentum     mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'p': 5.0}
+    WilliamsR    mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'p': 25.0}
+    AO           mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'fast': 12.0, 'slow': 15.0}
+    BB_PctB      mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'p': 40.0, 'n': 1.0}
+    VWAP         mean long  | Sharpe=141125923.055 WR=49% | Trades= 2054 Wins=1004 | TP1.5/SL1.3   | {'p': 1.0}
+    DonchianBO   mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'p': 30.0}
+    TTMSqueeze   mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'bb_p': 25.0, 'bb_n': 30.0, 'kc_p': 15.0, 'kc_n': 20.0}
+    ParabolicSAR mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'p': 2.0}
+    OBV          mean short | Sharpe=610455783.806 WR=59% | Trades=  121 Wins=  72 | TP1.0/SL1.4   | {}
+    WaveTrend    mome long  | Sharpe=117525779.381 WR=44% | Trades=  260 Wins= 113 | TP1.3/SL0.4   | {'ap': 20.0, 'ch': 3.0}
+    QQE          mean short | Sharpe=244627005.429 WR=100% | Trades=   40 Wins=  40 | TP0.2/SL0.9   | {'rsi_p': 20.0, 'sf': 5.0, 'qqe_m': 5.0}
+    AroonOsc     mean long  | Sharpe=93448078.904 WR=36% | Trades= 2996 Wins=1073 | No TP/SL      | {'p': 25.0}
+    MFI          mean long  | Sharpe=301681506.313 WR=54% | Trades=  289 Wins= 157 | TP0.9/SL0.7   | {'p': 25.0}
+    CMF          mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'p': 10.0}
+    Vortex       mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'p': 20.0}
+    StochRSI     mean long  | Sharpe=27026151.225 WR=64% | Trades= 5257 Wins=3354 | TP0.3/SL1.5   | {'p': 21.0, 'smooth': 9.0}
+    Coppock      mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'r1': 8.0, 'r2': 13.0, 'ema': 11.0}
+    TRIX         mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'p': 25.0, 'sig': 7.0}
+    UltimateOsc  mome long  | Sharpe=175653009.742 WR=41% | Trades= 1024 Wins= 424 | No TP/SL      | {'p1': 8.0, 'p2': 27.0, 'p3': 45.0}
+    PPO          mome short | Sharpe=57472495.690 WR=64% | Trades= 3889 Wins=2505 | TP0.9/SL1.5   | {'f': 16.0, 'ss': 20.0, 'sig': 5.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=628225134.444 WR=61% | Trades= 1098 Wins= 665 | TP0.9/SL1.5   | {'p': 20.0}
+    MACD         mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'f': 20.0, 'ss': 35.0, 'sig': 11.0}
+    ADX          mome long  | Sharpe=92987972.576 WR=56% | Trades=  642 Wins= 363 | TP0.7/SL1.5   | {'p': 7.0}
+    KST          mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'r1': 10.0, 'r2': 20.0, 'r3': 25.0, 'r4': 30.0}
+    DPO          mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'p': 20.0}
+    Fisher       mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'p': 10.0}
+    Supertrend   mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'p': 15.0, 'm': 20.0}
+    Chandelier   mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'p': 20.0}
+    ATR          mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'p': 25.0}
+    Momentum     mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'p': 25.0}
+    WilliamsR    mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'p': 15.0}
+    AO           mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'fast': 3.0, 'slow': 35.0}
+    BB_PctB      mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'p': 40.0, 'n': 4.0}
+    VWAP         mean long  | Sharpe=149827982.398 WR=46% | Trades= 2385 Wins=1102 | TP1.5/SL1.2   | {'p': 11.0}
+    DonchianBO   mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'p': 30.0}
+    TTMSqueeze   mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'bb_p': 30.0, 'bb_n': 15.0, 'kc_p': 20.0, 'kc_n': 25.0}
+    ParabolicSAR mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'p': 5.0}
+    OBV          mean short | Sharpe=565831871.234 WR=58% | Trades=  194 Wins= 112 | TP1.0/SL1.5   | {}
+    WaveTrend    mome long  | Sharpe=178021049.550 WR=67% | Trades=   12 Wins=   8 | TP0.7/SL0.4   | {'ap': 5.0, 'ch': 3.0}
+    QQE          mean short | Sharpe=1636374268.914 WR=100% | Trades=   12 Wins=  12 | TP1.1/SL1.0   | {'rsi_p': 20.0, 'sf': 3.0, 'qqe_m': 4.0}
+    AroonOsc     mean long  | Sharpe=1073251753.297 WR=43% | Trades=  899 Wins= 385 | No TP/SL      | {'p': 40.0}
+    MFI          mean long  | Sharpe=295299122.196 WR=64% | Trades= 1677 Wins=1080 | TP0.4/SL1.5   | {'p': 10.0}
+    CMF          mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'p': 30.0}
+    Vortex       mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'p': 20.0}
+    StochRSI     mean long  | Sharpe=70269741.894 WR=68% | Trades= 3632 Wins=2488 | TP0.3/SL1.5   | {'p': 19.0, 'smooth': 7.0}
+    Coppock      mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'r1': 8.0, 'r2': 13.0, 'ema': 8.0}
+    TRIX         mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'p': 20.0, 'sig': 5.0}
+    UltimateOsc  mean long  | Sharpe=566861036.923 WR=74% | Trades=  115 Wins=  85 | TP0.6/SL0.6   | {'p1': 14.0, 'p2': 27.0, 'p3': 35.0}
+    PPO          mean long  | Sharpe=51445718.215 WR=45% | Trades= 2838 Wins=1266 | TP1.5/SL1.2   | {'f': 12.0, 'ss': 40.0, 'sig': 13.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    RSI          mean long  | Sharpe=641041771.550 WR=57% | Trades=  626 Wins= 359 | TP1.2/SL1.4   | {'p': 25.0}
+    MACD         mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'f': 20.0, 'ss': 25.0, 'sig': 13.0}
+    ADX          mome long  | Sharpe=483474977.251 WR=51% | Trades=  137 Wins=  69 | No TP/SL      | {'p': 7.0}
+    KST          mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'r1': 20.0, 'r2': 10.0, 'r3': 25.0, 'r4': 25.0}
+    DPO          mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'p': 15.0}
+    Fisher       mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'p': 30.0}
+    Supertrend   mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'p': 9.0, 'm': 30.0}
+    Chandelier   mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'p': 30.0}
+    ATR          mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'p': 25.0}
+    Momentum     mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'p': 15.0}
+    WilliamsR    mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'p': 5.0}
+    AO           mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'fast': 9.0, 'slow': 20.0}
+    BB_PctB      mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'p': 20.0, 'n': 3.0}
+    VWAP         mean long  | Sharpe=112086103.661 WR=47% | Trades=  201 Wins=  94 | No TP/SL      | {'p': 21.0}
+    DonchianBO   mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'p': 30.0}
+    TTMSqueeze   mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'bb_p': 10.0, 'bb_n': 30.0, 'kc_p': 25.0, 'kc_n': 20.0}
+    ParabolicSAR mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'p': 2.0}
+    OBV          mean short | Sharpe=755468654.291 WR=52% | Trades=  104 Wins=  55 | TP1.5/SL1.5   | {}
+    WaveTrend    mome long  | Sharpe=1237106976.424 WR=100% | Trades=   12 Wins=  12 | TP0.6/SL1.1   | {'ap': 17.0, 'ch': 6.0}
+    QQE          mome long  | Sharpe=162245484.802 WR=67% | Trades=   12 Wins=   8 | TP0.5/SL0.2   | {'rsi_p': 5.0, 'sf': 5.0, 'qqe_m': 6.0}
+    AroonOsc     mean long  | Sharpe=1062841178.794 WR=43% | Trades=  848 Wins= 364 | No TP/SL      | {'p': 30.0}
+    MFI          mome long  | Sharpe=436093996.721 WR=54% | Trades=  596 Wins= 320 | TP1.4/SL1.5   | {'p': 20.0}
+    CMF          mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'p': 35.0}
+    Vortex       mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'p': 25.0}
+    StochRSI     mome long  | Sharpe=294272594.117 WR=40% | Trades= 1152 Wins= 455 | No TP/SL      | {'p': 21.0, 'smooth': 7.0}
+    Coppock      mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'r1': 12.0, 'r2': 10.0, 'ema': 8.0}
+    TRIX         mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'p': 25.0, 'sig': 15.0}
+    UltimateOsc  mean long  | Sharpe=862578895.800 WR=77% | Trades=  107 Wins=  82 | TP0.8/SL1.2   | {'p1': 14.0, 'p2': 15.0, 'p3': 30.0}
+    PPO          mome short | Sharpe=48044227.950 WR=66% | Trades= 3802 Wins=2528 | TP0.8/SL1.5   | {'f': 20.0, 'ss': 40.0, 'sig': 11.0}
+
+AVAX done in 20614s
+
+
+==============================================================================================================
+TOP 20 BY TRADE VOLUME
+==============================================================================================================
+1   BTC    3m DPO          mome short TP0.2/SL1.5     29049 16790 58%      2.6  {'p': 15.0}
+2   BTC    3m Momentum     mome short TP0.2/SL1.5     17485 12502 72%      7.9  {'p': 25.0}
+3   BTC    6m DPO          mome short TP0.2/SL1.5     13318  9229 69%      5.4  {'p': 35.0}
+4   ZEC    3m StochRSI     mean long  TP0.2/SL1.5     10222  7810 76% 21438321.7  {'p': 15.0, 'smooth': 7.0}
+5   BTC    3m AO           mean short TP0.8/SL1.5      9671  2466 26% 7650517.4  {'fast': 9.0, 'slow': 40.0}
+6   ZEC    6m MACD         mean long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {'f': 20.0, 'ss': 35.0, 'sig': 11.0}
+7   ZEC    6m KST          mean long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {'r1': 10.0, 'r2': 25.0, 'r3': 15.0, 'r4': 20.0}
+8   ZEC    6m DPO          mean long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {'p': 35.0}
+9   ZEC    6m Fisher       mean long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {'p': 15.0}
+10  ZEC    6m Supertrend   mome long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {'p': 13.0, 'm': 10.0}
+11  ZEC    6m Chandelier   mome long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {'p': 25.0}
+12  ZEC    6m ATR          mean long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {'p': 25.0}
+13  ZEC    6m WilliamsR    mean long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {'p': 25.0}
+14  ZEC    6m AO           mean long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {'fast': 6.0, 'slow': 30.0}
+15  ZEC    6m BB_PctB      mean long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {'p': 15.0, 'n': 1.0}
+16  ZEC    6m VWAP         mome long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {'p': 11.0}
+17  ZEC    6m DonchianBO   mean long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {'p': 60.0}
+18  ZEC    6m TTMSqueeze   mean long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {'bb_p': 30.0, 'bb_n': 15.0, 'kc_p': 10.0, 'kc_n': 15.0}
+19  ZEC    6m ParabolicSAR mome long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {'p': 2.0}
+20  ZEC    6m OBV          mean long  TP1.0/SL1.2      8436  4277 51% 30937293.3  {}
+
+
+==============================================================================================================
+TOP 20 BY SHARPE
+==============================================================================================================
+1   ZEC    6m ADX          mome long  None               10     7 67% 6167091864.4  {'p': 17.0}
+2   WLD    6m ADX          mome long  None               11     7 67% 4150716080.8  {'p': 17.0}
+3   SOL    9m UltimateOsc  mome long  TP1.2/SL1.0        12    12 100% 3997000206.8  {'p1': 14.0, 'p2': 27.0, 'p3': 45.0}
+4   ETH    9m ADX          mome long  None               10    10 100% 3875013218.3  {'p': 17.0}
+5   WLD    9m ADX          mome long  None               18     8 46% 3812124888.4  {'p': 12.0}
+6   ZEC    3m ADX          mome long  TP1.3/SL1.5        68    60 89% 3483108514.4  {'p': 17.0}
+7   ETH    6m ADX          mome long  TP1.4/SL1.0        12    12 100% 3140524272.4  {'p': 22.0}
+8   DOGE   9m ADX          mome long  TP1.5/SL1.5        27    22 83% 2947362886.7  {'p': 17.0}
+9   TAO    6m UltimateOsc  mean long  None               56    34 61% 2897889241.6  {'p1': 11.0, 'p2': 24.0, 'p3': 30.0}
+10  SUI    6m UltimateOsc  mean long  None               25    18 72% 2632066304.4  {'p1': 14.0, 'p2': 21.0, 'p3': 25.0}
+11  SOL    6m UltimateOsc  mome long  TP1.5/SL1.0        24    20 83% 2502911997.6  {'p1': 14.0, 'p2': 27.0, 'p3': 35.0}
+12  SUI    6m ADX          mome long  TP1.3/SL1.4        21    18 86% 2497619281.2  {'p': 17.0}
+13  AVAX   3m ADX          mome long  None               11     7 67% 2470210749.2  {'p': 22.0}
+14  BTC    9m ADX          mome long  None               10     5 50% 2453546121.2  {'p': 12.0}
+15  BNB    3m ADX          mome long  TP1.3/SL0.7        12    12 100% 2452391409.7  {'p': 17.0}
+16  ENA    6m ADX          mome long  TP1.0/SL1.3        32    27 83% 2359348043.7  {'p': 12.0}
+17  DOGE   3m ADX          mome long  TP1.5/SL1.4        15    15 100% 2326284002.1  {'p': 17.0}
+18  WLD    3m OBV          mean short TP1.5/SL1.5        65    46 71% 2252297355.5  {}
+19  ZEC    6m UltimateOsc  mean long  None               49    30 61% 2238691614.7  {'p1': 11.0, 'p2': 18.0, 'p3': 50.0}
+20  TAO    9m UltimateOsc  mome long  None               38    23 62% 2225028479.2  {'p1': 14.0, 'p2': 15.0, 'p3': 30.0}
+
+--- KEY FINDINGS ---
+TP/SL preferred: 881/1044
+Most common TP: 0.9%
+Most common SL: 1.5%
+
+Saved → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/tpsl_29ind_results.json  |  Total time: 4118.7 min

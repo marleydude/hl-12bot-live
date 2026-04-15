@@ -1,0 +1,1466 @@
+{
+  "BTC": {
+    "RSI": {
+      "direction": "long",
+      "upper": 80,
+      "lower": 20,
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": 0.02,
+      "std_sharpe": 0.143,
+      "windows": 19,
+      "win_rate": 0.474,
+      "strategy": "momentum"
+    },
+    "CCI": {
+      "direction": "short",
+      "upper": 40,
+      "lower": 60,
+      "params": {
+        "p": 27.0
+      },
+      "avg_sharpe": -0.037,
+      "std_sharpe": 0.251,
+      "windows": 88,
+      "win_rate": 0.443,
+      "strategy": "meanrev"
+    },
+    "ROC": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 23.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "meanrev"
+    },
+    "Momentum": {
+      "direction": "short",
+      "upper": 40,
+      "lower": 60,
+      "params": {
+        "p": 17.0
+      },
+      "avg_sharpe": -0.039,
+      "std_sharpe": 0.257,
+      "windows": 87,
+      "win_rate": 0.437,
+      "strategy": "meanrev"
+    },
+    "WilliamsR": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 11.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "meanrev"
+    },
+    "StochK": {
+      "direction": "short",
+      "upper": 40,
+      "lower": 60,
+      "params": {
+        "p": 17.0
+      },
+      "avg_sharpe": -0.045,
+      "std_sharpe": 0.262,
+      "windows": 89,
+      "win_rate": 0.438,
+      "strategy": "meanrev"
+    },
+    "StochD": {
+      "direction": "short",
+      "upper": 40,
+      "lower": 60,
+      "params": {
+        "p": 17.0
+      },
+      "avg_sharpe": -0.045,
+      "std_sharpe": 0.263,
+      "windows": 89,
+      "win_rate": 0.438,
+      "strategy": "meanrev"
+    },
+    "MFI": null,
+    "ADX": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 0.072,
+      "std_sharpe": 0.131,
+      "windows": 11,
+      "win_rate": 0.727,
+      "strategy": "momentum"
+    },
+    "AroonOsc": {
+      "direction": "short",
+      "upper": 30,
+      "lower": 70,
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": -0.024,
+      "std_sharpe": 0.23,
+      "windows": 85,
+      "win_rate": 0.459,
+      "strategy": "meanrev"
+    },
+    "VortexPos": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "meanrev"
+    },
+    "VortexNeg": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "meanrev"
+    },
+    "KST": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "meanrev"
+    },
+    "DPO": {
+      "direction": "short",
+      "upper": 40,
+      "lower": 60,
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": -0.044,
+      "std_sharpe": 0.267,
+      "windows": 86,
+      "win_rate": 0.43,
+      "strategy": "meanrev"
+    },
+    "Fisher": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "meanrev"
+    },
+    "Supertrend": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 8.0,
+        "m": 20.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "momentum"
+    },
+    "Chandelier": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "momentum"
+    },
+    "ATR": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 11.0
+      },
+      "avg_sharpe": 0.004,
+      "std_sharpe": 0.54,
+      "windows": 85,
+      "win_rate": 0.471,
+      "strategy": "momentum"
+    },
+    "OBV": {
+      "direction": "long",
+      "upper": 70,
+      "lower": 30,
+      "params": {},
+      "avg_sharpe": -0.432,
+      "std_sharpe": 1.693,
+      "windows": 16,
+      "win_rate": 0.312,
+      "strategy": "momentum"
+    },
+    "VWAP": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "momentum"
+    },
+    "AO": {
+      "direction": "short",
+      "upper": 40,
+      "lower": 60,
+      "params": {},
+      "avg_sharpe": -0.031,
+      "std_sharpe": 0.25,
+      "windows": 84,
+      "win_rate": 0.429,
+      "strategy": "meanrev"
+    },
+    "MACD": {
+      "direction": "short",
+      "upper": 35,
+      "lower": 65,
+      "params": {},
+      "avg_sharpe": -0.029,
+      "std_sharpe": 0.243,
+      "windows": 83,
+      "win_rate": 0.47,
+      "strategy": "meanrev"
+    },
+    "MACDSignal": {
+      "direction": "short",
+      "upper": 40,
+      "lower": 60,
+      "params": {},
+      "avg_sharpe": -0.032,
+      "std_sharpe": 0.218,
+      "windows": 83,
+      "win_rate": 0.422,
+      "strategy": "meanrev"
+    },
+    "MACDHist": {
+      "direction": "short",
+      "upper": 35,
+      "lower": 65,
+      "params": {},
+      "avg_sharpe": -0.017,
+      "std_sharpe": 0.233,
+      "windows": 78,
+      "win_rate": 0.5,
+      "strategy": "meanrev"
+    },
+    "PPO": null,
+    "PPOSignal": null,
+    "PPOHist": null,
+    "BB_PctB": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "meanrev"
+    },
+    "BB_Bandwidth": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "meanrev"
+    },
+    "KC_Upper": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 40.0,
+        "n": 20.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "momentum"
+    },
+    "KC_Middle": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 15.0,
+        "n": 10.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "momentum"
+    },
+    "KC_Lower": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 15.0,
+        "n": 35.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "momentum"
+    },
+    "Donchian": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "meanrev"
+    },
+    "Ichimoku": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p1": 9.0,
+        "p2": 26.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "momentum"
+    },
+    "FibRetracement": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 50.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "meanrev"
+    },
+    "ParabolicSAR": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 5.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "momentum"
+    },
+    "PivotR1": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "momentum"
+    },
+    "PivotS1": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "momentum"
+    },
+    "TTMSqueeze": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "bb_p": 30.0,
+        "bb_n": 15.0,
+        "kc_p": 15.0,
+        "kc_n": 10.0
+      },
+      "avg_sharpe": 8.083,
+      "std_sharpe": 31.354,
+      "windows": 16,
+      "win_rate": 0.438,
+      "strategy": "momentum"
+    },
+    "InsideBar": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "meanrev"
+    },
+    "Highest": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "momentum"
+    },
+    "Lowest": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": -0.04,
+      "std_sharpe": 0.265,
+      "windows": 87,
+      "win_rate": 0.448,
+      "strategy": "momentum"
+    }
+  },
+  "ETH": {
+    "RSI": {
+      "direction": "long",
+      "upper": 80,
+      "lower": 20,
+      "params": {
+        "p": 23.0
+      },
+      "avg_sharpe": -0.03,
+      "std_sharpe": 0.263,
+      "windows": 39,
+      "win_rate": 0.41,
+      "strategy": "momentum"
+    },
+    "CCI": {
+      "direction": "short",
+      "upper": 40,
+      "lower": 60,
+      "params": {
+        "p": 19.0
+      },
+      "avg_sharpe": -0.044,
+      "std_sharpe": 0.35,
+      "windows": 82,
+      "win_rate": 0.439,
+      "strategy": "meanrev"
+    },
+    "ROC": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 29.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "meanrev"
+    },
+    "Momentum": {
+      "direction": "long",
+      "upper": 80,
+      "lower": 20,
+      "params": {
+        "p": 5.0
+      },
+      "avg_sharpe": 0.1,
+      "std_sharpe": 0.045,
+      "windows": 6,
+      "win_rate": 1.0,
+      "strategy": "momentum"
+    },
+    "WilliamsR": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 27.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "meanrev"
+    },
+    "StochK": {
+      "direction": "short",
+      "upper": 40,
+      "lower": 60,
+      "params": {
+        "p": 23.0
+      },
+      "avg_sharpe": -0.052,
+      "std_sharpe": 0.356,
+      "windows": 86,
+      "win_rate": 0.43,
+      "strategy": "meanrev"
+    },
+    "StochD": {
+      "direction": "short",
+      "upper": 35,
+      "lower": 65,
+      "params": {
+        "p": 21.0
+      },
+      "avg_sharpe": -0.049,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.435,
+      "strategy": "meanrev"
+    },
+    "MFI": null,
+    "ADX": {
+      "direction": "long",
+      "upper": 65,
+      "lower": 35,
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": 0.118,
+      "std_sharpe": 0.165,
+      "windows": 5,
+      "win_rate": 0.8,
+      "strategy": "momentum"
+    },
+    "AroonOsc": {
+      "direction": "long",
+      "upper": 65,
+      "lower": 35,
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": -0.05,
+      "std_sharpe": 0.354,
+      "windows": 86,
+      "win_rate": 0.442,
+      "strategy": "meanrev"
+    },
+    "VortexPos": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "meanrev"
+    },
+    "VortexNeg": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "meanrev"
+    },
+    "KST": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "meanrev"
+    },
+    "DPO": {
+      "direction": "short",
+      "upper": 40,
+      "lower": 60,
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": 0.05,
+      "std_sharpe": 0.312,
+      "windows": 10,
+      "win_rate": 0.6,
+      "strategy": "meanrev"
+    },
+    "Fisher": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "meanrev"
+    },
+    "Supertrend": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 14.0,
+        "m": 20.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "momentum"
+    },
+    "Chandelier": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 20.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "momentum"
+    },
+    "ATR": {
+      "direction": "short",
+      "upper": 40,
+      "lower": 60,
+      "params": {
+        "p": 5.0
+      },
+      "avg_sharpe": 0.124,
+      "std_sharpe": 0.412,
+      "windows": 7,
+      "win_rate": 0.571,
+      "strategy": "meanrev"
+    },
+    "OBV": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.547,
+      "std_sharpe": 2.369,
+      "windows": 24,
+      "win_rate": 0.375,
+      "strategy": "momentum"
+    },
+    "VWAP": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "momentum"
+    },
+    "AO": {
+      "direction": "long",
+      "upper": 65,
+      "lower": 35,
+      "params": {},
+      "avg_sharpe": -0.016,
+      "std_sharpe": 0.13,
+      "windows": 28,
+      "win_rate": 0.286,
+      "strategy": "momentum"
+    },
+    "MACD": {
+      "direction": "long",
+      "upper": 80,
+      "lower": 20,
+      "params": {},
+      "avg_sharpe": -0.048,
+      "std_sharpe": 0.355,
+      "windows": 86,
+      "win_rate": 0.453,
+      "strategy": "meanrev"
+    },
+    "MACDSignal": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "meanrev"
+    },
+    "MACDHist": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "meanrev"
+    },
+    "PPO": null,
+    "PPOSignal": null,
+    "PPOHist": null,
+    "BB_PctB": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "meanrev"
+    },
+    "BB_Bandwidth": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "meanrev"
+    },
+    "KC_Upper": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 10.0,
+        "n": 40.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "momentum"
+    },
+    "KC_Middle": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 30.0,
+        "n": 35.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "momentum"
+    },
+    "KC_Lower": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 30.0,
+        "n": 35.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "momentum"
+    },
+    "Donchian": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "meanrev"
+    },
+    "Ichimoku": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p1": 9.0,
+        "p2": 26.0
+      },
+      "avg_sharpe": -0.05,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "momentum"
+    },
+    "FibRetracement": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 50.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "meanrev"
+    },
+    "ParabolicSAR": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 4.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "momentum"
+    },
+    "PivotR1": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "momentum"
+    },
+    "PivotS1": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "momentum"
+    },
+    "TTMSqueeze": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "bb_p": 20.0,
+        "bb_n": 30.0,
+        "kc_p": 10.0,
+        "kc_n": 20.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "meanrev"
+    },
+    "InsideBar": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "meanrev"
+    },
+    "Highest": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "momentum"
+    },
+    "Lowest": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": -0.051,
+      "std_sharpe": 0.356,
+      "windows": 85,
+      "win_rate": 0.447,
+      "strategy": "momentum"
+    }
+  },
+  "SOL": {
+    "RSI": {
+      "direction": "long",
+      "upper": 80,
+      "lower": 20,
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": -0.012,
+      "std_sharpe": 0.237,
+      "windows": 72,
+      "win_rate": 0.375,
+      "strategy": "momentum"
+    },
+    "CCI": {
+      "direction": "short",
+      "upper": 40,
+      "lower": 60,
+      "params": {
+        "p": 27.0
+      },
+      "avg_sharpe": -0.048,
+      "std_sharpe": 0.349,
+      "windows": 89,
+      "win_rate": 0.472,
+      "strategy": "meanrev"
+    },
+    "ROC": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 17.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "Momentum": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 13.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "WilliamsR": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 17.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "StochK": {
+      "direction": "short",
+      "upper": 35,
+      "lower": 65,
+      "params": {
+        "p": 27.0
+      },
+      "avg_sharpe": -0.063,
+      "std_sharpe": 0.377,
+      "windows": 87,
+      "win_rate": 0.46,
+      "strategy": "meanrev"
+    },
+    "StochD": {
+      "direction": "short",
+      "upper": 35,
+      "lower": 65,
+      "params": {
+        "p": 19.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.379,
+      "windows": 87,
+      "win_rate": 0.471,
+      "strategy": "meanrev"
+    },
+    "MFI": null,
+    "ADX": {
+      "direction": "long",
+      "upper": 80,
+      "lower": 20,
+      "params": {
+        "p": 7.0
+      },
+      "avg_sharpe": 0.02,
+      "std_sharpe": 0.111,
+      "windows": 15,
+      "win_rate": 0.6,
+      "strategy": "momentum"
+    },
+    "AroonOsc": {
+      "direction": "long",
+      "upper": 80,
+      "lower": 20,
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": -0.055,
+      "std_sharpe": 0.368,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "VortexPos": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "VortexNeg": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 40.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "KST": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "DPO": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 10.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "Fisher": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 15.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "Supertrend": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 7.0,
+        "m": 15.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "momentum"
+    },
+    "Chandelier": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "momentum"
+    },
+    "ATR": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 23.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "OBV": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -1.835,
+      "std_sharpe": 5.681,
+      "windows": 79,
+      "win_rate": 0.405,
+      "strategy": "meanrev"
+    },
+    "VWAP": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "momentum"
+    },
+    "AO": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "MACD": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "MACDSignal": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "MACDHist": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "PPO": null,
+    "PPOSignal": null,
+    "PPOHist": null,
+    "BB_PctB": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "BB_Bandwidth": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "KC_Upper": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 25.0,
+        "n": 20.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "momentum"
+    },
+    "KC_Middle": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 35.0,
+        "n": 30.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "momentum"
+    },
+    "KC_Lower": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 35.0,
+        "n": 25.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "momentum"
+    },
+    "Donchian": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "Ichimoku": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p1": 9.0,
+        "p2": 26.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "momentum"
+    },
+    "FibRetracement": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 30.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "ParabolicSAR": {
+      "direction": "long",
+      "upper": 70,
+      "lower": 30,
+      "params": {
+        "p": 5.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.375,
+      "windows": 87,
+      "win_rate": 0.46,
+      "strategy": "momentum"
+    },
+    "PivotR1": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "momentum"
+    },
+    "PivotS1": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "momentum"
+    },
+    "TTMSqueeze": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "bb_p": 25.0,
+        "bb_n": 30.0,
+        "kc_p": 20.0,
+        "kc_n": 10.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "InsideBar": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {},
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "meanrev"
+    },
+    "Highest": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 35.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "momentum"
+    },
+    "Lowest": {
+      "direction": "long",
+      "upper": 60,
+      "lower": 40,
+      "params": {
+        "p": 25.0
+      },
+      "avg_sharpe": -0.061,
+      "std_sharpe": 0.374,
+      "windows": 88,
+      "win_rate": 0.455,
+      "strategy": "momentum"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+KEY_FILE = '/home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/.key'
+if os.path.exists(KEY_FILE):
+    with open(KEY_FILE) as f:
+        PRIVATE_KEY = f.read().strip()

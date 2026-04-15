@@ -1,0 +1,194 @@
+{
+  "BTC_3m_WaveTrend": {
+    "ind": "WaveTrend",
+    "model": "momentum",
+    "dir": "short",
+    "params": {
+      "ap": 5.0,
+      "ch": 12.0
+    },
+    "tp": 0.2,
+    "sl": 0.2,
+    "sharpe": 342898.123,
+    "win_rate": 0.494,
+    "total_trades": 33344,
+    "windows": 426,
+    "avg_pnl": -0.002
+  },
+  "BTC_3m_RSI": {
+    "ind": "RSI",
+    "model": "momentum",
+    "dir": "long",
+    "params": {
+      "p": 15.0
+    },
+    "tp": 0.0,
+    "sl": 0.0,
+    "sharpe": 77318255.521,
+    "win_rate": 0.314,
+    "total_trades": 1778,
+    "windows": 419,
+    "avg_pnl": -0.002
+  },
+  "BTC_3m_MACD": {
+    "ind": "MACD",
+    "model": "meanrev",
+    "dir": "long",
+    "params": {
+      "f": 16.0,
+      "ss": 25.0,
+      "sig": 5.0
+    },
+    "tp": 0.6,
+    "sl": 0.6,
+    "sharpe": 30935222.418,
+    "win_rate": 0.491,
+    "total_trades": 5390,
+    "windows": 426,
+    "avg_pnl": -0.002
+  },
+  "BTC_6m_WaveTrend": {
+    "ind": "WaveTrend",
+    "model": "meanrev",
+    "dir": "short",
+    "params": {
+      "ap": 14.0,
+      "ch": 12.0
+    },
+    "tp": 0.8,
+    "sl": 0.8,
+    "sharpe": 130839161.67,
+    "win_rate": 0.402,
+    "total_trades": 125,
+    "windows": 46,
+    "avg_pnl": -0.001
+  },
+  "BTC_6m_RSI": {
+    "ind": "RSI",
+    "model": "meanrev",
+    "dir": "long",
+    "params": {
+      "p": 30.0
+    },
+    "tp": 0.6,
+    "sl": 0.6,
+    "sharpe": 411350274.368,
+    "win_rate": 0.607,
+    "total_trades": 1675,
+    "windows": 253,
+    "avg_pnl": 0.002
+  },
+  "BTC_6m_MACD": {
+    "ind": "MACD",
+    "model": "meanrev",
+    "dir": "long",
+    "params": {
+      "f": 20.0,
+      "ss": 25.0,
+      "sig": 7.0
+    },
+    "tp": 0.9,
+    "sl": 0.9,
+    "sharpe": 84672490.043,
+    "win_rate": 0.475,
+    "total_trades": 2632,
+    "windows": 283,
+    "avg_pnl": -0.002
+  },
+  "BTC_9m_WaveTrend": {
+    "ind": "WaveTrend",
+    "model": "momentum",
+    "dir": "long",
+    "params": {
+      "ap": 11.0,
+      "ch": 3.0
+    },
+    "tp": 1.0,
+    "sl": 1.0,
+    "sharpe": 567555353.372,
+    "win_rate": 0.527,
+    "total_trades": 81,
+    "windows": 37,
+    "avg_pnl": 0.007
+  },
+  "BTC_9m_RSI": {
+    "ind": "RSI",
+    "model": "meanrev",
+    "dir": "long",
+    "params": {
+      "p": 20.0
+    },
+    "tp": 1.0,
+    "sl": 1.0,
+    "sharpe": 468155896.071,
+    "win_rate": 0.57,
+    "total_trades": 907,
+    "windows": 234,
+    "avg_pnl": 0.002
+  },
+  "BTC_9m_MACD": {
+    "ind": "MACD",
+    "model": "momentum",
+    "dir": "long",
+    "params": {
+      "f": 8.0,
+      "ss": 35.0,
+      "sig": 7.0
+    },
+    "tp": 0.0,
+    "sl": 0.0,
+    "sharpe": 176179031.153,
+    "win_rate": 0.314,
+    "total_trades": 844,
+    "windows": 256,
+    "avg_pnl": -0.001
+  },
+  "BTC_18m_WaveTrend": {
+    "ind": "WaveTrend",
+    "model": "meanrev",
+    "dir": "short",
+    "params": {
+      "ap": 20.0,
+      "ch": 15.0
+    },
+    "tp": 0.0,
+    "sl": 0.0,
+    "sharpe": 282499019.19,
+    "win_rate": 0.889,
+    "total_trades": 22,
+    "windows": 9,
+    "avg_pnl": 0.007
+  },
+  "BTC_18m_RSI": {
+    "ind": "RSI",
+    "model": "meanrev",
+    "dir": "long",
+    "params": {
+      "p": 25.0
+    },
+    "tp": 1.0,
+    "sl": 1.0,
+    "sharpe": 494233697.121,
+    "win_rate": 0.569,
+    "total_trades": 472,
+    "windows": 109,
+    "avg_pnl": 0.003
+  },
+  "BTC_18m_MACD": {
+    "ind": "MACD",
+    "model": "meanrev",
+    "dir": "short",
+    "params": {
+      "f": 8.0,
+      "ss": 40.0,
+      "sig": 11.0
+    },
+    "tp": 0.0,
+    "sl": 0.0,
+    "sharpe": 446161557.524,
+    "win_rate": 0.329,
+    "total_trades": 926,
+    "windows": 157,
+    "avg_pnl": 0.002
+  }
+}

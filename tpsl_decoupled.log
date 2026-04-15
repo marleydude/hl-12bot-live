@@ -1,0 +1,403 @@
+Decoupled TP/SL grid: 197 configs (14×14 matrix + no TP/SL)
+  TP range: 0.2% — 1.5%, step 0.1%
+  SL range: 0.2% — 1.5%, step 0.1%
+TP/SL Trade Count Analysis: 12 coins
+TP/SL grid: 0.1/0.1 to 1.0/1.0 (step 0.1) + no TP/SL
+Trade size: $10 margin × 3x = $30 notional
+Commission: 0.04%
+
+
+============================================================
+BTC
+============================================================
+
+  ── 3m (43201 bars, 426 windows) ──
+    WaveTrend    mome long  | Sharpe=215160090.303 WR=50% | Trades=   24 Wins=  12 | TP0.6/SL0.6   | {'ap': 17.0, 'ch': 6.0}
+    RSI          mean long  | Sharpe=263721502.989 WR=66% | Trades= 1795 Wins=1186 | TP0.4/SL0.8   | {'p': 25.0}
+    MACD         mean long  | Sharpe=86770643.561 WR=44% | Trades= 2392 Wins=1052 | TP1.5/SL0.8   | {'f': 16.0, 'ss': 20.0, 'sig': 15.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    WaveTrend    mean short | Sharpe=580884917.877 WR=77% | Trades=   52 Wins=  40 | TP0.6/SL1.5   | {'ap': 17.0, 'ch': 15.0}
+    RSI          mean long  | Sharpe=346239237.166 WR=63% | Trades= 1242 Wins= 784 | TP0.6/SL1.0   | {'p': 20.0}
+    MACD         mean long  | Sharpe=112954529.089 WR=49% | Trades= 1840 Wins= 903 | TP1.2/SL1.1   | {'f': 20.0, 'ss': 30.0, 'sig': 9.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    WaveTrend    mean short | Sharpe=892695626.257 WR=82% | Trades=   50 Wins=  41 | TP0.5/SL1.5   | {'ap': 11.0, 'ch': 12.0}
+    RSI          mean long  | Sharpe=502194710.281 WR=56% | Trades= 1038 Wins= 585 | TP1.0/SL0.8   | {'p': 20.0}
+    MACD         mean long  | Sharpe=189850755.328 WR=49% | Trades= 1532 Wins= 749 | TP1.4/SL1.1   | {'f': 16.0, 'ss': 25.0, 'sig': 11.0}
+
+  ── 18m (7201 bars, 175 windows) ──
+    WaveTrend    mean short | Sharpe=489221598.358 WR=100% | Trades=   20 Wins=  20 | No TP/SL      | {'ap': 17.0, 'ch': 15.0}
+    RSI          mean long  | Sharpe=854274666.163 WR=62% | Trades=  275 Wins= 169 | TP1.5/SL1.5   | {'p': 30.0}
+    MACD         mome long  | Sharpe=350687152.100 WR=30% | Trades=  247 Wins=  74 | No TP/SL      | {'f': 20.0, 'ss': 30.0, 'sig': 15.0}
+
+BTC done in 2975s
+
+============================================================
+ETH
+============================================================
+
+  ── 3m (43201 bars, 426 windows) ──
+    WaveTrend    mean short | Sharpe=479182233.934 WR=50% | Trades=   24 Wins=  12 | No TP/SL      | {'ap': 17.0, 'ch': 15.0}
+    RSI          mean long  | Sharpe=583049283.762 WR=58% | Trades= 1075 Wins= 624 | TP1.4/SL1.3   | {'p': 30.0}
+    MACD         mome short | Sharpe=71248648.584 WR=68% | Trades= 4875 Wins=3339 | TP0.7/SL1.5   | {'f': 12.0, 'ss': 20.0, 'sig': 7.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    WaveTrend    mean short | Sharpe=232295773.076 WR=58% | Trades=   48 Wins=  28 | TP0.2/SL1.3   | {'ap': 5.0, 'ch': 9.0}
+    RSI          mean long  | Sharpe=617436572.420 WR=60% | Trades= 1101 Wins= 664 | TP1.2/SL1.5   | {'p': 20.0}
+    MACD         mean short | Sharpe=399671318.940 WR=68% | Trades=  100 Wins=  68 | TP0.5/SL1.1   | {'f': 8.0, 'ss': 25.0, 'sig': 11.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    WaveTrend    mome long  | Sharpe=123765106.485 WR=38% | Trades=  133 Wins=  51 | TP1.5/SL0.5   | {'ap': 14.0, 'ch': 3.0}
+    RSI          mean long  | Sharpe=735664742.179 WR=65% | Trades=  603 Wins= 391 | TP0.8/SL1.5   | {'p': 30.0}
+    MACD         mean short | Sharpe=1731948884.867 WR=90% | Trades=   44 Wins=  40 | TP0.6/SL0.5   | {'f': 8.0, 'ss': 20.0, 'sig': 11.0}
+
+  ── 18m (7201 bars, 175 windows) ──
+    WaveTrend    mean short | Sharpe=1094407804.856 WR=75% | Trades=   12 Wins=   9 | TP1.0/SL1.5   | {'ap': 17.0, 'ch': 15.0}
+    RSI          mean long  | Sharpe=994559009.680 WR=64% | Trades=  487 Wins= 309 | TP1.3/SL1.5   | {'p': 25.0}
+    MACD         mean short | Sharpe=210625492.332 WR=56% | Trades=  210 Wins= 117 | TP0.6/SL1.5   | {'f': 16.0, 'ss': 35.0, 'sig': 11.0}
+
+ETH done in 2910s
+
+============================================================
+SOL
+============================================================
+
+  ── 3m (43200 bars, 426 windows) ──
+    WaveTrend    mean short | Sharpe=353616485.260 WR=67% | Trades=   12 Wins=   8 | No TP/SL      | {'ap': 11.0, 'ch': 12.0}
+    RSI          mean long  | Sharpe=528020215.798 WR=58% | Trades= 1082 Wins= 623 | TP1.1/SL1.5   | {'p': 30.0}
+    MACD         mome short | Sharpe=49407369.102 WR=73% | Trades= 5990 Wins=4385 | TP0.6/SL1.5   | {'f': 12.0, 'ss': 40.0, 'sig': 9.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    WaveTrend    mean short | Sharpe=391954124.939 WR=74% | Trades=   72 Wins=  53 | TP0.3/SL1.2   | {'ap': 20.0, 'ch': 12.0}
+    RSI          mean long  | Sharpe=600146365.235 WR=55% | Trades= 1383 Wins= 754 | TP1.3/SL1.0   | {'p': 20.0}
+    MACD         mome short | Sharpe=15147878.578 WR=71% | Trades= 5582 Wins=3980 | TP0.6/SL1.4   | {'f': 16.0, 'ss': 30.0, 'sig': 13.0}
+
+  ── 9m (14400 bars, 283 windows) ──
+    WaveTrend    mean short | Sharpe=459628353.055 WR=50% | Trades=   24 Wins=  12 | No TP/SL      | {'ap': 5.0, 'ch': 9.0}
+    RSI          mean long  | Sharpe=716553347.479 WR=60% | Trades=  920 Wins= 550 | TP1.3/SL1.3   | {'p': 20.0}
+    MACD         mome short | Sharpe=52267035.038 WR=66% | Trades= 4874 Wins=3236 | TP0.7/SL1.3   | {'f': 20.0, 'ss': 30.0, 'sig': 7.0}
+
+  ── 18m (7201 bars, 175 windows) ──
+    WaveTrend    mean short | Sharpe=524946996.898 WR=80% | Trades=   20 Wins=  16 | TP0.5/SL1.1   | {'ap': 5.0, 'ch': 9.0}
+    RSI          mome long  | Sharpe=1059090838.368 WR=40% | Trades=  419 Wins= 170 | No TP/SL      | {'p': 15.0}
+    MACD         mome short | Sharpe=43297425.955 WR=35% | Trades= 4686 Wins=1640 | TP1.2/SL0.6   | {'f': 16.0, 'ss': 35.0, 'sig': 9.0}
+
+SOL done in 2919s
+
+============================================================
+TAO
+============================================================
+
+  ── 3m (43201 bars, 426 windows) ──
+    WaveTrend    mean short | Sharpe=223307795.814 WR=66% | Trades=  411 Wins= 270 | TP0.3/SL1.4   | {'ap': 20.0, 'ch': 9.0}
+    RSI          mean long  | Sharpe=957429714.309 WR=70% | Trades= 1652 Wins=1160 | TP0.9/SL1.5   | {'p': 25.0}
+    MACD         mean long  | Sharpe=116738629.272 WR=46% | Trades=  426 Wins= 195 | No TP/SL      | {'f': 20.0, 'ss': 40.0, 'sig': 15.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    WaveTrend    mean short | Sharpe=245213252.289 WR=90% | Trades=  512 Wins= 459 | TP0.2/SL1.5   | {'ap': 20.0, 'ch': 9.0}
+    RSI          mean long  | Sharpe=1161141163.488 WR=76% | Trades=  665 Wins= 507 | TP0.9/SL1.5   | {'p': 30.0}
+    MACD         mean long  | Sharpe=157548937.620 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'f': 16.0, 'ss': 20.0, 'sig': 11.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    WaveTrend    mean short | Sharpe=2172464350.026 WR=67% | Trades=   12 Wins=   8 | No TP/SL      | {'ap': 14.0, 'ch': 15.0}
+    RSI          mome long  | Sharpe=1455607211.062 WR=42% | Trades=  620 Wins= 259 | No TP/SL      | {'p': 20.0}
+    MACD         mean long  | Sharpe=132642060.265 WR=43% | Trades=  283 Wins= 122 | No TP/SL      | {'f': 8.0, 'ss': 40.0, 'sig': 7.0}
+
+  ── 18m (7201 bars, 175 windows) ──
+    WaveTrend    mome long  | Sharpe=907344260.732 WR=36% | Trades=   68 Wins=  25 | No TP/SL      | {'ap': 17.0, 'ch': 3.0}
+    RSI          mome long  | Sharpe=2187898515.440 WR=44% | Trades=  531 Wins= 233 | No TP/SL      | {'p': 10.0}
+    MACD         mean long  | Sharpe=585500887.969 WR=45% | Trades=  175 Wins=  78 | No TP/SL      | {'f': 8.0, 'ss': 40.0, 'sig': 13.0}
+
+TAO done in 2879s
+
+============================================================
+XRP
+============================================================
+
+  ── 3m (43200 bars, 426 windows) ──
+rs, 426 windows) ──
+    WaveTrend    mean short | Sharpe=405884616.326 WR=43% | Trades=   28 Wins=  12 | No TP/SL      | {'ap': 8.0, 'ch': 12.0}
+    RSI          mean long  | Sharpe=372524038.629 WR=62% | Trades= 1385 Wins= 861 | TP0.6/SL0.9   | {'p': 30.0}
+    MACD         mome short | Sharpe=1928395.433 WR=77% | Trades=12394 Wins=9531 | TP0.3/SL1.0   | {'f': 20.0, 'ss': 35.0, 'sig': 9.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    WaveTrend    mean short | Sharpe=162910831.348 WR=75% | Trades=   16 Wins=  12 | TP1.0/SL0.9   | {'ap': 8.0, 'ch': 12.0}
+    RSI          mome long  | Sharpe=495334812.360 WR=34% | Trades=  877 Wins= 303 | No TP/SL      | {'p': 20.0}
+    MACD         mome short | Sharpe=10830846.424 WR=72% | Trades= 8603 Wins=6177 | TP0.4/SL1.0   | {'f': 16.0, 'ss': 40.0, 'sig': 5.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    WaveTrend    mome long  | Sharpe=480994692.522 WR=44% | Trades=  114 Wins=  51 | No TP/SL      | {'ap': 8.0, 'ch': 3.0}
+    RSI          mome long  | Sharpe=531726122.608 WR=32% | Trades=  923 Wins= 299 | No TP/SL      | {'p': 15.0}
+    MACD         mome short | Sharpe=6297996.351 WR=81% | Trades=10925 Wins=8849 | TP0.2/SL1.0   | {'f': 20.0, 'ss': 40.0, 'sig': 13.0}
+
+  ── 18m (7201 bars, 175 windows) ──
+    WaveTrend    mean short | Sharpe=97133594.750 WR=62% | Trades=   52 Wins=  32 | TP0.5/SL0.8   | {'ap': 14.0, 'ch': 12.0}
+    RSI          mome long  | Sharpe=1012326846.653 WR=36% | Trades=  531 Wins= 193 | No TP/SL      | {'p': 10.0}
+    MACD         mome short | Sharpe=30441291.502 WR=63% | Trades= 4682 Wins=2964 | TP0.6/SL1.0   | {'f': 12.0, 'ss': 25.0, 'sig': 5.0}
+
+XRP done in 1221s
+
+============================================================
+ZEC
+============================================================
+
+  ── 3m (43201 bars, 426 windows) ──
+    WaveTrend    mean short | Sharpe=248358509.594 WR=33% | Trades=   22 Wins=   7 | TP0.9/SL0.2   | {'ap': 8.0, 'ch': 12.0}
+    RSI          mome long  | Sharpe=762762402.179 WR=37% | Trades= 1031 Wins= 385 | No TP/SL      | {'p': 20.0}
+    MACD         mome short | Sharpe=6925042.449 WR=60% | Trades=14667 Wins=8815 | TP0.7/SL1.0   | {'f': 8.0, 'ss': 30.0, 'sig': 15.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    WaveTrend    mean short | Sharpe=608876409.761 WR=64% | Trades=   44 Wins=  28 | TP0.9/SL1.0   | {'ap': 17.0, 'ch': 15.0}
+    RSI          mome long  | Sharpe=1163357760.929 WR=37% | Trades=  597 Wins= 219 | No TP/SL      | {'p': 25.0}
+    MACD         mome short | Sharpe= -0.374 WR=55% | Trades=10664 Wins=5812 | TP0.9/SL1.0   | {'f': 16.0, 'ss': 20.0, 'sig': 11.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    WaveTrend    mean short | Sharpe=458654777.675 WR=46% | Trades=   52 Wins=  24 | TP0.9/SL0.2   | {'ap': 11.0, 'ch': 12.0}
+    RSI          mome long  | Sharpe=1188522699.498 WR=36% | Trades=  571 Wins= 204 | No TP/SL      | {'p': 15.0}
+    MACD         mome short | Sharpe= -0.076 WR=24% | Trades=18109 Wins=4419 | TP1.0/SL0.2   | {'f': 16.0, 'ss': 40.0, 'sig': 13.0}
+
+  ── 18m (7201 bars, 175 windows) ──
+    WaveTrend    mean short | Sharpe=742950563.038 WR=54% | Trades=   26 Wins=  14 | TP0.9/SL0.2   | {'ap': 20.0, 'ch': 12.0}
+    RSI          mome long  | Sharpe=1674933625.411 WR=41% | Trades=  279 Wins= 114 | No TP/SL      | {'p': 20.0}
+    MACD         mome short | Sharpe=  0.999 WR=27% | Trades=11276 Wins=3067 | TP1.0/SL0.2   | {'f': 20.0, 'ss': 40.0, 'sig': 11.0}
+
+ZEC done in 1228s
+
+============================================================
+SUI
+============================================================
+
+  ── 3m (43201 bars, 426 windows) ──
+    WaveTrend    mean short | Sharpe=615989188.150 WR=50% | Trades=   19 Wins=  10 | No TP/SL      | {'ap': 11.0, 'ch': 15.0}
+    RSI          mean long  | Sharpe=587489279.875 WR=58% | Trades= 1436 Wins= 839 | TP1.0/SL1.0   | {'p': 30.0}
+    MACD         mome short | Sharpe=8267395.981 WR=60% | Trades= 9040 Wins=5442 | TP0.7/SL1.0   | {'f': 20.0, 'ss': 30.0, 'sig': 9.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    WaveTrend    mome long  | Sharpe=321755574.207 WR=41% | Trades=  162 Wins=  67 | TP1.0/SL0.9   | {'ap': 17.0, 'ch': 3.0}
+    RSI          mome long  | Sharpe=742870892.037 WR=36% | Trades=  876 Wins= 318 | No TP/SL      | {'p': 20.0}
+    MACD         mome short | Sharpe=3698404.496 WR=76% | Trades=13687 Wins=10334 | TP0.3/SL1.0   | {'f': 16.0, 'ss': 40.0, 'sig': 7.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    WaveTrend    mean short | Sharpe=294412519.709 WR=74% | Trades=  202 Wins= 149 | TP0.3/SL1.0   | {'ap': 20.0, 'ch': 9.0}
+    RSI          mean long  | Sharpe=816484042.490 WR=63% | Trades=  744 Wins= 466 | TP1.0/SL0.8   | {'p': 30.0}
+    MACD         mome short | Sharpe=10759729.462 WR=71% | Trades=10248 Wins=7297 | TP0.4/SL1.0   | {'f': 16.0, 'ss': 40.0, 'sig': 11.0}
+
+  ── 18m (7201 bars, 175 windows) ──
+    WaveTrend    mean short | Sharpe=2452336438.354 WR=67% | Trades=   12 Wins=   8 | No TP/SL      | {'ap': 8.0, 'ch': 9.0}
+    RSI          mean long  | Sharpe=638632385.470 WR=63% | Trades= 1101 Wins= 689 | TP0.8/SL1.0   | {'p': 25.0}
+    MACD         mome short | Sharpe=25014970.013 WR=53% | Trades= 4540 Wins=2406 | TP1.0/SL1.0   | {'f': 20.0, 'ss': 30.0, 'sig': 5.0}
+
+SUI done in 1218s
+
+============================================================
+WLD
+============================================================
+
+  ── 3m (43201 bars, 426 windows) ──
+    WaveTrend    mome long  | Sharpe=241477419.439 WR=41% | Trades=  265 Wins= 108 | No TP/SL      | {'ap': 17.0, 'ch': 3.0}
+    RSI          mean long  | Sharpe=752058098.471 WR=62% | Trades= 1458 Wins= 905 | TP1.0/SL1.0   | {'p': 30.0}
+    MACD         mean long  | Sharpe=4690974.072 WR=60% | Trades=13008 Wins=7766 | TP0.5/SL1.0   | {'f': 8.0, 'ss': 35.0, 'sig': 9.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    WaveTrend    mean short | Sharpe=506112627.479 WR=67% | Trades=   54 Wins=  36 | TP0.9/SL0.8   | {'ap': 11.0, 'ch': 12.0}
+    RSI          mean long  | Sharpe=677584239.661 WR=61% | Trades= 1735 Wins=1055 | TP1.0/SL1.0   | {'p': 20.0}
+    MACD         mome short | Sharpe=15468634.713 WR=52% | Trades= 6705 Wins=3493 | TP1.0/SL1.0   | {'f': 16.0, 'ss': 40.0, 'sig': 15.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    WaveTrend    mome long  | Sharpe=1234273320.719 WR=36% | Trades=   86 Wins=  31 | No TP/SL      | {'ap': 20.0, 'ch': 3.0}
+    RSI          mean long  | Sharpe=746926763.879 WR=61% | Trades= 1731 Wins=1059 | TP0.9/SL1.0   | {'p': 25.0}
+    MACD         mome short | Sharpe=15468634.409 WR=52% | Trades= 6249 Wins=3281 | TP1.0/SL1.0   | {'f': 8.0, 'ss': 40.0, 'sig': 11.0}
+
+  ── 18m (7201 bars, 175 windows) ──
+    WaveTrend    mome long  | Sharpe=2231998768.148 WR=50% | Trades=   32 Wins=  16 | No TP/SL      | {'ap': 14.0, 'ch': 3.0}
+    RSI          mome long  | Sharpe=827133373.447 WR=34% | Trades=  435 Wins= 147 | No TP/SL      | {'p': 15.0}
+    MACD         mome short | Sharpe=16857502.503 WR=60% | Trades= 6357 Wins=3821 | TP0.7/SL1.0   | {'f': 20.0, 'ss': 35.0, 'sig': 11.0}
+
+WLD done in 1228s
+
+============================================================
+BNB
+============================================================
+
+  ── 3m (43201 bars, 426 windows) ──
+    WaveTrend    mome short | Sharpe=34051012.254 WR=63% | Trades= 4177 Wins=2627 | TP0.6/SL1.0   | {'ap': 8.0, 'ch': 12.0}
+    RSI          mean long  | Sharpe=312309523.909 WR=54% | Trades= 1120 Wins= 606 | TP0.9/SL0.9   | {'p': 30.0}
+    MACD         mome short | Sharpe=34051012.213 WR=63% | Trades= 4173 Wins=2621 | TP0.6/SL1.0   | {'f': 20.0, 'ss': 20.0, 'sig': 5.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    WaveTrend    mean short | Sharpe=526787675.181 WR=67% | Trades=   16 Wins=  11 | TP0.5/SL1.0   | {'ap': 14.0, 'ch': 15.0}
+    RSI          mean long  | Sharpe=455290053.631 WR=63% | Trades=  746 Wins= 468 | TP0.7/SL1.0   | {'p': 30.0}
+    MACD         mean long  | Sharpe=46846496.571 WR=42% | Trades= 3896 Wins=1625 | TP1.0/SL0.6   | {'f': 16.0, 'ss': 20.0, 'sig': 9.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    WaveTrend    mome short | Sharpe=32995594.908 WR=69% | Trades= 4270 Wins=2933 | TP0.5/SL1.0   | {'ap': 17.0, 'ch': 9.0}
+    RSI          mean long  | Sharpe=629476478.282 WR=61% | Trades=  741 Wins= 455 | TP1.0/SL0.9   | {'p': 25.0}
+    MACD         mome short | Sharpe=35606889.410 WR=68% | Trades= 4213 Wins=2877 | TP0.5/SL1.0   | {'f': 8.0, 'ss': 40.0, 'sig': 9.0}
+
+  ── 18m (7201 bars, 175 windows) ──
+    WaveTrend    mean short | Sharpe=822242391.633 WR=67% | Trades=   24 Wins=  16 | TP0.9/SL0.8   | {'ap': 20.0, 'ch': 12.0}
+    RSI          mean long  | Sharpe=701694064.416 WR=59% | Trades=  485 Wins= 287 | TP1.0/SL1.0   | {'p': 25.0}
+    MACD         mome short | Sharpe=36463063.386 WR=52% | Trades= 2277 Wins=1191 | TP0.9/SL1.0   | {'f': 8.0, 'ss': 40.0, 'sig': 15.0}
+
+BNB done in 1216s
+
+============================================================
+DOGE
+============================================================
+
+  ── 3m (43201 bars, 426 windows) ──
+    WaveTrend    mean short | Sharpe=573541055.833 WR=50% | Trades=   24 Wins=  12 | No TP/SL      | {'ap': 11.0, 'ch': 12.0}
+    RSI          mome long  | Sharpe=454393634.247 WR=34% | Trades= 1284 Wins= 434 | No TP/SL      | {'p': 25.0}
+    MACD         mome short | Sharpe=3573970.763 WR=73% | Trades=11198 Wins=8219 | TP0.4/SL1.0   | {'f': 20.0, 'ss': 40.0, 'sig': 13.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    WaveTrend    mome short | Sharpe=112540958.992 WR=44% | Trades= 4001 Wins=1776 | No TP/SL      | {'ap': 20.0, 'ch': 3.0}
+    RSI          mome long  | Sharpe=620727865.710 WR=38% | Trades=  418 Wins= 158 | No TP/SL      | {'p': 30.0}
+    MACD         mome short | Sharpe=2016957.596 WR=82% | Trades=13997 Wins=11464 | TP0.2/SL1.0   | {'f': 8.0, 'ss': 25.0, 'sig': 9.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+0}
+    RSI          mome long  | Sharpe=843936191.339 WR=37% | Trades=  566 Wins= 208 | No TP/SL      | {'p': 20.0}
+    MACD         mome short | Sharpe=14566601.185 WR=58% | Trades= 5183 Wins=3011 | TP0.8/SL1.0   | {'f': 16.0, 'ss': 30.0, 'sig': 15.0}
+
+  ── 18m (7201 bars, 175 windows) ──
+    WaveTrend    mean short | Sharpe=70691755.150 WR=48% | Trades= 1487 Wins= 721 | TP0.6/SL1.0   | {'ap': 5.0, 'ch': 3.0}
+    RSI          mome long  | Sharpe=1090801071.847 WR=35% | Trades=  528 Wins= 184 | No TP/SL      | {'p': 10.0}
+    MACD         mome short | Sharpe=5980848.690 WR=74% | Trades= 7199 Wins=5306 | TP0.3/SL1.0   | {'f': 16.0, 'ss': 30.0, 'sig': 9.0}
+
+DOGE done in 963s
+
+============================================================
+ENA
+============================================================
+
+  ── 3m (43201 bars, 426 windows) ──
+    WaveTrend    mean short | Sharpe=198304768.071 WR=88% | Trades=   82 Wins=  72 | TP0.2/SL1.0   | {'ap': 17.0, 'ch': 12.0}
+    RSI          mean long  | Sharpe=716092987.101 WR=63% | Trades= 1668 Wins=1056 | TP0.8/SL1.0   | {'p': 30.0}
+    MACD         mome short | Sharpe=12001405.810 WR=58% | Trades= 9551 Wins=5549 | TP0.8/SL1.0   | {'f': 16.0, 'ss': 30.0, 'sig': 9.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    WaveTrend    mean long  | Sharpe=12105709.725 WR=46% | Trades=10177 Wins=4681 | TP0.8/SL0.8   | {'ap': 8.0, 'ch': 15.0}
+    RSI          mome long  | Sharpe=749309890.925 WR=40% | Trades=  432 Wins= 171 | No TP/SL      | {'p': 30.0}
+    MACD         mean long  | Sharpe=12105709.725 WR=46% | Trades=10177 Wins=4681 | TP0.8/SL0.8   | {'f': 20.0, 'ss': 30.0, 'sig': 11.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    WaveTrend    mean short | Sharpe=173414598.784 WR=64% | Trades=  124 Wins=  79 | TP0.6/SL1.0   | {'ap': 17.0, 'ch': 12.0}
+    RSI          mean long  | Sharpe=683450754.654 WR=56% | Trades= 1732 Wins= 973 | TP1.0/SL1.0   | {'p': 25.0}
+    MACD         mean long  | Sharpe=3698402.334 WR=68% | Trades=12964 Wins=8751 | TP0.3/SL1.0   | {'f': 8.0, 'ss': 20.0, 'sig': 9.0}
+
+  ── 18m (7201 bars, 175 windows) ──
+    WaveTrend    mean short | Sharpe=880216233.424 WR=50% | Trades=   16 Wins=   8 | TP1.0/SL0.1   | {'ap': 5.0, 'ch': 9.0}
+    RSI          mome long  | Sharpe=1082214474.261 WR=39% | Trades=  521 Wins= 201 | No TP/SL      | {'p': 10.0}
+    MACD         mome short | Sharpe= 12.226 WR=59% | Trades= 6170 Wins=3653 | TP0.8/SL1.0   | {'f': 8.0, 'ss': 30.0, 'sig': 7.0}
+
+ENA done in 957s
+
+============================================================
+AVAX
+============================================================
+
+  ── 3m (43201 bars, 426 windows) ──
+    WaveTrend    mean short | Sharpe=65086609.412 WR=64% | Trades=  377 Wins= 243 | TP0.2/SL1.0   | {'ap': 14.0, 'ch': 9.0}
+    RSI          mean long  | Sharpe=510441301.396 WR=57% | Trades= 1195 Wins= 685 | TP1.0/SL1.0   | {'p': 30.0}
+    MACD         mome short | Sharpe=6306495.786 WR=85% | Trades=18872 Wins=16003 | TP0.2/SL1.0   | {'f': 8.0, 'ss': 35.0, 'sig': 5.0}
+
+  ── 6m (21601 bars, 283 windows) ──
+    WaveTrend    mome long  | Sharpe=182961884.852 WR=39% | Trades=   71 Wins=  27 | TP1.0/SL0.1   | {'ap': 8.0, 'ch': 3.0}
+    RSI          mean long  | Sharpe=601301453.497 WR=62% | Trades= 1730 Wins=1073 | TP0.8/SL1.0   | {'p': 25.0}
+    MACD         mome short | Sharpe=31001929.684 WR=52% | Trades= 4541 Wins=2379 | TP1.0/SL1.0   | {'f': 20.0, 'ss': 25.0, 'sig': 13.0}
+
+  ── 9m (14401 bars, 283 windows) ──
+    WaveTrend    mome long  | Sharpe=1031536926.243 WR=33% | Trades=   12 Wins=   4 | No TP/SL      | {'ap': 20.0, 'ch': 6.0}
+    RSI          mean long  | Sharpe=572588195.327 WR=62% | Trades= 1150 Wins= 710 | TP0.8/SL1.0   | {'p': 20.0}
+    MACD         mome short | Sharpe=18680101.773 WR=47% | Trades= 5018 Wins=2353 | TP1.0/SL0.8   | {'f': 12.0, 'ss': 30.0, 'sig': 9.0}
+
+  ── 18m (7201 bars, 175 windows) ──
+    WaveTrend    mome long  | Sharpe=1712961300.424 WR=100% | Trades=   12 Wins=  12 | TP0.8/SL1.0   | {'ap': 17.0, 'ch': 6.0}
+    RSI          mome long  | Sharpe=1028268144.277 WR=38% | Trades=  410 Wins= 157 | No TP/SL      | {'p': 15.0}
+    MACD         mome short | Sharpe=542521.143 WR=83% | Trades= 9951 Wins=8220 | TP0.1/SL1.0   | {'f': 20.0, 'ss': 40.0, 'sig': 7.0}
+
+AVAX done in 954s
+
+
+==============================================================================================================
+12-COIN TP/SL ANALYSIS — TOP 3 by TRADE COUNT (per coin) | $10×3x | 0.1-1.0% TP/SL
+==============================================================================================================
+#   Coin   TF Ind          Str  Dir   TP/SL          Trades  Wins   WR% Sharpe    Params
+--------------------------------------------------------------------------------------------------------------
+1   BTC    3m MACD         mean long  TP0.5/SL0.6      5842  3073 53% 35265418.8  {'f': 12.0, 'ss': 30.0, 'sig': 5.0}
+2   BTC    3m RSI          mean long  TP0.3/SL1.0      2404  1668 69% 223488911.5  {'p': 20.0}
+3   BTC    6m RSI          mean long  TP0.6/SL1.0      1242   784 63% 346239237.2  {'p': 20.0}
+4   ETH    3m MACD         mome short TP0.6/SL1.0      7511  4890 65% 25340531.0  {'f': 16.0, 'ss': 35.0, 'sig': 7.0}
+5   ETH    3m RSI          mean long  TP0.8/SL1.0      1706  1036 61% 401293830.1  {'p': 25.0}
+6   ETH    6m RSI          mean long  TP1.0/SL1.0      1624   968 60% 552632957.8  {'p': 25.0}
+7   SOL    3m MACD         mome short TP0.5/SL1.0      9765  6640 68% 17888444.9  {'f': 8.0, 'ss': 40.0, 'sig': 5.0}
+8   SOL    6m MACD         mome short TP0.4/SL1.0      9745  7046 72% 8482996.9  {'f': 16.0, 'ss': 25.0, 'sig': 15.0}
+9   SOL    9m MACD         mome short TP0.5/SL1.0      7708  5141 67% 18585905.5  {'f': 12.0, 'ss': 20.0, 'sig': 9.0}
+10  TAO    3m RSI          mome long  None             1098   416 38% 910377460.2  {'p': 20.0}
+11  TAO    6m RSI          mome long  None              933   331 36% 882603707.1  {'p': 15.0}
+12  TAO    9m RSI          mome long  None              620   259 42% 1455607211.1  {'p': 20.0}
+13  XRP    3m MACD         mome short TP0.3/SL1.0     12394  9531 77% 1928395.4  {'f': 12.0, 'ss': 40.0, 'sig': 11.0}
+14  XRP    9m MACD         mome short TP0.2/SL1.0     10925  8849 81% 6297996.4  {'f': 16.0, 'ss': 20.0, 'sig': 9.0}
+15  XRP    6m MACD         mome short TP0.4/SL1.0      8603  6177 72% 10830846.4  {'f': 12.0, 'ss': 35.0, 'sig': 7.0}
+16  ZEC    6m MACD         mome short TP0.1/SL1.0     27620 22676 82% 335478.3  {'f': 12.0, 'ss': 20.0, 'sig': 13.0}
+17  ZEC    9m MACD         mome short TP1.0/SL0.1     20359  4051 20%      0.9  {'f': 8.0, 'ss': 40.0, 'sig': 15.0}
+18  ZEC    3m MACD         mome short TP0.6/SL1.0     16623 10605 64% 5808013.6  {'f': 16.0, 'ss': 40.0, 'sig': 11.0}
+19  SUI    6m MACD         mome short TP0.3/SL1.0     13687 10334 76% 3698404.5  {'f': 16.0, 'ss': 40.0, 'sig': 9.0}
+20  SUI    9m MACD         mome short TP0.4/SL1.0     10248  7297 71% 10759729.5  {'f': 8.0, 'ss': 30.0, 'sig': 5.0}
+21  SUI    3m MACD         mome short TP0.8/SL1.0      8118  4603 57% 5329803.6  {'f': 12.0, 'ss': 35.0, 'sig': 11.0}
+22  WLD    3m MACD         mean long  TP0.5/SL1.0     13008  7766 60% 4690974.1  {'f': 8.0, 'ss': 25.0, 'sig': 7.0}
+23  WLD    18m MACD         mome short TP0.6/SL1.0      6857  4320 63% 14138340.7  {'f': 20.0, 'ss': 30.0, 'sig': 11.0}
+24  WLD    6m WaveTrend    mome short TP1.0/SL1.0      6793  3621 53% 15468635.1  {'ap': 20.0, 'ch': 9.0}
+25  BNB    9m MACD         mome short TP0.5/SL1.0      4213  2877 68% 35606889.4  {'f': 8.0, 'ss': 35.0, 'sig': 5.0}
+26  BNB    3m WaveTrend    mome short TP0.6/SL1.0      4175  2622 63% 34051012.2  {'ap': 17.0, 'ch': 15.0}
+27  BNB    3m MACD         mome short TP0.6/SL1.0      4173  2621 63% 34051012.2  {'f': 8.0, 'ss': 20.0, 'sig': 7.0}
+28  DOGE   6m MACD         mome short TP0.2/SL1.0     13997 11464 82% 2016957.6  {'f': 8.0, 'ss': 30.0, 'sig': 15.0}
+29  DOGE   3m MACD         mome short TP0.4/SL1.0     11198  8219 73% 3573970.8  {'f': 16.0, 'ss': 35.0, 'sig': 9.0}
+30  DOGE   18m MACD         mome short TP0.3/SL1.0      7199  5306 74% 5980848.7  {'f': 16.0, 'ss': 30.0, 'sig': 9.0}
+31  ENA    9m MACD         mean long  TP0.3/SL1.0     12964  8751 68% 3698402.3  {'f': 8.0, 'ss': 20.0, 'sig': 9.0}
+32  ENA    6m WaveTrend    mean long  TP0.8/SL0.8     10177  4681 46% 12105709.7  {'ap': 8.0, 'ch': 15.0}
+33  ENA    6m MACD         mean long  TP0.8/SL0.8     10177  4681 46% 12105709.7  {'f': 20.0, 'ss': 30.0, 'sig': 11.0}
+34  AVAX   3m MACD         mome short TP0.2/SL1.0     18872 16003 85% 6306495.8  {'f': 8.0, 'ss': 35.0, 'sig': 5.0}
+35  AVAX   18m MACD         mome short TP0.1/SL1.0      9951  8220 83% 542521.1  {'f': 20.0, 'ss': 40.0, 'sig': 7.0}
+36  AVAX   9m MACD         mome short TP1.0/SL0.8      5018  2353 47% 18680101.8  {'f': 12.0, 'ss': 30.0, 'sig': 9.0}
+
+
+==============================================================================================================
+TOP 10 OVERALL BY SHARPE
+==============================================================================================================
+1   WLD    9m WaveTrend    mean short None               20    20 100% 3078270942.8  {'ap': 14.0, 'ch': 12.0}
+2   TAO    18m RSI          mome long  None              446   172 38% 2061070777.2  {'p': 15.0}
+3   AVAX   18m WaveTrend    mome long  TP0.8/SL1.0        12    12 100% 1712961300.4  {'ap': 17.0, 'ch': 6.0}
+4   ZEC    18m RSI          mome long  None              279   114 41% 1674933625.4  {'p': 20.0}
+5   ZEC    18m WaveTrend    mean short None               16     8 50% 1629789460.9  {'ap': 8.0, 'ch': 9.0}
+6   TAO    9m RSI          mome long  None              620   259 42% 1455607211.1  {'p': 20.0}
+7   TAO    6m WaveTrend    mean short None               16    12 75% 1414781937.4  {'ap': 14.0, 'ch': 12.0}
+8   ETH    9m WaveTrend    mean short TP0.6/SL0.8        16    16 100% 1350780547.1  {'ap': 11.0, 'ch': 12.0}
+9   ZEC    6m RSI          mome long  None              513   200 39% 1238100404.6  {'p': 20.0}
+10  SUI    6m WaveTrend    mome long  TP1.0/SL0.3        12     8 67% 1157797922.4  {'ap': 5.0, 'ch': 3.0}
+
+
+==============================================================================================================
+TOP 10 BY TRADE VOLUME
+==============================================================================================================
+1   ZEC    6m MACD         mome short TP0.1/SL1.0     27620 22676 82% 335478.3  {'f': 12.0, 'ss': 20.0, 'sig': 13.0}
+2   ZEC    9m MACD         mome short TP1.0/SL0.1     20359  4051 20%      0.9  {'f': 8.0, 'ss': 40.0, 'sig': 15.0}
+3   AVAX   3m MACD         mome short TP0.2/SL1.0     18872 16003 85% 6306495.8  {'f': 8.0, 'ss': 35.0, 'sig': 5.0}
+4   ZEC    3m MACD         mome short TP0.6/SL1.0     16623 10605 64% 5808013.6  {'f': 16.0, 'ss': 40.0, 'sig': 11.0}
+5   DOGE   6m MACD         mome short TP0.2/SL1.0     13997 11464 82% 2016957.6  {'f': 8.0, 'ss': 30.0, 'sig': 15.0}
+6   SUI    6m MACD         mome short TP0.3/SL1.0     13687 10334 76% 3698404.5  {'f': 16.0, 'ss': 40.0, 'sig': 9.0}
+7   WLD    3m MACD         mean long  TP0.5/SL1.0     13008  7766 60% 4690974.1  {'f': 8.0, 'ss': 25.0, 'sig': 7.0}
+8   ENA    9m MACD         mean long  TP0.3/SL1.0     12964  8751 68% 3698402.3  {'f': 8.0, 'ss': 20.0, 'sig': 9.0}
+9   XRP    3m MACD         mome short TP0.3/SL1.0     12394  9531 77% 1928395.4  {'f': 12.0, 'ss': 40.0, 'sig': 11.0}
+10  ZEC    18m MACD         mome short TP1.0/SL0.1     11849  2856 24%      2.4  {'f': 20.0, 'ss': 35.0, 'sig': 9.0}
+
+
+--- KEY FINDINGS ---
+Configs preferring TP/SL: 102/144 | No TP/SL: 42
+Most common TP: 1.0%
+TP range: 0.1% — 1.0%
+Avg trades with TP/SL: 4151 | Avg trades without: 492
+
+Saved → /home/fucktard/.openclaw/workspace/skills/hyperliquid-trading/scripts/tpsl_12coin_results.json  |  Total time: 11509s

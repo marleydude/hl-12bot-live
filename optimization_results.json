@@ -1,0 +1,1150 @@
+{
+  "BTC": {
+    "SMA": null,
+    "EMA": null,
+    "DEMA": null,
+    "HMA": null,
+    "WMA": null,
+    "ZLEMA": null,
+    "SMMA": null,
+    "RSI": {
+      "sharpe": -37.0756,
+      "return": -0.9625,
+      "drawdown": 96.24,
+      "trades": 4177,
+      "winrate": 0.163,
+      "profit_factor": 0.362,
+      "params": {
+        "p": 9
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "CCI": {
+      "sharpe": -16.8261,
+      "return": -0.6003,
+      "drawdown": 60.04,
+      "trades": 1409,
+      "winrate": 0.195,
+      "profit_factor": 0.663,
+      "params": {
+        "p": 23
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "ROC": null,
+    "Momentum": {
+      "sharpe": -16.6429,
+      "return": -0.6,
+      "drawdown": 59.88,
+      "trades": 1500,
+      "winrate": 0.213,
+      "profit_factor": 0.649,
+      "params": {
+        "p": 17
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "WilliamsR": null,
+    "MACD": {
+      "sharpe": 0.6708,
+      "return": -0.0183,
+      "drawdown": 22.4,
+      "trades": 405,
+      "winrate": 0.489,
+      "profit_factor": 0.997,
+      "params": {
+        "p1": 20,
+        "p2": 16,
+        "ps": 11
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "MACDSignal": {
+      "sharpe": 2.3457,
+      "return": 0.0242,
+      "drawdown": 22.24,
+      "trades": 272,
+      "winrate": 0.331,
+      "profit_factor": 1.046,
+      "params": {
+        "p1": 24,
+        "p2": 28,
+        "ps": 15
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "MACDHist": {
+      "sharpe": 73.9313,
+      "return": 0.3214,
+      "drawdown": 8.76,
+      "trades": 7,
+      "winrate": 0.571,
+      "profit_factor": 3.597,
+      "params": {
+        "p1": 24,
+        "p2": 20,
+        "ps": 7
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "StochK": {
+      "sharpe": -24.7957,
+      "return": -0.7945,
+      "drawdown": 79.45,
+      "trades": 2344,
+      "winrate": 0.168,
+      "profit_factor": 0.524,
+      "params": {
+        "k": 19,
+        "d": 3
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "StochD": {
+      "sharpe": -19.5558,
+      "return": -0.6386,
+      "drawdown": 63.82,
+      "trades": 1593,
+      "winrate": 0.23,
+      "profit_factor": 0.59,
+      "params": {
+        "k": 23,
+        "d": 5
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "MFI": {
+      "sharpe": -30.8096,
+      "return": -0.8979,
+      "drawdown": 89.78,
+      "trades": 2984,
+      "winrate": 0.212,
+      "profit_factor": 0.441,
+      "params": {
+        "p": 10
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "OBV": {
+      "sharpe": 20.3214,
+      "return": 0.2144,
+      "drawdown": 4.28,
+      "trades": 34,
+      "winrate": 0.118,
+      "profit_factor": 4.524,
+      "params": {},
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "VWAP": null,
+    "ATR": {
+      "sharpe": -114.0842,
+      "return": -0.2087,
+      "drawdown": 20.86,
+      "trades": 291,
+      "winrate": 0.089,
+      "profit_factor": 0.113,
+      "params": {
+        "p": 25
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "StdDev": {
+      "sharpe": -48.9316,
+      "return": -0.8361,
+      "drawdown": 83.6,
+      "trades": 2630,
+      "winrate": 0.4,
+      "profit_factor": 0.366,
+      "params": {
+        "p": 5
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "BB_Upper": null,
+    "BB_Middle": null,
+    "BB_Lower": null,
+    "BB_Bandwidth": null,
+    "BB_PctB": null,
+    "KC_Upper": null,
+    "KC_Middle": null,
+    "KC_Lower": null,
+    "DonchianUpper": null,
+    "DonchianMid": null,
+    "DonchianLower": null,
+    "IchimokuTenkan": null,
+    "IchimokuKijun": null,
+    "IchimokuSpanA": null,
+    "IchimokuSpanB": null,
+    "ADX": null,
+    "AroonOsc": {
+      "sharpe": -9.542,
+      "return": -0.3987,
+      "drawdown": 40.4,
+      "trades": 1046,
+      "winrate": 0.448,
+      "profit_factor": 0.75,
+      "params": {
+        "p": 20
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "KST": {
+      "sharpe": 80.7139,
+      "return": 0.2912,
+      "drawdown": 0.03,
+      "trades": 5,
+      "winrate": 0.8,
+      "profit_factor": 141.903,
+      "params": {
+        "r1": 5,
+        "r2": 15,
+        "r3": 25,
+        "r4": 30,
+        "s": 9
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "DPO": {
+      "sharpe": -19.8082,
+      "return": -0.7199,
+      "drawdown": 72.0,
+      "trades": 1950,
+      "winrate": 0.344,
+      "profit_factor": 0.581,
+      "params": {
+        "p": 50
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "Fisher": null,
+    "Supertrend": null,
+    "ChandelierLong": null,
+    "ChandelierShort": null,
+    "FibRetracement": null,
+    "ParabolicSAR": null,
+    "PivotR1": null,
+    "PivotS1": null,
+    "PivotR2": null,
+    "PivotS2": null,
+    "TTMSqueeze": {
+      "sharpe": 42.3426,
+      "return": 0.2632,
+      "drawdown": 8.11,
+      "trades": 16,
+      "winrate": 0.438,
+      "profit_factor": 2.728,
+      "params": {
+        "bb_p": 10,
+        "bb_d": 15,
+        "kc_p": 10,
+        "kc_m": 25
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "BullishEngulf": null,
+    "BearishEngulf": null,
+    "InsideBar": null,
+    "PctChange": null,
+    "Highest": null,
+    "Lowest": null,
+    "AO": {
+      "sharpe": -5.2592,
+      "return": -0.1856,
+      "drawdown": 24.03,
+      "trades": 533,
+      "winrate": 0.27,
+      "profit_factor": 0.868,
+      "params": {
+        "f": 9,
+        "s": 35
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "PPO": null
+  },
+  "ETH": {
+    "SMA": null,
+    "EMA": null,
+    "DEMA": null,
+    "HMA": null,
+    "WMA": null,
+    "ZLEMA": null,
+    "SMMA": null,
+    "RSI": {
+      "sharpe": -24.9476,
+      "return": -0.948,
+      "drawdown": 94.8,
+      "trades": 4176,
+      "winrate": 0.193,
+      "profit_factor": 0.499,
+      "params": {
+        "p": 9
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "CCI": {
+      "sharpe": -10.0543,
+      "return": -0.5306,
+      "drawdown": 53.17,
+      "trades": 1305,
+      "winrate": 0.169,
+      "profit_factor": 0.768,
+      "params": {
+        "p": 29
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "ROC": null,
+    "Momentum": {
+      "sharpe": 22.5966,
+      "return": 0.3124,
+      "drawdown": 23.89,
+      "trades": 52,
+      "winrate": 0.442,
+      "profit_factor": 1.379,
+      "params": {
+        "p": 5
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "WilliamsR": null,
+    "MACD": {
+      "sharpe": 108.8656,
+      "return": 0.4012,
+      "drawdown": 0.0,
+      "trades": 7,
+      "winrate": 0.857,
+      "profit_factor": 10163.719,
+      "params": {
+        "p1": 12,
+        "p2": 24,
+        "ps": 11
+      },
+      "direction": "short",
+      "upper": 30,
+      "lower": 70
+    },
+    "MACDSignal": {
+      "sharpe": 106.3712,
+      "return": 0.4027,
+      "drawdown": 0.29,
+      "trades": 7,
+      "winrate": 0.714,
+      "profit_factor": 124.293,
+      "params": {
+        "p1": 12,
+        "p2": 20,
+        "ps": 7
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "MACDHist": {
+      "sharpe": 114.6888,
+      "return": 0.402,
+      "drawdown": 0.08,
+      "trades": 5,
+      "winrate": 0.8,
+      "profit_factor": 534.9,
+      "params": {
+        "p1": 12,
+        "p2": 24,
+        "ps": 7
+      },
+      "direction": "short",
+      "upper": 10,
+      "lower": 90
+    },
+    "StochK": {
+      "sharpe": -16.262,
+      "return": -0.7502,
+      "drawdown": 75.01,
+      "trades": 2221,
+      "winrate": 0.172,
+      "profit_factor": 0.627,
+      "params": {
+        "k": 29,
+        "d": 3
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "StochD": {
+      "sharpe": -11.3944,
+      "return": -0.5726,
+      "drawdown": 57.47,
+      "trades": 1712,
+      "winrate": 0.257,
+      "profit_factor": 0.748,
+      "params": {
+        "k": 17,
+        "d": 5
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "MFI": {
+      "sharpe": -21.2495,
+      "return": -0.8724,
+      "drawdown": 87.25,
+      "trades": 2886,
+      "winrate": 0.252,
+      "profit_factor": 0.576,
+      "params": {
+        "p": 10
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "OBV": {
+      "sharpe": 27.9323,
+      "return": 0.2064,
+      "drawdown": 6.94,
+      "trades": 15,
+      "winrate": 0.2,
+      "profit_factor": 3.729,
+      "params": {},
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "VWAP": null,
+    "ATR": {
+      "sharpe": 49.1896,
+      "return": 0.4887,
+      "drawdown": 16.27,
+      "trades": 26,
+      "winrate": 0.462,
+      "profit_factor": 2.526,
+      "params": {
+        "p": 5
+      },
+      "direction": "short",
+      "upper": 30,
+      "lower": 70
+    },
+    "StdDev": {
+      "sharpe": 62.9505,
+      "return": 0.3978,
+      "drawdown": 16.03,
+      "trades": 11,
+      "winrate": 0.545,
+      "profit_factor": 2.525,
+      "params": {
+        "p": 5
+      },
+      "direction": "short",
+      "upper": 35,
+      "lower": 65
+    },
+    "BB_Upper": null,
+    "BB_Middle": null,
+    "BB_Lower": null,
+    "BB_Bandwidth": null,
+    "BB_PctB": null,
+    "KC_Upper": null,
+    "KC_Middle": null,
+    "KC_Lower": null,
+    "DonchianUpper": null,
+    "DonchianMid": null,
+    "DonchianLower": null,
+    "IchimokuTenkan": null,
+    "IchimokuKijun": null,
+    "IchimokuSpanA": null,
+    "IchimokuSpanB": null,
+    "ADX": null,
+    "AroonOsc": {
+      "sharpe": -5.1956,
+      "return": -0.3228,
+      "drawdown": 42.44,
+      "trades": 1019,
+      "winrate": 0.515,
+      "profit_factor": 0.859,
+      "params": {
+        "p": 20
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "KST": {
+      "sharpe": 125.9053,
+      "return": 0.4017,
+      "drawdown": 0.16,
+      "trades": 5,
+      "winrate": 0.8,
+      "profit_factor": 73.646,
+      "params": {
+        "r1": 15,
+        "r2": 5,
+        "r3": 10,
+        "r4": 20,
+        "s": 15
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "DPO": {
+      "sharpe": 80.7087,
+      "return": 0.4679,
+      "drawdown": 11.02,
+      "trades": 7,
+      "winrate": 0.857,
+      "profit_factor": 3.029,
+      "params": {
+        "p": 10
+      },
+      "direction": "short",
+      "upper": 35,
+      "lower": 65
+    },
+    "Fisher": null,
+    "Supertrend": null,
+    "ChandelierLong": null,
+    "ChandelierShort": null,
+    "FibRetracement": null,
+    "ParabolicSAR": null,
+    "PivotR1": null,
+    "PivotS1": null,
+    "PivotR2": null,
+    "PivotS2": null,
+    "TTMSqueeze": {
+      "sharpe": 40.5983,
+      "return": 0.3273,
+      "drawdown": 16.23,
+      "trades": 16,
+      "winrate": 0.562,
+      "profit_factor": 2.169,
+      "params": {
+        "bb_p": 10,
+        "bb_d": 15,
+        "kc_p": 10,
+        "kc_m": 25
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "BullishEngulf": null,
+    "BearishEngulf": null,
+    "InsideBar": null,
+    "PctChange": null,
+    "Highest": null,
+    "Lowest": null,
+    "AO": {
+      "sharpe": 101.6999,
+      "return": 0.3935,
+      "drawdown": 0.16,
+      "trades": 8,
+      "winrate": 0.875,
+      "profit_factor": 230.724,
+      "params": {
+        "f": 9,
+        "s": 20
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "PPO": null
+  },
+  "SOL": {
+    "SMA": {
+      "sharpe": -32.5144,
+      "return": -0.5185,
+      "drawdown": 55.16,
+      "trades": 751,
+      "winrate": 0.334,
+      "profit_factor": 0.431,
+      "params": {
+        "p": 25
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "EMA": {
+      "sharpe": -31.5399,
+      "return": -0.4984,
+      "drawdown": 51.35,
+      "trades": 740,
+      "winrate": 0.334,
+      "profit_factor": 0.463,
+      "params": {
+        "p": 15
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "DEMA": {
+      "sharpe": -29.6909,
+      "return": -0.4803,
+      "drawdown": 50.72,
+      "trades": 798,
+      "winrate": 0.335,
+      "profit_factor": 0.48,
+      "params": {
+        "p": 105
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "HMA": {
+      "sharpe": -28.5211,
+      "return": -0.4576,
+      "drawdown": 48.86,
+      "trades": 746,
+      "winrate": 0.331,
+      "profit_factor": 0.501,
+      "params": {
+        "p": 135
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "WMA": {
+      "sharpe": -30.0793,
+      "return": -0.4626,
+      "drawdown": 49.98,
+      "trades": 766,
+      "winrate": 0.332,
+      "profit_factor": 0.475,
+      "params": {
+        "p": 55
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "ZLEMA": {
+      "sharpe": 3.7235,
+      "return": 0.0048,
+      "drawdown": 3.65,
+      "trades": 18,
+      "winrate": 0.444,
+      "profit_factor": 1.053,
+      "params": {
+        "p": 185
+      },
+      "direction": "short",
+      "upper": 30,
+      "lower": 70
+    },
+    "SMMA": {
+      "sharpe": -33.835,
+      "return": -0.4974,
+      "drawdown": 52.75,
+      "trades": 753,
+      "winrate": 0.299,
+      "profit_factor": 0.443,
+      "params": {
+        "p": 15
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "RSI": {
+      "sharpe": -24.2763,
+      "return": -0.9606,
+      "drawdown": 96.06,
+      "trades": 4225,
+      "winrate": 0.199,
+      "profit_factor": 0.527,
+      "params": {
+        "p": 7
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "CCI": {
+      "sharpe": -10.9229,
+      "return": -0.6192,
+      "drawdown": 61.83,
+      "trades": 1343,
+      "winrate": 0.173,
+      "profit_factor": 0.726,
+      "params": {
+        "p": 29
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "ROC": null,
+    "Momentum": null,
+    "WilliamsR": null,
+    "MACD": null,
+    "MACDSignal": null,
+    "MACDHist": null,
+    "StochK": {
+      "sharpe": -15.321,
+      "return": -0.7821,
+      "drawdown": 78.16,
+      "trades": 2209,
+      "winrate": 0.176,
+      "profit_factor": 0.622,
+      "params": {
+        "k": 25,
+        "d": 3
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "StochD": {
+      "sharpe": -12.0098,
+      "return": -0.6628,
+      "drawdown": 66.24,
+      "trades": 1640,
+      "winrate": 0.244,
+      "profit_factor": 0.696,
+      "params": {
+        "k": 23,
+        "d": 5
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "MFI": {
+      "sharpe": -20.2067,
+      "return": -0.8996,
+      "drawdown": 89.94,
+      "trades": 3138,
+      "winrate": 0.256,
+      "profit_factor": 0.573,
+      "params": {
+        "p": 15
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "OBV": {
+      "sharpe": 23.9647,
+      "return": 0.3116,
+      "drawdown": 5.63,
+      "trades": 26,
+      "winrate": 0.192,
+      "profit_factor": 6.324,
+      "params": {},
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "VWAP": null,
+    "ATR": null,
+    "StdDev": null,
+    "BB_Upper": {
+      "sharpe": -40.1264,
+      "return": -0.9931,
+      "drawdown": 99.36,
+      "trades": 6869,
+      "winrate": 0.302,
+      "profit_factor": 0.512,
+      "params": {
+        "p": 40,
+        "d": 15
+      },
+      "direction": "short",
+      "upper": 10,
+      "lower": 90
+    },
+    "BB_Middle": {
+      "sharpe": -30.114,
+      "return": -0.4841,
+      "drawdown": 52.38,
+      "trades": 750,
+      "winrate": 0.339,
+      "profit_factor": 0.454,
+      "params": {
+        "p": 20,
+        "d": 10
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "BB_Lower": {
+      "sharpe": -1.7726,
+      "return": -0.0219,
+      "drawdown": 3.4,
+      "trades": 20,
+      "winrate": 0.5,
+      "profit_factor": 0.962,
+      "params": {
+        "p": 50,
+        "d": 30
+      },
+      "direction": "short",
+      "upper": 30,
+      "lower": 70
+    },
+    "BB_Bandwidth": null,
+    "BB_PctB": null,
+    "KC_Upper": {
+      "sharpe": -30.5912,
+      "return": -0.4306,
+      "drawdown": 47.13,
+      "trades": 707,
+      "winrate": 0.337,
+      "profit_factor": 0.457,
+      "params": {
+        "p": 30,
+        "m": 5
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "KC_Middle": {
+      "sharpe": -31.5399,
+      "return": -0.4984,
+      "drawdown": 51.35,
+      "trades": 740,
+      "winrate": 0.334,
+      "profit_factor": 0.463,
+      "params": {
+        "p": 15,
+        "m": 5
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "KC_Lower": {
+      "sharpe": -27.7514,
+      "return": -0.4585,
+      "drawdown": 48.94,
+      "trades": 786,
+      "winrate": 0.335,
+      "profit_factor": 0.518,
+      "params": {
+        "p": 10,
+        "m": 5
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "DonchianUpper": {
+      "sharpe": -42.0589,
+      "return": -0.9963,
+      "drawdown": 99.66,
+      "trades": 6985,
+      "winrate": 0.301,
+      "profit_factor": 0.522,
+      "params": {
+        "p": 10
+      },
+      "direction": "short",
+      "upper": 10,
+      "lower": 90
+    },
+    "DonchianMid": {
+      "sharpe": -30.8756,
+      "return": -0.4892,
+      "drawdown": 52.44,
+      "trades": 720,
+      "winrate": 0.336,
+      "profit_factor": 0.448,
+      "params": {
+        "p": 25
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "DonchianLower": {
+      "sharpe": -25.7954,
+      "return": -0.0887,
+      "drawdown": 7.66,
+      "trades": 22,
+      "winrate": 0.5,
+      "profit_factor": 0.599,
+      "params": {
+        "p": 45
+      },
+      "direction": "short",
+      "upper": 30,
+      "lower": 70
+    },
+    "IchimokuTenkan": {
+      "sharpe": -32.7257,
+      "return": -0.4879,
+      "drawdown": 51.89,
+      "trades": 735,
+      "winrate": 0.318,
+      "profit_factor": 0.445,
+      "params": {
+        "p1": 12,
+        "p2": 20,
+        "p3": 40
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "IchimokuKijun": {
+      "sharpe": -30.8756,
+      "return": -0.4892,
+      "drawdown": 52.44,
+      "trades": 720,
+      "winrate": 0.336,
+      "profit_factor": 0.448,
+      "params": {
+        "p1": 7,
+        "p2": 25,
+        "p3": 40
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "IchimokuSpanA": {
+      "sharpe": -30.7927,
+      "return": -0.4602,
+      "drawdown": 49.8,
+      "trades": 733,
+      "winrate": 0.329,
+      "profit_factor": 0.464,
+      "params": {
+        "p1": 12,
+        "p2": 20,
+        "p3": 40
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "IchimokuSpanB": {
+      "sharpe": -41.1043,
+      "return": -0.9963,
+      "drawdown": 99.66,
+      "trades": 7196,
+      "winrate": 0.303,
+      "profit_factor": 0.521,
+      "params": {
+        "p1": 7,
+        "p2": 30,
+        "p3": 40
+      },
+      "direction": "short",
+      "upper": 10,
+      "lower": 90
+    },
+    "ADX": null,
+    "AroonOsc": {
+      "sharpe": -3.1599,
+      "return": -0.2247,
+      "drawdown": 35.64,
+      "trades": 971,
+      "winrate": 0.528,
+      "profit_factor": 0.908,
+      "params": {
+        "p": 20
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "KST": {
+      "sharpe": 82.366,
+      "return": 0.4816,
+      "drawdown": 0.0,
+      "trades": 5,
+      "winrate": 1.0,
+      "profit_factor": 0.0,
+      "params": {
+        "r1": 10,
+        "r2": 5,
+        "r3": 20,
+        "r4": 40,
+        "s": 15
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "DPO": null,
+    "Fisher": null,
+    "Supertrend": {
+      "sharpe": -28.0471,
+      "return": -0.4096,
+      "drawdown": 44.12,
+      "trades": 671,
+      "winrate": 0.344,
+      "profit_factor": 0.482,
+      "params": {
+        "p": 21,
+        "m": 1
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "ChandelierLong": {
+      "sharpe": -29.7704,
+      "return": -0.5531,
+      "drawdown": 58.46,
+      "trades": 1043,
+      "winrate": 0.326,
+      "profit_factor": 0.516,
+      "params": {
+        "p": 21,
+        "m": 5
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "ChandelierShort": {
+      "sharpe": -29.9434,
+      "return": -0.4391,
+      "drawdown": 47.93,
+      "trades": 749,
+      "winrate": 0.332,
+      "profit_factor": 0.475,
+      "params": {
+        "p": 28,
+        "m": 3
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "FibRetracement": null,
+    "ParabolicSAR": null,
+    "PivotR1": {
+      "sharpe": -29.7738,
+      "return": -0.4405,
+      "drawdown": 49.07,
+      "trades": 713,
+      "winrate": 0.309,
+      "profit_factor": 0.494,
+      "params": {
+        "p": 3
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "PivotS1": {
+      "sharpe": -30.5384,
+      "return": -0.5289,
+      "drawdown": 56.17,
+      "trades": 801,
+      "winrate": 0.332,
+      "profit_factor": 0.473,
+      "params": {
+        "p": 1
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "PivotR2": {
+      "sharpe": -31.0468,
+      "return": -0.4672,
+      "drawdown": 51.62,
+      "trades": 675,
+      "winrate": 0.335,
+      "profit_factor": 0.446,
+      "params": {
+        "p": 2
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "PivotS2": {
+      "sharpe": -31.8326,
+      "return": -0.5553,
+      "drawdown": 58.63,
+      "trades": 843,
+      "winrate": 0.33,
+      "profit_factor": 0.458,
+      "params": {
+        "p": 1
+      },
+      "direction": "short",
+      "upper": 20,
+      "lower": 80
+    },
+    "TTMSqueeze": {
+      "sharpe": 41.8131,
+      "return": 0.3498,
+      "drawdown": 16.43,
+      "trades": 14,
+      "winrate": 0.571,
+      "profit_factor": 2.421,
+      "params": {
+        "bb_p": 10,
+        "bb_d": 15,
+        "kc_p": 10,
+        "kc_m": 25
+      },
+      "direction": "short",
+      "upper": 45,
+      "lower": 55
+    },
+    "BullishEngulf": null,
+    "BearishEngulf": null,
+    "InsideBar": null,
+    "PctChange": null,
+    "Highest": null,
+    "Lowest": null,
+    "AO": null,
+    "PPO": null
+  }
+}
